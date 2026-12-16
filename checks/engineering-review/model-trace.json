@@ -1,0 +1,241 @@
+{
+  "scope": "Synthetic one-floor café. Saved provider test. No user project or account identifiers.",
+  "provider": "Gemini",
+  "model": "gemini-3.6-flash",
+  "attempt": 1,
+  "local": [
+    {
+      "id": "f0-r0",
+      "x": 10,
+      "z": 4
+    },
+    {
+      "id": "f0-r1",
+      "x": 4,
+      "z": 3
+    },
+    {
+      "id": "f0-r2",
+      "x": 4,
+      "z": 8
+    },
+    {
+      "id": "f0-r3",
+      "x": 4,
+      "z": 12
+    },
+    {
+      "id": "f0-r4",
+      "x": 21,
+      "z": 2
+    },
+    {
+      "id": "f0-r5",
+      "x": 21,
+      "z": 6
+    },
+    {
+      "id": "f0-r6",
+      "x": 21,
+      "z": 10
+    }
+  ],
+  "output": [
+    {
+      "requested": "arrival",
+      "used": "arrival",
+      "coordinates": [
+        {
+          "id": "0-0",
+          "proposed": [
+            5,
+            2.5
+          ],
+          "actual": [
+            5,
+            4
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-1",
+          "proposed": [
+            15.75,
+            2.5
+          ],
+          "actual": [
+            16,
+            4
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-2",
+          "proposed": [
+            21.75,
+            2.5
+          ],
+          "actual": [
+            22,
+            2
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-3",
+          "proposed": [
+            26.25,
+            2.5
+          ],
+          "actual": [
+            27,
+            2
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-4",
+          "proposed": [
+            15.75,
+            7.3
+          ],
+          "actual": [
+            16,
+            9
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-5",
+          "proposed": [
+            20,
+            7.3
+          ],
+          "actual": [
+            21,
+            9
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-6",
+          "proposed": [
+            24.25,
+            7.3
+          ],
+          "actual": [
+            26,
+            8
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        }
+      ],
+      "flags": []
+    },
+    {
+      "requested": "neighbourhood",
+      "used": "neighbourhood",
+      "coordinates": [
+        {
+          "id": "0-0",
+          "proposed": [
+            12,
+            2.5
+          ],
+          "actual": [
+            12,
+            4
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-1",
+          "proposed": [
+            5,
+            2.5
+          ],
+          "actual": [
+            5,
+            2.5
+          ],
+          "arrangement": "original",
+          "repair": "Position retained"
+        },
+        {
+          "id": "0-2",
+          "proposed": [
+            22.75,
+            2.5
+          ],
+          "actual": [
+            23,
+            2
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-3",
+          "proposed": [
+            27.25,
+            2.5
+          ],
+          "actual": [
+            28,
+            2
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-4",
+          "proposed": [
+            5,
+            7.3
+          ],
+          "actual": [
+            5,
+            8
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-5",
+          "proposed": [
+            5,
+            11.1
+          ],
+          "actual": [
+            5,
+            12
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        },
+        {
+          "id": "0-6",
+          "proposed": [
+            22.75,
+            6.5
+          ],
+          "actual": [
+            23,
+            7
+          ],
+          "arrangement": "original",
+          "repair": "Relocated for fit, access or locks"
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

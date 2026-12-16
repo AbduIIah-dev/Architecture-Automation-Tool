@@ -1,0 +1,21 @@
+{
+  "seen": [
+    {
+      "room": "Reception",
+      "status": "arrived"
+    },
+    {
+      "room": "IT classroom 1",
+      "status": "arrived"
+    }
+  ],
+  "research": [],
+  "referenceFixtures": [],
+  "unknownRules": [
+    {
+      "status": "Review",
+      "message": "Jurisdiction, scheme or applicable amendments require verification. No local numerical limit applied."
+    }
+  ],
+  "errors": []
+}

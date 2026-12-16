@@ -1,0 +1,2000 @@
+[
+  {
+    "case": "before",
+    "original": "24 people in total, including 2 managers. Design the entire confirmed floor. Clients visit the office. Let Cedar decide the furniture arrangement.",
+    "known": {
+      "uses": {
+        "value": "Workplace",
+        "source": "explicit"
+      },
+      "people": {
+        "value": "24",
+        "source": "explicit"
+      },
+      "managers": {
+        "value": "2",
+        "source": "explicit"
+      }
+    },
+    "locks": {},
+    "method": "local",
+    "research": [
+      {
+        "status": "Source retrieved",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/workplace-strategies/project-guidance/space-reconfiguration-renovation-and-construction",
+        "section": "Work zones",
+        "evidence": "n for psychological wellbeing Provide a mix of work zones, as well as adjustable, reconfigurable furniture, to accommodate a variety of tasks and",
+        "action": "work-zones",
+        "impact": "Group focused workstations apart from collaborative and visitor seating.",
+        "designAssumptions": {
+          "journey": "Arrive → meet → collaborate or focus",
+          "equipment": "Grouped desks and lounge seating",
+          "adjacency": "Lounge at the daylit facade",
+          "privacy": "Shield quiet work from visitor movement"
+        },
+        "discovery": null,
+        "region": "unspecified",
+        "authority": "Imported design reference. Local rules require review.",
+        "retrieved": 1797008653,
+        "use": "Workplace"
+      }
+    ],
+    "site": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "buildable": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "confirmed": null,
+    "selected": [
+      [
+        0,
+        0
+      ],
+      [
+        28,
+        0
+      ],
+      [
+        28,
+        15
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "slab": [
+      {
+        "outer": [
+          [
+            0,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "holes": []
+      }
+    ],
+    "exteriorOutline": [
+      [
+        0,
+        0
+      ],
+      [
+        28,
+        0
+      ],
+      [
+        28,
+        15
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "candidates": [
+      {
+        "key": "park",
+        "area": 420,
+        "feasible": true,
+        "score": 65.01915829558422,
+        "flags": []
+      },
+      {
+        "key": "courtyard",
+        "area": 378,
+        "feasible": false,
+        "score": 46.0829120908152,
+        "flags": [
+          "AHU-01 · supply plant blocks Meeting room 1 door."
+        ]
+      }
+    ],
+    "areas": {
+      "plot": 1387.5,
+      "buildable": 1387.5,
+      "enclosed": 420,
+      "slab": 420,
+      "void": 0,
+      "rooms": 33.59749999999997,
+      "openZones": 200.0925,
+      "circulation": 24.155,
+      "walls": 9.852375000000052,
+      "core": 3.541999999999973,
+      "unassigned": 148.760625,
+      "courtyard": 0,
+      "terrace": 0,
+      "roofBelow": 0,
+      "openLand": 967.5
+    },
+    "activities": [
+      {
+        "requested": "Visitor reception",
+        "form": "open",
+        "placed": "f0-r0",
+        "fixturesRequested": [
+          "Reception counter",
+          "Reception chair",
+          "Visitor waiting chair"
+        ],
+        "fixturesPlaced": [
+          "Reception counter",
+          "Reception chair",
+          "Visitor waiting chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Meeting room 1",
+        "form": "enclosed",
+        "placed": "f0-r1",
+        "fixturesRequested": [
+          "Meeting table",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair"
+        ],
+        "fixturesPlaced": [
+          "Meeting table",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Project lounge",
+        "form": "open",
+        "placed": "f0-r2",
+        "fixturesRequested": [
+          "Project sofa",
+          "Laptop coffee table",
+          "Discussion chair",
+          "Discussion chair"
+        ],
+        "fixturesPlaced": [
+          "Project sofa",
+          "Laptop coffee table",
+          "Discussion chair",
+          "Discussion chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Manager work area",
+        "form": "open",
+        "placed": "f0-r3",
+        "fixturesRequested": [
+          "Manager workstation",
+          "Task chair",
+          "Manager workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Manager workstation",
+          "Task chair",
+          "Manager workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 1",
+        "form": "open",
+        "placed": "f0-r4",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 2",
+        "form": "open",
+        "placed": "f0-r5",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 3",
+        "form": "open",
+        "placed": "f0-r6",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Shared washroom",
+        "form": "enclosed",
+        "placed": "f0-r7",
+        "fixturesRequested": [
+          "WC 1",
+          "Washbasin"
+        ],
+        "fixturesPlaced": [
+          "WC 1",
+          "Washbasin"
+        ],
+        "missing": []
+      }
+    ],
+    "positions": [
+      {
+        "activity": "Project lounge",
+        "candidates": 257,
+        "tested": 1,
+        "selected": {
+          "x": 22,
+          "z": 4,
+          "w": 6,
+          "d": 4.8
+        }
+      },
+      {
+        "activity": "Visitor reception",
+        "candidates": 231,
+        "tested": 1,
+        "selected": {
+          "x": 17,
+          "z": 0,
+          "w": 5,
+          "d": 4
+        }
+      },
+      {
+        "activity": "Meeting room 1",
+        "candidates": 211,
+        "tested": 1,
+        "selected": {
+          "x": 23,
+          "z": 9,
+          "w": 5,
+          "d": 4.4
+        }
+      },
+      {
+        "activity": "Manager work area",
+        "candidates": 189,
+        "tested": 1,
+        "selected": {
+          "x": 0,
+          "z": 10,
+          "w": 6.5,
+          "d": 3.8
+        }
+      },
+      {
+        "activity": "Team 1",
+        "candidates": 93,
+        "tested": 1,
+        "selected": {
+          "x": 0,
+          "z": 4,
+          "w": 8.85,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Team 2",
+        "candidates": 39,
+        "tested": 1,
+        "selected": {
+          "x": 7,
+          "z": 9.8,
+          "w": 8.85,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Team 3",
+        "candidates": 10,
+        "tested": 1,
+        "selected": {
+          "x": 9,
+          "z": 0,
+          "w": 7.199999999999999,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Shared washroom",
+        "candidates": 41,
+        "tested": 1,
+        "selected": {
+          "x": 18,
+          "z": 4,
+          "w": 3.65,
+          "d": 3.8
+        }
+      }
+    ],
+    "measuredRoutes": {
+      "flags": [],
+      "routes": [
+        {
+          "name": "Road entry → reception → project lounge",
+          "stops": [
+            [
+              27,
+              0.6000000000000001
+            ],
+            [
+              20.35,
+              1.3399999999999999
+            ],
+            [
+              24.375,
+              7.8999999999999995
+            ]
+          ],
+          "points": [
+            [
+              27,
+              0.6000000000000001
+            ],
+            [
+              27.15,
+              0.75
+            ],
+            [
+              25.349999999999998,
+              0.75
+            ],
+            [
+              25.349999999999998,
+              1.65
+            ],
+            [
+              21.749999999999996,
+              1.65
+            ],
+            [
+              21.749999999999996,
+              2.25
+            ],
+            [
+              20.249999999999996,
+              2.25
+            ],
+            [
+              20.249999999999996,
+              1.3499999999999999
+            ],
+            [
+              20.35,
+              1.3399999999999999
+            ],
+            [
+              20.35,
+              1.3399999999999999
+            ],
+            [
+              20.249999999999996,
+              1.3499999999999999
+            ],
+            [
+              20.249999999999996,
+              2.25
+            ],
+            [
+              22.95,
+              2.25
+            ],
+            [
+              22.95,
+              7.95
+            ],
+            [
+              24.45,
+              7.95
+            ],
+            [
+              24.375,
+              7.8999999999999995
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case": "arrival",
+    "original": "24 people in total, including 2 managers. Design the entire confirmed floor. Clients visit the office. Let Cedar decide the furniture arrangement.",
+    "known": {
+      "uses": {
+        "value": "Workplace",
+        "source": "explicit"
+      },
+      "people": {
+        "value": "24",
+        "source": "explicit"
+      },
+      "managers": {
+        "value": "2",
+        "source": "explicit"
+      }
+    },
+    "locks": {
+      "managers": {
+        "value": "2",
+        "source": "locked"
+      }
+    },
+    "method": "ai",
+    "research": [
+      {
+        "status": "Source retrieved",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/workplace-strategies/project-guidance/space-reconfiguration-renovation-and-construction",
+        "section": "Work zones",
+        "evidence": "n for psychological wellbeing Provide a mix of work zones, as well as adjustable, reconfigurable furniture, to accommodate a variety of tasks and",
+        "action": "work-zones",
+        "impact": "Group focused workstations apart from collaborative and visitor seating.",
+        "designAssumptions": {
+          "journey": "Arrive → meet → collaborate or focus",
+          "equipment": "Grouped desks and lounge seating",
+          "adjacency": "Lounge at the daylit facade",
+          "privacy": "Shield quiet work from visitor movement"
+        },
+        "discovery": null,
+        "region": "unspecified",
+        "authority": "Imported design reference. Local rules require review.",
+        "retrieved": 1797011375,
+        "use": "Workplace",
+        "activityTerms": []
+      }
+    ],
+    "intent": {
+      "relationships": {
+        "simultaneousUse": "Staff can work while clients attend meetings.",
+        "sharedSupport": "Shared washroom",
+        "independentRoute": "Use a shared approach. Independent access remains to be confirmed.",
+        "outdoorRelationship": "Keep all programmed activities inside the confirmed boundary."
+      },
+      "spaces": [
+        {
+          "name": "Visitor reception",
+          "role": "reception",
+          "form": "open zone",
+          "seatCapacity": 2,
+          "capacity": {
+            "count": 2,
+            "seats": 2,
+            "unit": "seats"
+          },
+          "privacy": "public",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Meeting room 1",
+          "role": "meeting",
+          "form": "enclosed room",
+          "seatCapacity": 4,
+          "capacity": {
+            "count": 4,
+            "seats": 4,
+            "unit": "seats"
+          },
+          "privacy": "private",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Project lounge",
+          "role": "lounge",
+          "form": "open zone",
+          "seatCapacity": 4,
+          "capacity": {
+            "count": 4,
+            "seats": 4,
+            "unit": "seats"
+          },
+          "privacy": "shared",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Manager work area",
+          "role": "manager",
+          "form": "open zone",
+          "seatCapacity": 2,
+          "capacity": {
+            "count": 2,
+            "seats": 2,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Team 1",
+          "role": "work",
+          "form": "open zone",
+          "seatCapacity": 8,
+          "capacity": {
+            "count": 8,
+            "seats": 8,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "meeting"
+        },
+        {
+          "name": "Team 2",
+          "role": "work",
+          "form": "open zone",
+          "seatCapacity": 8,
+          "capacity": {
+            "count": 8,
+            "seats": 8,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "meeting"
+        },
+        {
+          "name": "Team 3",
+          "role": "work",
+          "form": "open zone",
+          "seatCapacity": 6,
+          "capacity": {
+            "count": 6,
+            "seats": 6,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "meeting"
+        },
+        {
+          "name": "Shared washroom",
+          "role": "washroom",
+          "form": "enclosed room",
+          "seatCapacity": 0,
+          "capacity": {
+            "count": null,
+            "seats": 0,
+            "unit": "unspecified"
+          },
+          "privacy": "private",
+          "adjacent": "common approach"
+        }
+      ],
+      "meetingGroup": "face-to-face",
+      "preferred": "neighbourhood",
+      "concepts": [
+        {
+          "strategy": "arrival",
+          "reason": "Meeting visitors use the public end of the suite. Staff workstations and equipment stay together."
+        },
+        {
+          "strategy": "neighbourhood",
+          "reason": "Group shared activities around a common meeting point."
+        }
+      ],
+      "provider": "Ollama",
+      "model": "qwen2.5:0.5b"
+    },
+    "site": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "buildable": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "confirmed": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "selected": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "slab": [
+      {
+        "outer": [
+          [
+            0,
+            0
+          ],
+          [
+            55.5,
+            0
+          ],
+          [
+            55.5,
+            25
+          ],
+          [
+            0,
+            25
+          ]
+        ],
+        "holes": []
+      }
+    ],
+    "exteriorOutline": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "candidates": [
+      {
+        "key": "arrival",
+        "area": 1387.5,
+        "feasible": true,
+        "score": 199.6019537819721,
+        "flags": []
+      },
+      {
+        "key": "neighbourhood",
+        "area": 1387.5,
+        "feasible": true,
+        "score": 198.01184540777356,
+        "flags": []
+      }
+    ],
+    "areas": {
+      "plot": 1387.5,
+      "buildable": 1387.5,
+      "enclosed": 1387.5,
+      "slab": 1387.5,
+      "void": 0,
+      "rooms": 33.59750000000008,
+      "openZones": 200.5725,
+      "circulation": 123.47124999999994,
+      "walls": 15.67574999999988,
+      "core": 4.697200000000066,
+      "unassigned": 1009.4858,
+      "courtyard": 0,
+      "terrace": 0,
+      "roofBelow": 0,
+      "openLand": 0
+    },
+    "activities": [
+      {
+        "requested": "Visitor reception",
+        "form": "open",
+        "placed": "f0-r0",
+        "fixturesRequested": [
+          "Reception counter",
+          "Reception chair",
+          "Visitor waiting chair"
+        ],
+        "fixturesPlaced": [
+          "Reception counter",
+          "Reception chair",
+          "Visitor waiting chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Meeting room 1",
+        "form": "enclosed",
+        "placed": "f0-r1",
+        "fixturesRequested": [
+          "Meeting table",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair"
+        ],
+        "fixturesPlaced": [
+          "Meeting table",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Project lounge",
+        "form": "open",
+        "placed": "f0-r2",
+        "fixturesRequested": [
+          "Project sofa",
+          "Laptop coffee table",
+          "Discussion chair",
+          "Discussion chair"
+        ],
+        "fixturesPlaced": [
+          "Project sofa",
+          "Laptop coffee table",
+          "Discussion chair",
+          "Discussion chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Manager work area",
+        "form": "open",
+        "placed": "f0-r3",
+        "fixturesRequested": [
+          "Manager workstation",
+          "Task chair",
+          "Manager workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Manager workstation",
+          "Task chair",
+          "Manager workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 1",
+        "form": "open",
+        "placed": "f0-r4",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 2",
+        "form": "open",
+        "placed": "f0-r5",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 3",
+        "form": "open",
+        "placed": "f0-r6",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Shared washroom",
+        "form": "enclosed",
+        "placed": "f0-r7",
+        "fixturesRequested": [
+          "WC 1",
+          "Washbasin"
+        ],
+        "fixturesPlaced": [
+          "WC 1",
+          "Washbasin"
+        ],
+        "missing": []
+      }
+    ],
+    "positions": [
+      {
+        "activity": "Project lounge",
+        "candidates": 550,
+        "tested": 1,
+        "selected": {
+          "x": 49.5,
+          "z": 1,
+          "w": 6,
+          "d": 4.8
+        }
+      },
+      {
+        "activity": "Visitor reception",
+        "candidates": 553,
+        "tested": 1,
+        "selected": {
+          "x": 22,
+          "z": 0,
+          "w": 5,
+          "d": 4
+        }
+      },
+      {
+        "activity": "Meeting room 1",
+        "candidates": 539,
+        "tested": 1,
+        "selected": {
+          "x": 26,
+          "z": 4,
+          "w": 5,
+          "d": 4.4
+        }
+      },
+      {
+        "activity": "Manager work area",
+        "candidates": 507,
+        "tested": 1,
+        "selected": {
+          "x": 48,
+          "z": 21.2,
+          "w": 6.5,
+          "d": 3.8
+        }
+      },
+      {
+        "activity": "Team 1",
+        "candidates": 408,
+        "tested": 1,
+        "selected": {
+          "x": 0,
+          "z": 19,
+          "w": 8.85,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Team 2",
+        "candidates": 374,
+        "tested": 1,
+        "selected": {
+          "x": 0,
+          "z": 13,
+          "w": 8.85,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Team 3",
+        "candidates": 374,
+        "tested": 1,
+        "selected": {
+          "x": 0,
+          "z": 7,
+          "w": 7.199999999999999,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Shared washroom",
+        "candidates": 443,
+        "tested": 1,
+        "selected": {
+          "x": 32,
+          "z": 0,
+          "w": 3.65,
+          "d": 3.8
+        }
+      }
+    ],
+    "measuredRoutes": {
+      "flags": [],
+      "routes": [
+        {
+          "name": "Road entry → reception → project lounge",
+          "stops": [
+            [
+              27.8,
+              0.6000000000000001
+            ],
+            [
+              22.35,
+              1.3399999999999999
+            ],
+            [
+              51.875,
+              4.9
+            ]
+          ],
+          "points": [
+            [
+              27.8,
+              0.6000000000000001
+            ],
+            [
+              27.749999999999996,
+              0.75
+            ],
+            [
+              25.349999999999998,
+              0.75
+            ],
+            [
+              25.349999999999998,
+              0.44999999999999996
+            ],
+            [
+              22.349999999999998,
+              0.44999999999999996
+            ],
+            [
+              22.349999999999998,
+              1.3499999999999999
+            ],
+            [
+              22.35,
+              1.3399999999999999
+            ],
+            [
+              22.35,
+              1.3399999999999999
+            ],
+            [
+              22.349999999999998,
+              1.3499999999999999
+            ],
+            [
+              22.349999999999998,
+              2.25
+            ],
+            [
+              22.95,
+              2.25
+            ],
+            [
+              22.95,
+              3.15
+            ],
+            [
+              25.65,
+              3.15
+            ],
+            [
+              25.65,
+              8.85
+            ],
+            [
+              51.75,
+              8.85
+            ],
+            [
+              51.75,
+              4.95
+            ],
+            [
+              51.875,
+              4.9
+            ]
+          ]
+        }
+      ]
+    },
+    "meeting": {
+      "type": "furniture",
+      "kind": "table",
+      "name": "Meeting table",
+      "x": 27.5,
+      "z": 5.55,
+      "w": 1.9,
+      "d": 1,
+      "h": 0.75,
+      "rotation": 0,
+      "designDecision": "Ollama · face-to-face",
+      "id": "f0-r1-piece0",
+      "room": "f0-r1"
+    }
+  },
+  {
+    "case": "neighbourhood",
+    "original": "24 people in total, including 2 managers. Design the entire confirmed floor. Clients visit the office. Let Cedar decide the furniture arrangement.",
+    "known": {
+      "uses": {
+        "value": "Workplace",
+        "source": "explicit"
+      },
+      "people": {
+        "value": "24",
+        "source": "explicit"
+      },
+      "managers": {
+        "value": "2",
+        "source": "explicit"
+      }
+    },
+    "locks": {
+      "managers": {
+        "value": "2",
+        "source": "locked"
+      }
+    },
+    "method": "ai",
+    "research": [
+      {
+        "status": "Source retrieved",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/workplace-strategies/project-guidance/space-reconfiguration-renovation-and-construction",
+        "section": "Work zones",
+        "evidence": "n for psychological wellbeing Provide a mix of work zones, as well as adjustable, reconfigurable furniture, to accommodate a variety of tasks and",
+        "action": "work-zones",
+        "impact": "Group focused workstations apart from collaborative and visitor seating.",
+        "designAssumptions": {
+          "journey": "Arrive → meet → collaborate or focus",
+          "equipment": "Grouped desks and lounge seating",
+          "adjacency": "Lounge at the daylit facade",
+          "privacy": "Shield quiet work from visitor movement"
+        },
+        "discovery": null,
+        "region": "unspecified",
+        "authority": "Imported design reference. Local rules require review.",
+        "retrieved": 1797011375,
+        "use": "Workplace",
+        "activityTerms": []
+      }
+    ],
+    "intent": {
+      "relationships": {
+        "simultaneousUse": "Staff can work while clients attend meetings.",
+        "sharedSupport": "Shared washroom",
+        "independentRoute": "Use a shared approach. Independent access remains to be confirmed.",
+        "outdoorRelationship": "Keep all programmed activities inside the confirmed boundary."
+      },
+      "spaces": [
+        {
+          "name": "Visitor reception",
+          "role": "reception",
+          "form": "open zone",
+          "seatCapacity": 2,
+          "capacity": {
+            "count": 2,
+            "seats": 2,
+            "unit": "seats"
+          },
+          "privacy": "public",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Meeting room 1",
+          "role": "meeting",
+          "form": "enclosed room",
+          "seatCapacity": 4,
+          "capacity": {
+            "count": 4,
+            "seats": 4,
+            "unit": "seats"
+          },
+          "privacy": "private",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Project lounge",
+          "role": "lounge",
+          "form": "open zone",
+          "seatCapacity": 4,
+          "capacity": {
+            "count": 4,
+            "seats": 4,
+            "unit": "seats"
+          },
+          "privacy": "shared",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Manager work area",
+          "role": "manager",
+          "form": "open zone",
+          "seatCapacity": 2,
+          "capacity": {
+            "count": 2,
+            "seats": 2,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "common approach"
+        },
+        {
+          "name": "Team 1",
+          "role": "work",
+          "form": "open zone",
+          "seatCapacity": 8,
+          "capacity": {
+            "count": 8,
+            "seats": 8,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "meeting"
+        },
+        {
+          "name": "Team 2",
+          "role": "work",
+          "form": "open zone",
+          "seatCapacity": 8,
+          "capacity": {
+            "count": 8,
+            "seats": 8,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "meeting"
+        },
+        {
+          "name": "Team 3",
+          "role": "work",
+          "form": "open zone",
+          "seatCapacity": 6,
+          "capacity": {
+            "count": 6,
+            "seats": 6,
+            "unit": "work positions"
+          },
+          "privacy": "shared",
+          "adjacent": "meeting"
+        },
+        {
+          "name": "Shared washroom",
+          "role": "washroom",
+          "form": "enclosed room",
+          "seatCapacity": 0,
+          "capacity": {
+            "count": null,
+            "seats": 0,
+            "unit": "unspecified"
+          },
+          "privacy": "private",
+          "adjacent": "common approach"
+        }
+      ],
+      "meetingGroup": "face-to-face",
+      "preferred": "neighbourhood",
+      "concepts": [
+        {
+          "strategy": "arrival",
+          "reason": "Meeting visitors use the public end of the suite. Staff workstations and equipment stay together."
+        },
+        {
+          "strategy": "neighbourhood",
+          "reason": "Group shared activities around a common meeting point."
+        }
+      ],
+      "provider": "Ollama",
+      "model": "qwen2.5:0.5b"
+    },
+    "site": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "buildable": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "confirmed": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "selected": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "slab": [
+      {
+        "outer": [
+          [
+            0,
+            0
+          ],
+          [
+            55.5,
+            0
+          ],
+          [
+            55.5,
+            25
+          ],
+          [
+            0,
+            25
+          ]
+        ],
+        "holes": []
+      }
+    ],
+    "exteriorOutline": [
+      [
+        0,
+        0
+      ],
+      [
+        55.5,
+        0
+      ],
+      [
+        55.5,
+        25
+      ],
+      [
+        0,
+        25
+      ]
+    ],
+    "candidates": [
+      {
+        "key": "neighbourhood",
+        "area": 1387.5,
+        "feasible": true,
+        "score": 198.01184540777356,
+        "flags": []
+      },
+      {
+        "key": "arrival",
+        "area": 1387.5,
+        "feasible": true,
+        "score": 199.6019537819721,
+        "flags": []
+      }
+    ],
+    "areas": {
+      "plot": 1387.5,
+      "buildable": 1387.5,
+      "enclosed": 1387.5,
+      "slab": 1387.5,
+      "void": 0,
+      "rooms": 33.59750000000008,
+      "openZones": 202.58999999999992,
+      "circulation": 49.92624999999998,
+      "walls": 15.67574999999988,
+      "core": 4.408400000000029,
+      "unassigned": 1081.3021,
+      "courtyard": 0,
+      "terrace": 0,
+      "roofBelow": 0,
+      "openLand": 0
+    },
+    "activities": [
+      {
+        "requested": "Visitor reception",
+        "form": "open",
+        "placed": "f0-r0",
+        "fixturesRequested": [
+          "Reception counter",
+          "Reception chair",
+          "Visitor waiting chair"
+        ],
+        "fixturesPlaced": [
+          "Reception counter",
+          "Reception chair",
+          "Visitor waiting chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Meeting room 1",
+        "form": "enclosed",
+        "placed": "f0-r1",
+        "fixturesRequested": [
+          "Meeting table",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair"
+        ],
+        "fixturesPlaced": [
+          "Meeting table",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair",
+          "Meeting chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Project lounge",
+        "form": "open",
+        "placed": "f0-r2",
+        "fixturesRequested": [
+          "Project sofa",
+          "Laptop coffee table",
+          "Discussion chair",
+          "Discussion chair"
+        ],
+        "fixturesPlaced": [
+          "Project sofa",
+          "Laptop coffee table",
+          "Discussion chair",
+          "Discussion chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Manager work area",
+        "form": "open",
+        "placed": "f0-r3",
+        "fixturesRequested": [
+          "Manager workstation",
+          "Task chair",
+          "Manager workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Manager workstation",
+          "Task chair",
+          "Manager workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 1",
+        "form": "open",
+        "placed": "f0-r4",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 2",
+        "form": "open",
+        "placed": "f0-r5",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Team 3",
+        "form": "open",
+        "placed": "f0-r6",
+        "fixturesRequested": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "fixturesPlaced": [
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair",
+          "Team workstation",
+          "Task chair"
+        ],
+        "missing": []
+      },
+      {
+        "requested": "Shared washroom",
+        "form": "enclosed",
+        "placed": "f0-r7",
+        "fixturesRequested": [
+          "WC 1",
+          "Washbasin"
+        ],
+        "fixturesPlaced": [
+          "WC 1",
+          "Washbasin"
+        ],
+        "missing": []
+      }
+    ],
+    "positions": [
+      {
+        "activity": "Project lounge",
+        "candidates": 550,
+        "tested": 1,
+        "selected": {
+          "x": 24,
+          "z": 10,
+          "w": 6,
+          "d": 4.8
+        }
+      },
+      {
+        "activity": "Visitor reception",
+        "candidates": 536,
+        "tested": 1,
+        "selected": {
+          "x": 22,
+          "z": 0,
+          "w": 5,
+          "d": 4
+        }
+      },
+      {
+        "activity": "Meeting room 1",
+        "candidates": 517,
+        "tested": 1,
+        "selected": {
+          "x": 26,
+          "z": 4,
+          "w": 5,
+          "d": 4.4
+        }
+      },
+      {
+        "activity": "Manager work area",
+        "candidates": 492,
+        "tested": 1,
+        "selected": {
+          "x": 24,
+          "z": 15,
+          "w": 6.5,
+          "d": 3.8
+        }
+      },
+      {
+        "activity": "Team 1",
+        "candidates": 367,
+        "tested": 1,
+        "selected": {
+          "x": 30,
+          "z": 9,
+          "w": 8.85,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Team 2",
+        "candidates": 322,
+        "tested": 1,
+        "selected": {
+          "x": 22,
+          "z": 19,
+          "w": 8.85,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Team 3",
+        "candidates": 339,
+        "tested": 1,
+        "selected": {
+          "x": 16,
+          "z": 11,
+          "w": 7.199999999999999,
+          "d": 5.2
+        }
+      },
+      {
+        "activity": "Shared washroom",
+        "candidates": 421,
+        "tested": 1,
+        "selected": {
+          "x": 32,
+          "z": 0,
+          "w": 3.65,
+          "d": 3.8
+        }
+      }
+    ],
+    "measuredRoutes": {
+      "flags": [],
+      "routes": [
+        {
+          "name": "Road entry → reception → project lounge",
+          "stops": [
+            [
+              27.8,
+              0.6000000000000001
+            ],
+            [
+              22.35,
+              1.3399999999999999
+            ],
+            [
+              26.375,
+              13.9
+            ]
+          ],
+          "points": [
+            [
+              27.8,
+              0.6000000000000001
+            ],
+            [
+              27.749999999999996,
+              0.75
+            ],
+            [
+              25.349999999999998,
+              0.75
+            ],
+            [
+              25.349999999999998,
+              0.44999999999999996
+            ],
+            [
+              22.349999999999998,
+              0.44999999999999996
+            ],
+            [
+              22.349999999999998,
+              1.3499999999999999
+            ],
+            [
+              22.35,
+              1.3399999999999999
+            ],
+            [
+              22.35,
+              1.3399999999999999
+            ],
+            [
+              22.349999999999998,
+              1.3499999999999999
+            ],
+            [
+              22.349999999999998,
+              2.25
+            ],
+            [
+              22.95,
+              2.25
+            ],
+            [
+              22.95,
+              3.15
+            ],
+            [
+              25.049999999999997,
+              3.15
+            ],
+            [
+              25.049999999999997,
+              13.95
+            ],
+            [
+              26.249999999999996,
+              13.95
+            ],
+            [
+              26.375,
+              13.9
+            ]
+          ]
+        }
+      ]
+    },
+    "meeting": {
+      "type": "furniture",
+      "kind": "table",
+      "name": "Meeting table",
+      "x": 27.5,
+      "z": 5.55,
+      "w": 1.9,
+      "d": 1,
+      "h": 0.75,
+      "rotation": 0,
+      "designDecision": "Ollama · face-to-face",
+      "id": "f0-r1-piece0",
+      "room": "f0-r1"
+    }
+  }
+]

@@ -1,0 +1,226 @@
+{
+  "ground": "Ground floor par 40 students ka IT training centre hai, do classes ek saath chalengi aur ek office chahiye.",
+  "upper": "A 30-seat public café that stays open in the evening with independent public access.",
+  "site": [
+    {
+      "id": "87f7e069-1440-4c85-9aa1-0f301c4c413d",
+      "context": "Road",
+      "width": 12,
+      "p": [
+        0,
+        0
+      ],
+      "q": [
+        44,
+        0
+      ],
+      "n": [
+        0,
+        -1
+      ],
+      "length": 44,
+      "bearing": 0
+    },
+    {
+      "id": "8317d97d-3439-4abd-9c81-889fd2b03eb0",
+      "context": "Open Ground",
+      "width": null,
+      "p": [
+        44,
+        0
+      ],
+      "q": [
+        44,
+        30
+      ],
+      "n": [
+        1,
+        0
+      ],
+      "length": 30,
+      "bearing": 90
+    },
+    {
+      "id": "ca6af768-d9d4-43e3-b595-30d9f1fab926",
+      "context": "Neighbouring building",
+      "width": null,
+      "p": [
+        44,
+        30
+      ],
+      "q": [
+        0,
+        30
+      ],
+      "n": [
+        0,
+        1
+      ],
+      "length": 44,
+      "bearing": 180
+    },
+    {
+      "id": "eb199c6f-73f8-46fb-9749-c18be4d2a0d7",
+      "context": "Lane",
+      "width": 5,
+      "p": [
+        0,
+        30
+      ],
+      "q": [
+        0,
+        0
+      ],
+      "n": [
+        -1,
+        0
+      ],
+      "length": 30,
+      "bearing": 270
+    }
+  ],
+  "rooms": [
+    [
+      "Reception",
+      "Public waiting",
+      "IT classroom 1",
+      "IT classroom 2",
+      "Teaching materials",
+      "Admin office 1",
+      "Shared washroom"
+    ],
+    [
+      "Public café",
+      "Café preparation",
+      "Café stock",
+      "Shared washroom"
+    ]
+  ],
+  "decisions": [
+    [
+      "Enquiry and shared waiting serve arriving students. Class sizes 20 + 20."
+    ],
+    [
+      "Orders and pickup share a counter. Food preparation and stock have separate spaces.",
+      "Use the common street entrance and stair while downstairs tenant rooms are closed."
+    ]
+  ],
+  "access": {
+    "room": "f1-r0",
+    "name": "Public café",
+    "level": 1,
+    "legs": [
+      {
+        "floor": 0,
+        "kind": "street",
+        "points": [
+          [
+            22,
+            -5
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            22,
+            0.7
+          ]
+        ]
+      },
+      {
+        "floor": 0,
+        "kind": "walk",
+        "points": [
+          [
+            22,
+            0.7
+          ],
+          [
+            22.049999999999997,
+            0.75
+          ],
+          [
+            16.95,
+            0.75
+          ],
+          [
+            16.95,
+            0.44999999999999996
+          ],
+          [
+            17,
+            0.44999999999999996
+          ]
+        ]
+      },
+      {
+        "floor": 0,
+        "kind": "stair",
+        "points": [
+          [
+            17,
+            0.44999999999999996
+          ],
+          [
+            17,
+            9.55
+          ]
+        ]
+      },
+      {
+        "floor": 1,
+        "kind": "walk",
+        "points": [
+          [
+            17,
+            9.55
+          ],
+          [
+            16.95,
+            9.45
+          ],
+          [
+            20.249999999999996,
+            9.45
+          ],
+          [
+            20.249999999999996,
+            15.15
+          ],
+          [
+            15.15,
+            15.15
+          ],
+          [
+            15.15,
+            14.85
+          ],
+          [
+            15.049999999999999,
+            14.85
+          ]
+        ]
+      }
+    ]
+  },
+  "retained": [
+    0
+  ],
+  "bookstore": true,
+  "unfamiliarUse": true,
+  "northRoad": {
+    "x": 22,
+    "z": -6,
+    "width": 12
+  },
+  "westRoad": {
+    "x": -2.5,
+    "z": 15,
+    "width": 5
+  },
+  "swappedEntrance": 3,
+  "legacy": true,
+  "printPreview": true,
+  "pageErrors": []
+}

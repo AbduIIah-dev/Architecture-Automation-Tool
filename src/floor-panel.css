@@ -1,0 +1,70 @@
+@media screen{
+#brief-form:has(.floors-grid){max-width:1160px;padding-top:16px}
+.floors-top,.share-intro,.floor-tabs,.use-selector,.row-action{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.floors-top,.share-intro{justify-content:space-between}
+.floors-top{margin-bottom:12px}
+.floors-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,31%);gap:20px;align-items:start}
+.floor-sheet,.floor-overview{min-width:0}
+.floor-sheet,.floor-summary,.floor-site{background:white;border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}
+.floor-summary,.floor-site,.floor-counts,.floor-extras,.use-selector,.floor-sheet>.choices{padding:16px 22px}
+.floor-summary,.floor-site{padding:18px}
+.floor-overview{position:sticky;top:0;max-height:calc(100dvh - 190px);overflow:auto}
+.floor-summary{border-top:3px solid var(--active)}
+.floor-site{margin-top:14px}
+.floors-grid h2{font-size:17px;letter-spacing:-.02em;margin:0 0 12px}
+.floors-grid small,.estimate,#share-check{display:block;font-size:12px;line-height:1.5;color:var(--muted)}
+.floors-grid .model-info{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.floors-grid #brief-note,.floors-grid #fit-note{font-size:13px;padding:10px;margin:10px 0 0}
+.floors-grid :is(#brief-note,#fit-note):empty{display:none}
+.floors-grid #share-check{margin-top:8px;color:var(--active);font-weight:700}
+.floors-grid #share-check.warning{color:#97420d}
+.floor-tabs button[aria-pressed=true],.floor-sheet button[aria-pressed=true]{background:#dff3ed;border-color:var(--active);color:#075750;font-weight:700}
+.use-selector{align-items:end;padding-bottom:12px}
+.use-selector>label{flex:1;min-width:170px}
+.use-selector button,.manage-use summary{margin-bottom:5px}
+.floors-grid .manage-use{margin:0;border:0;padding:0}
+.manage-use summary{padding:11px 4px;color:var(--active)}
+.manage-use[open]{flex-basis:100%}
+.floor-counts{background:#f2f9f7;border-top:1px solid #dfebe8}
+.people-head{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#brief-form .floors-grid label{margin:0;font-weight:600}
+#brief-form .floors-grid :is(input,select){min-width:0;font-weight:400}
+.share-intro{margin:10px 0 6px}
+.floor-extras .share-intro{margin:0}
+.allocation,.floor-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,32%) 92px;gap:0 15px;align-items:center;padding:6px 0;border-top:1px solid #e2ebe9}
+.allocation{margin-top:8px;padding:4px 0}
+.floors-grid label small{font-weight:400;margin-top:2px}
+.floors-grid .floor-group{padding:0 22px;border-top:1px solid var(--line);margin:0}
+.floor-group summary{padding:17px 0;font-size:16px}
+.floor-group[open] summary{color:var(--active)}
+.row-action{justify-content:flex-end;gap:3px}
+.row-action button,.allocation button{width:100%;min-height:36px;padding:7px;color:var(--active);font-weight:600}
+.row-action button[data-undo-suggestion]{padding:2px;font-size:12px;min-height:25px;border-color:transparent}
+.estimate{grid-column:1/-1;padding-bottom:6px}
+.estimate [data-source]{color:var(--active);font-weight:600}
+.floor-sheet [hidden]{display:none}
+.floors-grid .custom-line{grid-template-columns:1fr 1fr 78px auto}
+@media(max-width:880px){
+.floors-grid{grid-template-columns:1fr}
+.floor-overview{position:static;display:contents}
+.floor-summary{grid-row:1;display:grid;padding:12px}
+.floor-summary h2,.floor-summary .model-info{display:none}
+#summary{display:flex;gap:8px 16px;flex-wrap:wrap}
+#summary .mini-row{font-size:12px;margin-top:0}
+.floor-site{margin:0}
+}
+@media(max-width:600px){
+.floors-grid{gap:10px}
+.floors-grid .floor-group,.use-selector,.floor-counts,.floor-extras{padding-left:12px;padding-right:12px}
+.floor-row,.allocation{grid-template-columns:minmax(0,1fr) 92px 74px;column-gap:6px}
+.floor-row:has(select){grid-template-columns:minmax(0,1fr) 74px}
+.floor-row:has(select) label{grid-column:1/-1;margin:6px 0}
+.people-head{grid-template-columns:1fr;gap:4px}
+.floors-grid label,.row-action button,.allocation button{font-size:13px}
+.floors-grid .custom-line{grid-template-columns:1fr 1fr}
+.use-selector>label{min-width:130px}
+.use-selector button,.manage-use summary{font-size:12px;padding:10px 5px}
+.floor-tabs button{font-size:13px;padding:7px 9px}
+}
+}
+.row-warning{grid-column:1/-1;color:#97420d;font-size:13px;padding:4px 0}

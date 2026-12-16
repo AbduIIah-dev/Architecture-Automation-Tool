@@ -1,0 +1,7274 @@
+{
+  "version": 3,
+  "name": "Floor review retention",
+  "use": "Mixed-use",
+  "plot": {
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        45,
+        0
+      ],
+      [
+        45,
+        29
+      ],
+      [
+        0,
+        29
+      ]
+    ],
+    "edges": [
+      {
+        "id": "0cd5a28f-3f16-4708-b76d-16e51f81f6a2",
+        "context": "Road",
+        "width": null,
+        "p": [
+          0,
+          0
+        ],
+        "q": [
+          45,
+          0
+        ],
+        "n": [
+          0,
+          -1
+        ],
+        "length": 45,
+        "bearing": 0
+      },
+      {
+        "id": "9d5e1d57-c313-4efb-a099-18ca9f79ec50",
+        "context": "Unspecified",
+        "width": null,
+        "p": [
+          45,
+          0
+        ],
+        "q": [
+          45,
+          29
+        ],
+        "n": [
+          1,
+          0
+        ],
+        "length": 29,
+        "bearing": 90
+      },
+      {
+        "id": "196030ee-d2f3-45c6-b0e8-886518fbb413",
+        "context": "Unspecified",
+        "width": null,
+        "p": [
+          45,
+          29
+        ],
+        "q": [
+          0,
+          29
+        ],
+        "n": [
+          0,
+          1
+        ],
+        "length": 45,
+        "bearing": 180
+      },
+      {
+        "id": "c901da1e-e1fb-486c-92bf-c000060afebc",
+        "context": "Unspecified",
+        "width": null,
+        "p": [
+          0,
+          29
+        ],
+        "q": [
+          0,
+          0
+        ],
+        "n": [
+          -1,
+          0
+        ],
+        "length": 29,
+        "bearing": 270
+      }
+    ],
+    "closed": true,
+    "entrance": 0,
+    "north": 0,
+    "unit": "m",
+    "snap": true
+  },
+  "brief": {
+    "name": "Floor review retention",
+    "type": "Mixed-use",
+    "uses": [
+      "Workplace",
+      "Café"
+    ],
+    "setback": 0,
+    "people": null,
+    "staff": null,
+    "visitors": null,
+    "machines": [],
+    "seats": 6,
+    "consultations": 3,
+    "reception": true,
+    "bedrooms": 3,
+    "accessible": false,
+    "workstations": 12,
+    "meetings": 1,
+    "server": false,
+    "students": 12,
+    "shops": 2,
+    "advanced": {},
+    "descriptions": [
+      {
+        "text": "24 people in total, including 2 managers. Design the entire confirmed floor. Clients visit the office. Let Cedar decide the furniture arrangement.",
+        "fields": {
+          "uses": {
+            "value": "Workplace",
+            "source": "explicit"
+          },
+          "people": {
+            "value": "24",
+            "source": "explicit"
+          },
+          "managers": {
+            "value": "2",
+            "source": "explicit"
+          }
+        },
+        "corrections": {
+          "managers": {
+            "value": "2",
+            "source": "locked"
+          }
+        },
+        "method": "local",
+        "fieldStates": {
+          "people": {
+            "value": "24",
+            "policy": "specified",
+            "state": "specified"
+          },
+          "managers": {
+            "value": "2",
+            "policy": "locked",
+            "state": "locked"
+          },
+          "visitors": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "workPattern": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "meetingLayout": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "furniture": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          }
+        },
+        "policies": {
+          "managers": "locked"
+        },
+        "research": [
+          {
+            "status": "Source retrieved",
+            "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/workplace-strategies/project-guidance/space-reconfiguration-renovation-and-construction",
+            "section": "Work zones",
+            "evidence": "n for psychological wellbeing Provide a mix of work zones, as well as adjustable, reconfigurable furniture, to accommodate a variety of tasks and",
+            "action": "work-zones",
+            "impact": "Group focused workstations apart from collaborative and visitor seating.",
+            "designAssumptions": {
+              "journey": "Arrive → meet → collaborate or focus",
+              "equipment": "Grouped desks and lounge seating",
+              "adjacency": "Lounge at the daylit facade",
+              "privacy": "Shield quiet work from visitor movement"
+            },
+            "discovery": null,
+            "region": "unspecified",
+            "authority": "Imported design reference. Local rules require review.",
+            "retrieved": 1797009332,
+            "use": "Workplace"
+          }
+        ],
+        "prepared": "[{\"activityOptions\":[{\"activity\":\"Visitor reception\",\"role\":\"reception\",\"form\":\"open zone\",\"privacy\":\"public\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"common approach\",\"actor\":\"Staff / Meeting visitors\",\"count\":2,\"furniture\":\"counter, chair\"},{\"activity\":\"Meeting room 1\",\"role\":\"meeting\",\"form\":\"enclosed room\",\"privacy\":\"private\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"common approach\",\"actor\":\"Staff / Meeting visitors\",\"count\":4,\"furniture\":\"table, chair\"},{\"activity\":\"Project lounge\",\"role\":\"lounge\",\"form\":\"open zone\",\"privacy\":\"shared\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"common approach\",\"actor\":\"Staff / Meeting visitors\",\"count\":4,\"furniture\":\"sofa, table, chair\"},{\"activity\":\"Manager work area\",\"role\":\"manager\",\"form\":\"open zone\",\"privacy\":\"shared\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"common approach\",\"actor\":\"Staff / Meeting visitors\",\"count\":2,\"furniture\":\"desk, chair\"},{\"activity\":\"Team 1\",\"role\":\"work\",\"form\":\"open zone\",\"privacy\":\"shared\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"meeting\",\"actor\":\"Staff / Meeting visitors\",\"count\":8,\"furniture\":\"desk, chair\"},{\"activity\":\"Team 2\",\"role\":\"work\",\"form\":\"open zone\",\"privacy\":\"shared\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"meeting\",\"actor\":\"Staff / Meeting visitors\",\"count\":8,\"furniture\":\"desk, chair\"},{\"activity\":\"Team 3\",\"role\":\"work\",\"form\":\"open zone\",\"privacy\":\"shared\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"meeting\",\"actor\":\"Staff / Meeting visitors\",\"count\":6,\"furniture\":\"desk, chair\"},{\"activity\":\"Shared washroom\",\"role\":\"washroom\",\"form\":\"enclosed room\",\"privacy\":\"private\",\"hours\":\"Unspecified\",\"basis\":\"inferred\",\"near\":\"common approach\",\"actor\":\"Floor occupants\",\"count\":0,\"furniture\":\"wc, basin\"}],\"journeys\":[{\"use\":\"Workplace\",\"actors\":[\"Staff\",\"Meeting visitors\"],\"activities\":[\"Meet clients\",\"Work at desks\"],\"sequence\":[\"Entrance\",\"meeting\",\"work\"],\"near\":{\"work\":\"meeting\",\"server\":\"work\"},\"reason\":\"Meeting visitors use the public end of the suite. Staff workstations and equipment stay together.\"}],\"explicitRequirements\":{\"uses\":{\"value\":\"Workplace\",\"source\":\"explicit\"},\"people\":{\"value\":\"24\",\"source\":\"explicit\"},\"managers\":{\"value\":\"2\",\"source\":\"locked\"}},\"text\":\"24 people in total, including 2 managers. Design the entire confirmed floor. Clients visit the office. Let Cedar decide the furniture arrangement.\",\"locks\":{\"managers\":{\"value\":\"2\",\"source\":\"locked\"}},\"policies\":{\"managers\":\"locked\"},\"kind\":\"Software House\",\"uses\":[\"Workplace\",\"Café\"],\"floor\":0,\"polygon\":[[0,0],[45,0],[45,29],[0,29]],\"area\":1305,\"siteEdges\":[{\"context\":\"Road\",\"width\":null},{\"context\":\"Unspecified\",\"width\":null},{\"context\":\"Unspecified\",\"width\":null},{\"context\":\"Unspecified\",\"width\":null}],\"guidance\":[\"Meeting visitors use the public end of the suite. Staff workstations and equipment stay together.\"],\"applicableRules\":[],\"furniture\":[\"desk\",\"table\",\"chair\",\"sofa\",\"bed\",\"couch\",\"counter\",\"basin\",\"cabinet\",\"shelf\",\"wc\",\"rack\",\"stove\"]},\"unspecified\"]"
+      },
+      {
+        "text": "First floor par 12-seat public café hai. Shaam ko alag khula rahega.",
+        "fields": {
+          "uses": {
+            "value": "Café",
+            "source": "explicit"
+          },
+          "cafeSeats": {
+            "value": "12",
+            "source": "explicit"
+          },
+          "hours": {
+            "value": "Evening",
+            "source": "explicit"
+          },
+          "access": {
+            "value": "independent",
+            "source": "explicit"
+          }
+        },
+        "corrections": {},
+        "method": "ai",
+        "fieldStates": {
+          "people": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "managers": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "visitors": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "workPattern": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "meetingLayout": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          },
+          "furniture": {
+            "value": "",
+            "policy": "delegate",
+            "state": "unknown"
+          }
+        },
+        "research": [],
+        "programme": [
+          {
+            "actor": "Café guests / Kitchen staff",
+            "count": "0",
+            "hours": "Evening",
+            "activity": "Café preparation",
+            "privacy": "private",
+            "near": "cafe",
+            "separate": "Public approach outside private rooms",
+            "form": "enclosed room",
+            "furniture": "counter, basin",
+            "equipment": "",
+            "services": "Proposed room ventilation",
+            "route": "Entrance → cafe → prep → storage",
+            "basis": "inferred"
+          },
+          {
+            "actor": "Café guests / Kitchen staff",
+            "count": "0",
+            "hours": "Evening",
+            "activity": "Café stock",
+            "privacy": "private",
+            "near": "prep",
+            "separate": "Public approach outside private rooms",
+            "form": "enclosed room",
+            "furniture": "shelf",
+            "equipment": "",
+            "services": "Proposed room ventilation",
+            "route": "Entrance → cafe → prep → storage",
+            "basis": "inferred"
+          }
+        ],
+        "intent": {
+          "spaces": [
+            {
+              "name": "Public café",
+              "form": "enclosed room",
+              "seatCapacity": 12,
+              "privacy": "public",
+              "adjacent": "common approach"
+            },
+            {
+              "name": "Café preparation",
+              "form": "enclosed room",
+              "seatCapacity": 0,
+              "privacy": "private",
+              "adjacent": "cafe"
+            },
+            {
+              "name": "Café stock",
+              "form": "enclosed room",
+              "seatCapacity": 0,
+              "privacy": "private",
+              "adjacent": "prep"
+            },
+            {
+              "name": "Shared washroom",
+              "form": "enclosed room",
+              "seatCapacity": 0,
+              "privacy": "private",
+              "adjacent": "common approach"
+            }
+          ],
+          "meetingGroup": "face-to-face",
+          "preferred": "arrival",
+          "concepts": [
+            {
+              "strategy": "arrival",
+              "reason": "Guests order and collect at the dining counter. Staff use the preparation room and stock store."
+            },
+            {
+              "strategy": "neighbourhood",
+              "reason": "Give related teams shorter routes to shared facilities."
+            }
+          ],
+          "provider": "Ollama",
+          "model": "qwen2.5:0.5b"
+        },
+        "prepared": "[{\"activityOptions\":[{\"activity\":\"Public café\",\"role\":\"cafe\",\"form\":\"enclosed room\",\"privacy\":\"public\",\"hours\":\"Evening\",\"basis\":\"inferred\",\"near\":\"common approach\",\"actor\":\"Café guests / Kitchen staff\",\"count\":12,\"furniture\":\"counter, table, chair\"},{\"activity\":\"Café preparation\",\"role\":\"prep\",\"form\":\"enclosed room\",\"privacy\":\"private\",\"hours\":\"Evening\",\"basis\":\"inferred\",\"near\":\"cafe\",\"actor\":\"Café guests / Kitchen staff\",\"count\":0,\"furniture\":\"counter, basin\"},{\"activity\":\"Café stock\",\"role\":\"storage\",\"form\":\"enclosed room\",\"privacy\":\"private\",\"hours\":\"Evening\",\"basis\":\"inferred\",\"near\":\"prep\",\"actor\":\"Café guests / Kitchen staff\",\"count\":0,\"furniture\":\"shelf\"},{\"activity\":\"Shared washroom\",\"role\":\"washroom\",\"form\":\"enclosed room\",\"privacy\":\"private\",\"hours\":\"Evening\",\"basis\":\"inferred\",\"near\":\"common approach\",\"actor\":\"Floor occupants\",\"count\":0,\"furniture\":\"wc, basin\"}],\"journeys\":[{\"use\":\"Café\",\"actors\":[\"Café guests\",\"Kitchen staff\"],\"activities\":[\"Order\",\"Prepare food\",\"Collect orders\",\"Dine\"],\"sequence\":[\"Entrance\",\"cafe\",\"prep\",\"storage\"],\"near\":{\"prep\":\"cafe\",\"storage\":\"prep\"},\"reason\":\"Guests order and collect at the dining counter. Staff use the preparation room and stock store.\"}],\"explicitRequirements\":{\"uses\":{\"value\":\"Café\",\"source\":\"explicit\"},\"cafeSeats\":{\"value\":\"12\",\"source\":\"explicit\"},\"hours\":{\"value\":\"Evening\",\"source\":\"explicit\"},\"access\":{\"value\":\"independent\",\"source\":\"explicit\"}},\"text\":\"First floor par 12-seat public café hai. Shaam ko alag khula rahega.\",\"locks\":{},\"policies\":{},\"kind\":\"Software House\",\"uses\":[\"Workplace\",\"Café\"],\"floor\":1,\"polygon\":[[0,0],[45,0],[45,29],[0,29]],\"area\":1305,\"siteEdges\":[{\"context\":\"Road\",\"width\":null},{\"context\":\"Unspecified\",\"width\":null},{\"context\":\"Unspecified\",\"width\":null},{\"context\":\"Unspecified\",\"width\":null}],\"guidance\":[\"Guests order and collect at the dining counter. Staff use the preparation room and stock store.\"],\"applicableRules\":[],\"furniture\":[\"desk\",\"table\",\"chair\",\"sofa\",\"bed\",\"couch\",\"counter\",\"basin\",\"cabinet\",\"shelf\",\"wc\",\"rack\",\"stove\"]},\"unspecified\"]"
+      }
+    ],
+    "buildingKind": "Software House",
+    "descriptionCount": 2,
+    "floorPeople": [
+      24,
+      null
+    ],
+    "concept": "arrival",
+    "target": {
+      "mode": "full",
+      "floors": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            29
+          ],
+          [
+            0,
+            29
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            29
+          ],
+          [
+            0,
+            29
+          ]
+        ]
+      ],
+      "allowed": [
+        [
+          0,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          29
+        ],
+        [
+          0,
+          29
+        ]
+      ]
+    }
+  },
+  "width": 45,
+  "depth": 29,
+  "footprint": [
+    [
+      0,
+      0
+    ],
+    [
+      45,
+      0
+    ],
+    [
+      45,
+      29
+    ],
+    [
+      0,
+      29
+    ]
+  ],
+  "core": {
+    "id": "stair",
+    "type": "stair",
+    "name": "Stair core",
+    "x": 17,
+    "z": 0,
+    "w": 4,
+    "d": 10
+  },
+  "stacks": [
+    {
+      "x": 0,
+      "z": 0,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-0",
+      "type": "column",
+      "name": "Column C1",
+      "status": "Proposed",
+      "grid": "A1"
+    },
+    {
+      "x": 44.62,
+      "z": 0,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-1",
+      "type": "column",
+      "name": "Column C2",
+      "status": "Proposed",
+      "grid": "B1"
+    },
+    {
+      "x": 44.62,
+      "z": 28.62,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-2",
+      "type": "column",
+      "name": "Column C3",
+      "status": "Proposed",
+      "grid": "B2"
+    },
+    {
+      "x": 0,
+      "z": 28.62,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-3",
+      "type": "column",
+      "name": "Column C4",
+      "status": "Proposed",
+      "grid": "A2"
+    },
+    {
+      "x": 24,
+      "z": 0,
+      "w": 0.9,
+      "d": 1.2,
+      "id": "shaft",
+      "type": "shaft",
+      "name": "Service riser",
+      "status": "Proposed"
+    },
+    {
+      "x": 25,
+      "z": 0,
+      "w": 1.45,
+      "d": 1.2,
+      "maintenance": 0,
+      "id": "plant",
+      "type": "equipment",
+      "floor": 0,
+      "h": 1.65,
+      "name": "AHU-01 · supply plant",
+      "status": "Proposed"
+    },
+    {
+      "x": 30,
+      "z": 10,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-G3-1",
+      "grid": "G3-1",
+      "name": "Column G3-1",
+      "type": "column",
+      "status": "Proposed"
+    },
+    {
+      "x": 40,
+      "z": 10,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-G4-1",
+      "grid": "G4-1",
+      "name": "Column G4-1",
+      "type": "column",
+      "status": "Proposed"
+    },
+    {
+      "x": 10,
+      "z": 20,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-G1-2",
+      "grid": "G1-2",
+      "name": "Column G1-2",
+      "type": "column",
+      "status": "Proposed"
+    },
+    {
+      "x": 20,
+      "z": 20,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-G2-2",
+      "grid": "G2-2",
+      "name": "Column G2-2",
+      "type": "column",
+      "status": "Proposed"
+    },
+    {
+      "x": 30,
+      "z": 20,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-G3-2",
+      "grid": "G3-2",
+      "name": "Column G3-2",
+      "type": "column",
+      "status": "Proposed"
+    },
+    {
+      "x": 40,
+      "z": 20,
+      "w": 0.38,
+      "d": 0.38,
+      "id": "column-G4-2",
+      "grid": "G4-2",
+      "name": "Column G4-2",
+      "type": "column",
+      "status": "Proposed"
+    }
+  ],
+  "issues": [],
+  "floors": [
+    {
+      "id": "f0",
+      "name": "Ground floor",
+      "brief": "Workplace",
+      "items": [
+        {
+          "x": 39,
+          "z": 1,
+          "w": 6,
+          "d": 4.8,
+          "id": "f0-r2",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-03",
+          "name": "Project lounge",
+          "role": "lounge",
+          "tenant": "Workplace",
+          "open": true,
+          "approach": [
+            38.3,
+            2.05
+          ],
+          "accessSide": "West",
+          "accessAt": 1.05,
+          "zone": {
+            "id": "f0-r2-zone",
+            "floor": "f0",
+            "use": "lounge",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "sofa",
+          "name": "Project sofa",
+          "x": 40.45,
+          "z": 3.6,
+          "w": 1.85,
+          "d": 0.8,
+          "h": 0.48,
+          "rotation": 0,
+          "asset": "lounge-sofa",
+          "seats": 2,
+          "id": "f0-r2-piece0",
+          "room": "f0-r2"
+        },
+        {
+          "type": "furniture",
+          "kind": "table",
+          "name": "Laptop coffee table",
+          "x": 40.72,
+          "z": 2.84,
+          "w": 1.25,
+          "d": 0.55,
+          "h": 0.46,
+          "rotation": 0,
+          "id": "f0-r2-piece1",
+          "room": "f0-r2"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Discussion chair",
+          "x": 40.55,
+          "z": 1.75,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r2-piece2",
+          "room": "f0-r2"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Discussion chair",
+          "x": 41.7,
+          "z": 1.75,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r2-piece3",
+          "room": "f0-r2"
+        },
+        {
+          "x": 21,
+          "z": 2,
+          "w": 5,
+          "d": 4,
+          "id": "f0-r0",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-01",
+          "name": "Visitor reception",
+          "role": "reception",
+          "tenant": "Workplace",
+          "open": true,
+          "approach": [
+            26.7,
+            4.95
+          ],
+          "accessSide": "East",
+          "accessAt": 2.95,
+          "zone": {
+            "id": "f0-r0-zone",
+            "floor": "f0",
+            "use": "reception",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "counter",
+          "name": "Reception counter",
+          "x": 21.85,
+          "z": 2.95,
+          "w": 2,
+          "d": 0.78,
+          "h": 1.05,
+          "rotation": 0,
+          "id": "f0-r0-piece0",
+          "room": "f0-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Reception chair",
+          "x": 22.5,
+          "z": 4,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r0-piece1",
+          "room": "f0-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Visitor waiting chair",
+          "x": 24.6,
+          "z": 3.25,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r0-piece2",
+          "room": "f0-r0"
+        },
+        {
+          "x": 27,
+          "z": 0,
+          "w": 5,
+          "d": 4.4,
+          "id": "f0-r1",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-02",
+          "name": "Meeting room 1",
+          "role": "meeting",
+          "tenant": "Workplace",
+          "zone": {
+            "id": "f0-r1-zone",
+            "floor": "f0",
+            "use": "meeting",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "table",
+          "name": "Meeting table",
+          "x": 28.5,
+          "z": 1.55,
+          "w": 1.9,
+          "d": 1,
+          "h": 0.75,
+          "rotation": 0,
+          "designDecision": "Cedar · face-to-face",
+          "id": "f0-r1-piece0",
+          "room": "f0-r1"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Meeting chair",
+          "x": 28.66,
+          "z": 0.65,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r1-piece1",
+          "room": "f0-r1"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Meeting chair",
+          "x": 29.64,
+          "z": 0.65,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r1-piece2",
+          "room": "f0-r1"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Meeting chair",
+          "x": 28.66,
+          "z": 2.75,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r1-piece3",
+          "room": "f0-r1"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Meeting chair",
+          "x": 29.64,
+          "z": 2.75,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r1-piece4",
+          "room": "f0-r1"
+        },
+        {
+          "x": 38,
+          "z": 25.2,
+          "w": 6.5,
+          "d": 3.8,
+          "id": "f0-r3",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-04",
+          "name": "Manager work area",
+          "role": "manager",
+          "tenant": "Workplace",
+          "open": true,
+          "approach": [
+            41.25,
+            24.5
+          ],
+          "accessSide": "North",
+          "accessAt": 3.25,
+          "zone": {
+            "id": "f0-r3-zone",
+            "floor": "f0",
+            "use": "manager",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Manager workstation",
+          "x": 38.7,
+          "z": 25.95,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r3-piece0",
+          "room": "f0-r3"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 39.1,
+          "z": 26.89,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r3-piece1",
+          "room": "f0-r3"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Manager workstation",
+          "x": 41.85,
+          "z": 25.95,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r3-piece2",
+          "room": "f0-r3"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 42.25,
+          "z": 26.89,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r3-piece3",
+          "room": "f0-r3"
+        },
+        {
+          "x": 1,
+          "z": 23.8,
+          "w": 8.85,
+          "d": 5.2,
+          "id": "f0-r4",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-05",
+          "name": "Team 1",
+          "role": "work",
+          "tenant": "Workplace",
+          "open": true,
+          "approach": [
+            10.549999999999999,
+            24.85
+          ],
+          "accessSide": "East",
+          "accessAt": 1.05,
+          "zone": {
+            "id": "f0-r4-zone",
+            "floor": "f0",
+            "use": "work",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 1.7,
+          "z": 25.64,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r4-piece0",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 2.1,
+          "z": 24.71,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r4-piece1",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 1.7,
+          "z": 26.39,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r4-piece2",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 2.1,
+          "z": 27.29,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r4-piece3",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 3.3499999999999996,
+          "z": 25.64,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r4-piece4",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 3.7499999999999996,
+          "z": 24.71,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r4-piece5",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 3.3499999999999996,
+          "z": 26.39,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r4-piece6",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 3.7499999999999996,
+          "z": 27.29,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r4-piece7",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 5.85,
+          "z": 25.64,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r4-piece8",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 6.25,
+          "z": 24.71,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r4-piece9",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 5.85,
+          "z": 26.39,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r4-piece10",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 6.25,
+          "z": 27.29,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r4-piece11",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 7.499999999999999,
+          "z": 25.64,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r4-piece12",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 7.8999999999999995,
+          "z": 24.71,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r4-piece13",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 7.499999999999999,
+          "z": 26.39,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r4-piece14",
+          "room": "f0-r4"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 7.8999999999999995,
+          "z": 27.29,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r4-piece15",
+          "room": "f0-r4"
+        },
+        {
+          "x": 0,
+          "z": 18,
+          "w": 8.85,
+          "d": 5.2,
+          "id": "f0-r5",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-06",
+          "name": "Team 2",
+          "role": "work",
+          "tenant": "Workplace",
+          "open": true,
+          "approach": [
+            9.549999999999999,
+            19.05
+          ],
+          "accessSide": "East",
+          "accessAt": 1.05,
+          "zone": {
+            "id": "f0-r5-zone",
+            "floor": "f0",
+            "use": "work",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 0.7,
+          "z": 19.84,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r5-piece0",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 1.1,
+          "z": 18.91,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r5-piece1",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 0.7,
+          "z": 20.59,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r5-piece2",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 1.1,
+          "z": 21.490000000000002,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r5-piece3",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 2.3499999999999996,
+          "z": 19.84,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r5-piece4",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 2.7499999999999996,
+          "z": 18.91,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r5-piece5",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 2.3499999999999996,
+          "z": 20.59,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r5-piece6",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 2.7499999999999996,
+          "z": 21.490000000000002,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r5-piece7",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 4.85,
+          "z": 19.84,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r5-piece8",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 5.25,
+          "z": 18.91,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r5-piece9",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 4.85,
+          "z": 20.59,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r5-piece10",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 5.25,
+          "z": 21.490000000000002,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r5-piece11",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 6.499999999999999,
+          "z": 19.84,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r5-piece12",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 6.8999999999999995,
+          "z": 18.91,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r5-piece13",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 6.499999999999999,
+          "z": 20.59,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r5-piece14",
+          "room": "f0-r5"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 6.8999999999999995,
+          "z": 21.490000000000002,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r5-piece15",
+          "room": "f0-r5"
+        },
+        {
+          "x": 0,
+          "z": 12,
+          "w": 7.199999999999999,
+          "d": 5.2,
+          "id": "f0-r6",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-07",
+          "name": "Team 3",
+          "role": "work",
+          "tenant": "Workplace",
+          "open": true,
+          "approach": [
+            7.9,
+            13.05
+          ],
+          "accessSide": "East",
+          "accessAt": 1.05,
+          "zone": {
+            "id": "f0-r6-zone",
+            "floor": "f0",
+            "use": "work",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 0.7,
+          "z": 13.84,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r6-piece0",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 1.1,
+          "z": 12.91,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r6-piece1",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 0.7,
+          "z": 14.59,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r6-piece2",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 1.1,
+          "z": 15.49,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r6-piece3",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 2.3499999999999996,
+          "z": 13.84,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r6-piece4",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 2.7499999999999996,
+          "z": 12.91,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r6-piece5",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 2.3499999999999996,
+          "z": 14.59,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r6-piece6",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 2.7499999999999996,
+          "z": 15.49,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r6-piece7",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 4.85,
+          "z": 13.84,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 180,
+          "laptop": true,
+          "id": "f0-r6-piece8",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 5.25,
+          "z": 12.91,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "id": "f0-r6-piece9",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "desk",
+          "name": "Team workstation",
+          "x": 4.85,
+          "z": 14.59,
+          "w": 1.45,
+          "d": 0.74,
+          "h": 0.78,
+          "rotation": 0,
+          "laptop": true,
+          "id": "f0-r6-piece10",
+          "room": "f0-r6"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Task chair",
+          "x": 5.25,
+          "z": 15.49,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "id": "f0-r6-piece11",
+          "room": "f0-r6"
+        },
+        {
+          "x": 13,
+          "z": 0,
+          "w": 3.65,
+          "d": 3.8,
+          "id": "f0-r7",
+          "type": "room",
+          "floor": "f0",
+          "number": "G-08",
+          "name": "Shared washroom",
+          "role": "washroom",
+          "zone": {
+            "id": "f0-r7-zone",
+            "floor": "f0",
+            "use": "washroom",
+            "hours": null,
+            "tenant": "Workplace",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "wc",
+          "name": "WC 1",
+          "x": 13.75,
+          "z": 0.85,
+          "w": 0.52,
+          "d": 0.72,
+          "h": 0.46,
+          "rotation": 0,
+          "id": "f0-r7-piece0",
+          "room": "f0-r7"
+        },
+        {
+          "type": "furniture",
+          "kind": "basin",
+          "name": "Washbasin",
+          "x": 15.4,
+          "z": 0.7,
+          "w": 0.62,
+          "d": 0.48,
+          "h": 0.84,
+          "rotation": 0,
+          "id": "f0-r7-piece1",
+          "room": "f0-r7"
+        }
+      ],
+      "openings": [
+        {
+          "id": "entrance",
+          "wall": "f0-outer-0",
+          "at": 22.5,
+          "size": 1.8,
+          "type": "door",
+          "name": "Main entrance",
+          "entrance": true,
+          "hinge": "Left"
+        },
+        {
+          "id": "f0-r1-door",
+          "wall": "f0-r1-West",
+          "leaf": true,
+          "type": "door",
+          "name": "Meeting room 1 door",
+          "at": 2.2,
+          "size": 1.4,
+          "hinge": "Left"
+        },
+        {
+          "id": "f0-r7-door",
+          "wall": "f0-r7-South",
+          "leaf": true,
+          "type": "door",
+          "name": "Shared washroom door",
+          "at": 2.5999999999999988,
+          "size": 1.4,
+          "hinge": "Left"
+        },
+        {
+          "id": "f0-outer-0-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f0-outer-0",
+          "at": 2.0454545454545454,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-0-win1",
+          "type": "window",
+          "name": "Exterior window 2",
+          "wall": "f0-outer-0",
+          "at": 6.136363636363637,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-0-win2",
+          "type": "window",
+          "name": "Exterior window 3",
+          "wall": "f0-outer-0",
+          "at": 10.227272727272727,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-0-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f0-outer-0",
+          "at": 18.40909090909091,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-0-win7",
+          "type": "window",
+          "name": "Exterior window 8",
+          "wall": "f0-outer-0",
+          "at": 30.681818181818183,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-0-win8",
+          "type": "window",
+          "name": "Exterior window 9",
+          "wall": "f0-outer-0",
+          "at": 34.77272727272727,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-0-win9",
+          "type": "window",
+          "name": "Exterior window 10",
+          "wall": "f0-outer-0",
+          "at": 38.86363636363637,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-0-win10",
+          "type": "window",
+          "name": "Exterior window 11",
+          "wall": "f0-outer-0",
+          "at": 42.95454545454545,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-1-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f0-outer-1",
+          "at": 2.0714285714285716,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-1-win2",
+          "type": "window",
+          "name": "Exterior window 3",
+          "wall": "f0-outer-1",
+          "at": 10.357142857142858,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-1-win3",
+          "type": "window",
+          "name": "Exterior window 4",
+          "wall": "f0-outer-1",
+          "at": 14.5,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-1-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f0-outer-1",
+          "at": 18.642857142857142,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-1-win5",
+          "type": "window",
+          "name": "Exterior window 6",
+          "wall": "f0-outer-1",
+          "at": 22.785714285714285,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-1-win6",
+          "type": "window",
+          "name": "Exterior window 7",
+          "wall": "f0-outer-1",
+          "at": 26.928571428571427,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f0-outer-2",
+          "at": 2.0454545454545454,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win2",
+          "type": "window",
+          "name": "Exterior window 3",
+          "wall": "f0-outer-2",
+          "at": 10.227272727272727,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win3",
+          "type": "window",
+          "name": "Exterior window 4",
+          "wall": "f0-outer-2",
+          "at": 14.318181818181818,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f0-outer-2",
+          "at": 18.40909090909091,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win5",
+          "type": "window",
+          "name": "Exterior window 6",
+          "wall": "f0-outer-2",
+          "at": 22.5,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win6",
+          "type": "window",
+          "name": "Exterior window 7",
+          "wall": "f0-outer-2",
+          "at": 26.59090909090909,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win7",
+          "type": "window",
+          "name": "Exterior window 8",
+          "wall": "f0-outer-2",
+          "at": 30.681818181818183,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win9",
+          "type": "window",
+          "name": "Exterior window 10",
+          "wall": "f0-outer-2",
+          "at": 38.86363636363637,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-2-win10",
+          "type": "window",
+          "name": "Exterior window 11",
+          "wall": "f0-outer-2",
+          "at": 42.95454545454545,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-3-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f0-outer-3",
+          "at": 2.0714285714285716,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-3-win3",
+          "type": "window",
+          "name": "Exterior window 4",
+          "wall": "f0-outer-3",
+          "at": 14.5,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-3-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f0-outer-3",
+          "at": 18.642857142857142,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-3-win5",
+          "type": "window",
+          "name": "Exterior window 6",
+          "wall": "f0-outer-3",
+          "at": 22.785714285714285,
+          "size": 1.6
+        },
+        {
+          "id": "f0-outer-3-win6",
+          "type": "window",
+          "name": "Exterior window 7",
+          "wall": "f0-outer-3",
+          "at": 26.928571428571427,
+          "size": 1.6
+        }
+      ],
+      "programme": {
+        "journeys": [
+          {
+            "use": "Workplace",
+            "actors": [
+              "Staff",
+              "Meeting visitors"
+            ],
+            "activities": [
+              "Meet clients",
+              "Work at desks"
+            ],
+            "sequence": [
+              "Entrance",
+              "meeting",
+              "work"
+            ],
+            "near": {
+              "work": "meeting",
+              "server": "work"
+            },
+            "reason": "Meeting visitors use the public end of the suite. Staff workstations and equipment stay together."
+          }
+        ],
+        "activities": [
+          {
+            "activity": "Visitor reception",
+            "role": "reception",
+            "form": "open zone",
+            "privacy": "public",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "common approach"
+          },
+          {
+            "activity": "Meeting room 1",
+            "role": "meeting",
+            "form": "enclosed room",
+            "privacy": "private",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "common approach"
+          },
+          {
+            "activity": "Project lounge",
+            "role": "lounge",
+            "form": "open zone",
+            "privacy": "shared",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "common approach"
+          },
+          {
+            "activity": "Manager work area",
+            "role": "manager",
+            "form": "open zone",
+            "privacy": "shared",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "common approach"
+          },
+          {
+            "activity": "Team 1",
+            "role": "work",
+            "form": "open zone",
+            "privacy": "shared",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "meeting"
+          },
+          {
+            "activity": "Team 2",
+            "role": "work",
+            "form": "open zone",
+            "privacy": "shared",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "meeting"
+          },
+          {
+            "activity": "Team 3",
+            "role": "work",
+            "form": "open zone",
+            "privacy": "shared",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "meeting"
+          },
+          {
+            "activity": "Shared washroom",
+            "role": "washroom",
+            "form": "enclosed room",
+            "privacy": "private",
+            "hours": "Unspecified",
+            "basis": "inferred",
+            "near": "common approach"
+          }
+        ],
+        "provider": "local",
+        "interpreterProgramme": [],
+        "explicit": {
+          "uses": {
+            "value": "Workplace",
+            "source": "explicit"
+          },
+          "people": {
+            "value": "24",
+            "source": "explicit"
+          }
+        },
+        "suggestions": [
+          {
+            "name": "Visitor reception",
+            "role": "reception",
+            "area": 20
+          },
+          {
+            "name": "Meeting room 1",
+            "role": "meeting",
+            "area": 22
+          },
+          {
+            "name": "Project lounge",
+            "role": "lounge",
+            "area": 28.799999999999997
+          },
+          {
+            "name": "Manager work area",
+            "role": "manager",
+            "area": 24.7
+          },
+          {
+            "name": "Team 1",
+            "role": "work",
+            "area": 46.02
+          },
+          {
+            "name": "Team 2",
+            "role": "work",
+            "area": 46.02
+          },
+          {
+            "name": "Team 3",
+            "role": "work",
+            "area": 37.44
+          },
+          {
+            "name": "Shared washroom",
+            "role": "washroom",
+            "area": 13.87
+          }
+        ],
+        "assumptions": {},
+        "optional": [],
+        "actors": [
+          "Staff",
+          "Meeting visitors"
+        ],
+        "visitorSequence": [
+          "Entrance",
+          "meeting",
+          "work"
+        ]
+      },
+      "placement": [
+        {
+          "activity": "Project lounge",
+          "candidates": 932,
+          "tested": 1,
+          "selected": {
+            "x": 39,
+            "z": 1,
+            "w": 6,
+            "d": 4.8
+          }
+        },
+        {
+          "activity": "Visitor reception",
+          "candidates": 935,
+          "tested": 1,
+          "selected": {
+            "x": 21,
+            "z": 2,
+            "w": 5,
+            "d": 4
+          }
+        },
+        {
+          "activity": "Meeting room 1",
+          "candidates": 915,
+          "tested": 2,
+          "selected": {
+            "x": 27,
+            "z": 0,
+            "w": 5,
+            "d": 4.4
+          }
+        },
+        {
+          "activity": "Manager work area",
+          "candidates": 873,
+          "tested": 1,
+          "selected": {
+            "x": 38,
+            "z": 25.2,
+            "w": 6.5,
+            "d": 3.8
+          }
+        },
+        {
+          "activity": "Team 1",
+          "candidates": 699,
+          "tested": 1,
+          "selected": {
+            "x": 1,
+            "z": 23.8,
+            "w": 8.85,
+            "d": 5.2
+          }
+        },
+        {
+          "activity": "Team 2",
+          "candidates": 640,
+          "tested": 1,
+          "selected": {
+            "x": 0,
+            "z": 18,
+            "w": 8.85,
+            "d": 5.2
+          }
+        },
+        {
+          "activity": "Team 3",
+          "candidates": 616,
+          "tested": 1,
+          "selected": {
+            "x": 0,
+            "z": 12,
+            "w": 7.199999999999999,
+            "d": 5.2
+          }
+        },
+        {
+          "activity": "Shared washroom",
+          "candidates": 786,
+          "tested": 1,
+          "selected": {
+            "x": 13,
+            "z": 0,
+            "w": 3.65,
+            "d": 3.8
+          }
+        }
+      ],
+      "requirements": {
+        "uses": {
+          "value": "Workplace",
+          "source": "explicit"
+        },
+        "people": {
+          "value": "24",
+          "source": "explicit"
+        },
+        "managers": {
+          "value": "2",
+          "source": "locked"
+        }
+      },
+      "access": {
+        "preference": "suggest",
+        "public": "shared",
+        "source": "suggested",
+        "staff": "Within tenant suite",
+        "services": "Shared riser",
+        "issue": null,
+        "sharedCore": "stair",
+        "staffOnly": []
+      },
+      "decisions": [
+        "Meeting visitors use the public end of the suite. Staff workstations and equipment stay together.",
+        "Manager desks are included in the total. Separate cabins are an optional alternative."
+      ],
+      "beams": [
+        {
+          "from": "column-0",
+          "to": "column-3",
+          "p": [
+            0.19,
+            0.19
+          ],
+          "q": [
+            0.19,
+            28.810000000000002
+          ],
+          "span": 28.62,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-1",
+          "to": "column-2",
+          "p": [
+            44.809999999999995,
+            0.19
+          ],
+          "q": [
+            44.809999999999995,
+            28.810000000000002
+          ],
+          "span": 28.62,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-3",
+          "to": "column-2",
+          "p": [
+            0.19,
+            28.810000000000002
+          ],
+          "q": [
+            44.809999999999995,
+            28.810000000000002
+          ],
+          "span": 44.62,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G3-1",
+          "to": "column-G4-1",
+          "p": [
+            30.19,
+            10.19
+          ],
+          "q": [
+            40.19,
+            10.19
+          ],
+          "span": 9.999999999999996,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G3-1",
+          "to": "column-G3-2",
+          "p": [
+            30.19,
+            10.19
+          ],
+          "q": [
+            30.19,
+            20.19
+          ],
+          "span": 10.000000000000002,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G4-1",
+          "to": "column-G4-2",
+          "p": [
+            40.19,
+            10.19
+          ],
+          "q": [
+            40.19,
+            20.19
+          ],
+          "span": 10.000000000000002,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G1-2",
+          "to": "column-G2-2",
+          "p": [
+            10.19,
+            20.19
+          ],
+          "q": [
+            20.19,
+            20.19
+          ],
+          "span": 10.000000000000002,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G2-2",
+          "to": "column-G3-2",
+          "p": [
+            20.19,
+            20.19
+          ],
+          "q": [
+            30.19,
+            20.19
+          ],
+          "span": 10,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G3-2",
+          "to": "column-G4-2",
+          "p": [
+            30.19,
+            20.19
+          ],
+          "q": [
+            40.19,
+            20.19
+          ],
+          "span": 9.999999999999996,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        }
+      ],
+      "rejectedSpans": [
+        {
+          "from": "column-0",
+          "to": "column-1",
+          "reason": "Stair core",
+          "action": "Engineer an alternative load path around this opening."
+        }
+      ],
+      "structuralBasis": {
+        "use": "Workplace",
+        "levels": 2,
+        "framing": "Proposed column and beam grid",
+        "maximumModelledSpanM": 44.62,
+        "openings": [
+          "stair",
+          "shaft"
+        ],
+        "knownEquipmentDeadLoadKN": 0,
+        "assumption": "Equipment mass in kg × entered count × 9.80665 m/s². Unknown masses excluded. Floor, occupant, lateral and foundation demands pending.",
+        "soil": "Unknown",
+        "sectionCapacity": "Unverified",
+        "approval": "Engineering review required"
+      },
+      "hvac": {
+        "returnAir": {
+          "nodes": [
+            {
+              "id": "plant",
+              "kind": "AHU return inlet",
+              "floor": 0,
+              "point": [
+                25.725,
+                0.6
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "return-riser-0",
+              "kind": "return riser",
+              "floor": 0,
+              "point": [
+                24.216,
+                0.3
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "f0-r2-return",
+              "kind": "return grille",
+              "floor": 0,
+              "point": [
+                43.32,
+                4.4559999999999995
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "f0-r0-return",
+              "kind": "return grille",
+              "floor": 0,
+              "point": [
+                24.6,
+                4.88
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "f0-r1-return",
+              "kind": "return grille",
+              "floor": 0,
+              "point": [
+                30.6,
+                3.168
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "f0-r3-return",
+              "kind": "return grille",
+              "floor": 0,
+              "point": [
+                42.68,
+                27.936
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "f0-r4-return",
+              "kind": "return grille",
+              "floor": 0,
+              "point": [
+                7.372,
+                27.544
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "f0-r5-return",
+              "kind": "return grille",
+              "floor": 0,
+              "point": [
+                6.372,
+                21.744
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "f0-r6-return",
+              "kind": "return grille",
+              "floor": 0,
+              "point": [
+                5.183999999999999,
+                15.744
+              ],
+              "elevation": 3.24
+            }
+          ],
+          "links": [
+            {
+              "id": "return-riser-0-to-plant",
+              "from": "return-riser-0",
+              "to": "plant",
+              "points": [
+                [
+                  24.216,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.6
+                ],
+                [
+                  25.725,
+                  0.6
+                ]
+              ],
+              "clashes": [],
+              "length": 1.8090000000000004
+            },
+            {
+              "id": "f0-r2-return-to-return-riser-0",
+              "from": "f0-r2-return",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  43.32,
+                  4.4559999999999995
+                ],
+                [
+                  43.32,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": [],
+              "length": 23.259999999999998
+            },
+            {
+              "id": "f0-r0-return-to-return-riser-0",
+              "from": "f0-r0-return",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  24.6,
+                  4.88
+                ],
+                [
+                  24.6,
+                  0.65
+                ],
+                [
+                  24.216,
+                  0.65
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": [],
+              "length": 4.9639999999999995
+            },
+            {
+              "id": "f0-r1-return-to-return-riser-0",
+              "from": "f0-r1-return",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  30.6,
+                  3.168
+                ],
+                [
+                  30.6,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": [],
+              "length": 9.252
+            },
+            {
+              "id": "f0-r3-return-to-return-riser-0",
+              "from": "f0-r3-return",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  42.68,
+                  27.936
+                ],
+                [
+                  42.68,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": [],
+              "length": 46.099999999999994
+            },
+            {
+              "id": "f0-r4-return-to-return-riser-0",
+              "from": "f0-r4-return",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  7.372,
+                  27.544
+                ],
+                [
+                  7.372,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": [],
+              "length": 44.088
+            },
+            {
+              "id": "f0-r5-return-to-return-riser-0",
+              "from": "f0-r5-return",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  6.372,
+                  21.744
+                ],
+                [
+                  6.372,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": [],
+              "length": 39.288
+            },
+            {
+              "id": "f0-r6-return-to-return-riser-0",
+              "from": "f0-r6-return",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  5.183999999999999,
+                  15.744
+                ],
+                [
+                  5.183999999999999,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": [],
+              "length": 34.476
+            }
+          ],
+          "routes": [
+            {
+              "id": "f0-r2-return",
+              "room": "f0-r2",
+              "endpoint": "plant",
+              "chain": [
+                "f0-r2-return-to-return-riser-0",
+                "return-riser-0-to-plant"
+              ],
+              "points": [
+                [
+                  43.32,
+                  4.4559999999999995
+                ],
+                [
+                  43.32,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            },
+            {
+              "id": "f0-r0-return",
+              "room": "f0-r0",
+              "endpoint": "plant",
+              "chain": [
+                "f0-r0-return-to-return-riser-0",
+                "return-riser-0-to-plant"
+              ],
+              "points": [
+                [
+                  24.6,
+                  4.88
+                ],
+                [
+                  24.6,
+                  0.65
+                ],
+                [
+                  24.216,
+                  0.65
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            },
+            {
+              "id": "f0-r1-return",
+              "room": "f0-r1",
+              "endpoint": "plant",
+              "chain": [
+                "f0-r1-return-to-return-riser-0",
+                "return-riser-0-to-plant"
+              ],
+              "points": [
+                [
+                  30.6,
+                  3.168
+                ],
+                [
+                  30.6,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            },
+            {
+              "id": "f0-r3-return",
+              "room": "f0-r3",
+              "endpoint": "plant",
+              "chain": [
+                "f0-r3-return-to-return-riser-0",
+                "return-riser-0-to-plant"
+              ],
+              "points": [
+                [
+                  42.68,
+                  27.936
+                ],
+                [
+                  42.68,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            },
+            {
+              "id": "f0-r4-return",
+              "room": "f0-r4",
+              "endpoint": "plant",
+              "chain": [
+                "f0-r4-return-to-return-riser-0",
+                "return-riser-0-to-plant"
+              ],
+              "points": [
+                [
+                  7.372,
+                  27.544
+                ],
+                [
+                  7.372,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            },
+            {
+              "id": "f0-r5-return",
+              "room": "f0-r5",
+              "endpoint": "plant",
+              "chain": [
+                "f0-r5-return-to-return-riser-0",
+                "return-riser-0-to-plant"
+              ],
+              "points": [
+                [
+                  6.372,
+                  21.744
+                ],
+                [
+                  6.372,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            },
+            {
+              "id": "f0-r6-return",
+              "room": "f0-r6",
+              "endpoint": "plant",
+              "chain": [
+                "f0-r6-return-to-return-riser-0",
+                "return-riser-0-to-plant"
+              ],
+              "points": [
+                [
+                  5.183999999999999,
+                  15.744
+                ],
+                [
+                  5.183999999999999,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            }
+          ],
+          "purpose": "Return air to AHU"
+        },
+        "extract": {
+          "nodes": [
+            {
+              "id": "EX-01",
+              "kind": "roof discharge",
+              "floor": 2,
+              "elevation": 8.2,
+              "point": [
+                24.702,
+                0.8999999999999999
+              ]
+            },
+            {
+              "id": "extract-riser-1",
+              "kind": "extract riser",
+              "floor": 1,
+              "elevation": 6.77,
+              "point": [
+                24.702,
+                0.8999999999999999
+              ]
+            },
+            {
+              "id": "extract-riser-0",
+              "kind": "extract riser",
+              "floor": 0,
+              "elevation": 2.97,
+              "point": [
+                24.702,
+                0.8999999999999999
+              ]
+            },
+            {
+              "id": "f0-r7-extract",
+              "kind": "extract grille",
+              "floor": 0,
+              "elevation": 2.97,
+              "point": [
+                13.7,
+                3.15
+              ]
+            }
+          ],
+          "links": [
+            {
+              "id": "extract-up-1",
+              "from": "extract-riser-1",
+              "to": "EX-01",
+              "points": [
+                [
+                  24.702,
+                  0.8999999999999999
+                ],
+                [
+                  24.702,
+                  0.8999999999999999
+                ]
+              ],
+              "clashes": []
+            },
+            {
+              "id": "extract-up-0",
+              "from": "extract-riser-0",
+              "to": "extract-riser-1",
+              "points": [
+                [
+                  24.702,
+                  0.8999999999999999
+                ],
+                [
+                  24.702,
+                  0.8999999999999999
+                ]
+              ],
+              "clashes": []
+            },
+            {
+              "id": "f0-r7-extract-branch",
+              "from": "f0-r7-extract",
+              "to": "extract-riser-0",
+              "points": [
+                [
+                  13.7,
+                  3.15
+                ],
+                [
+                  13.7,
+                  0.8999999999999999
+                ],
+                [
+                  24.702,
+                  0.8999999999999999
+                ]
+              ],
+              "clashes": [],
+              "length": 13.252000000000002
+            }
+          ],
+          "routes": [
+            {
+              "id": "f0-r7-extract",
+              "room": "f0-r7",
+              "chain": [
+                "f0-r7-extract-branch",
+                "extract-up-0",
+                "extract-up-1"
+              ],
+              "endpoint": "EX-01",
+              "points": [
+                [
+                  13.7,
+                  3.15
+                ],
+                [
+                  13.7,
+                  0.8999999999999999
+                ],
+                [
+                  24.702,
+                  0.8999999999999999
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            }
+          ]
+        },
+        "system": "Central mechanical supply",
+        "sizing": "Engineering review required",
+        "signature": "[4,2,[{\"x\":0,\"z\":0,\"w\":0.38,\"d\":0.38,\"id\":\"column-0\",\"type\":\"column\",\"name\":\"Column C1\",\"status\":\"Proposed\",\"grid\":\"A1\"},{\"x\":44.62,\"z\":0,\"w\":0.38,\"d\":0.38,\"id\":\"column-1\",\"type\":\"column\",\"name\":\"Column C2\",\"status\":\"Proposed\",\"grid\":\"B1\"},{\"x\":44.62,\"z\":28.62,\"w\":0.38,\"d\":0.38,\"id\":\"column-2\",\"type\":\"column\",\"name\":\"Column C3\",\"status\":\"Proposed\",\"grid\":\"B2\"},{\"x\":0,\"z\":28.62,\"w\":0.38,\"d\":0.38,\"id\":\"column-3\",\"type\":\"column\",\"name\":\"Column C4\",\"status\":\"Proposed\",\"grid\":\"A2\"},{\"x\":24,\"z\":0,\"w\":0.9,\"d\":1.2,\"id\":\"shaft\",\"type\":\"shaft\",\"name\":\"Service riser\",\"status\":\"Proposed\"},{\"x\":25,\"z\":0,\"w\":1.45,\"d\":1.2,\"maintenance\":0,\"id\":\"plant\",\"type\":\"equipment\",\"floor\":0,\"h\":1.65,\"name\":\"AHU-01 · supply plant\",\"status\":\"Proposed\"},{\"x\":30,\"z\":10,\"w\":0.38,\"d\":0.38,\"id\":\"column-G3-1\",\"grid\":\"G3-1\",\"name\":\"Column G3-1\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":40,\"z\":10,\"w\":0.38,\"d\":0.38,\"id\":\"column-G4-1\",\"grid\":\"G4-1\",\"name\":\"Column G4-1\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":10,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G1-2\",\"grid\":\"G1-2\",\"name\":\"Column G1-2\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":20,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G2-2\",\"grid\":\"G2-2\",\"name\":\"Column G2-2\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":30,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G3-2\",\"grid\":\"G3-2\",\"name\":\"Column G3-2\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":40,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G4-2\",\"grid\":\"G4-2\",\"name\":\"Column G4-2\",\"type\":\"column\",\"status\":\"Proposed\"}],{\"id\":\"stair\",\"type\":\"stair\",\"name\":\"Stair core\",\"x\":17,\"z\":0,\"w\":4,\"d\":10},[[0,0],[45,0],[45,29],[0,29]],[[\"f0-r2\",\"Project lounge\",39,1,6,4.8],[\"f0-r0\",\"Visitor reception\",21,2,5,4],[\"f0-r1\",\"Meeting room 1\",27,0,5,4.4],[\"f0-r3\",\"Manager work area\",38,25.2,6.5,3.8],[\"f0-r4\",\"Team 1\",1,23.8,8.85,5.2],[\"f0-r5\",\"Team 2\",0,18,8.85,5.2],[\"f0-r6\",\"Team 3\",0,12,7.199999999999999,5.2],[\"f0-r7\",\"Shared washroom\",13,0,3.65,3.8]]]",
+        "nodes": [
+          {
+            "id": "plant",
+            "kind": "equipment",
+            "point": [
+              25.725,
+              0.6
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "shaft-0",
+            "kind": "riser",
+            "point": [
+              24.45,
+              0.6
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-header",
+            "kind": "distribution header",
+            "point": [
+              24.45,
+              2.2
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r2-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              42,
+              3.4
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r0-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              23.5,
+              4
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r1-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              29.5,
+              2.2
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r3-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              41.25,
+              27.099999999999998
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r4-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              5.425,
+              26.400000000000002
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r5-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              4.425,
+              20.6
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r6-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              3.5999999999999996,
+              14.6
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r7-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              14.825,
+              1.9
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          }
+        ],
+        "links": [
+          {
+            "id": "plant-feed",
+            "from": "plant",
+            "to": "shaft-0",
+            "kind": "feed",
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ]
+            ],
+            "clashes": [],
+            "length": 1.2750000000000021,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-main",
+            "from": "shaft-0",
+            "to": "f0-header",
+            "kind": "main duct",
+            "points": [
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ]
+            ],
+            "clashes": [],
+            "length": 1.6,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r2-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r2-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                3.4
+              ],
+              [
+                42,
+                3.4
+              ]
+            ],
+            "clashes": [],
+            "length": 18.75,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r0-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r0-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                4
+              ],
+              [
+                23.5,
+                4
+              ]
+            ],
+            "clashes": [],
+            "length": 2.749999999999999,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r1-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r1-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                29.5,
+                2.2
+              ]
+            ],
+            "clashes": [],
+            "length": 5.050000000000001,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r3-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r3-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.65
+              ],
+              [
+                41.25,
+                9.65
+              ],
+              [
+                41.25,
+                27.099999999999998
+              ]
+            ],
+            "clashes": [],
+            "length": 41.699999999999996,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r4-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r4-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.65
+              ],
+              [
+                5.425,
+                9.65
+              ],
+              [
+                5.425,
+                26.400000000000002
+              ]
+            ],
+            "clashes": [],
+            "length": 43.224999999999994,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r5-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r5-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                20.6
+              ],
+              [
+                4.425,
+                20.6
+              ]
+            ],
+            "clashes": [],
+            "length": 38.425,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r6-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r6-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                14.6
+              ],
+              [
+                3.5999999999999996,
+                14.6
+              ]
+            ],
+            "clashes": [],
+            "length": 33.25,
+            "status": "Proposed"
+          },
+          {
+            "id": "f0-r7-zone-branch",
+            "from": "f0-header",
+            "to": "f0-r7-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                14.825,
+                9.35
+              ],
+              [
+                14.825,
+                1.9
+              ]
+            ],
+            "clashes": [],
+            "length": 24.224999999999998,
+            "status": "Proposed"
+          }
+        ],
+        "routes": [
+          {
+            "id": "f0-r2-zone-supply",
+            "room": "f0-r2",
+            "floor": "f0",
+            "name": "Project lounge supply",
+            "target": [
+              42,
+              3.4
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                3.4
+              ],
+              [
+                42,
+                3.4
+              ]
+            ],
+            "chain": [
+              "f0-r2-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f0-r0-zone-supply",
+            "room": "f0-r0",
+            "floor": "f0",
+            "name": "Visitor reception supply",
+            "target": [
+              23.5,
+              4
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                4
+              ],
+              [
+                23.5,
+                4
+              ]
+            ],
+            "chain": [
+              "f0-r0-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f0-r1-zone-supply",
+            "room": "f0-r1",
+            "floor": "f0",
+            "name": "Meeting room 1 supply",
+            "target": [
+              29.5,
+              2.2
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                29.5,
+                2.2
+              ]
+            ],
+            "chain": [
+              "f0-r1-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f0-r3-zone-supply",
+            "room": "f0-r3",
+            "floor": "f0",
+            "name": "Manager work area supply",
+            "target": [
+              41.25,
+              27.099999999999998
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.65
+              ],
+              [
+                41.25,
+                9.65
+              ],
+              [
+                41.25,
+                27.099999999999998
+              ]
+            ],
+            "chain": [
+              "f0-r3-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f0-r4-zone-supply",
+            "room": "f0-r4",
+            "floor": "f0",
+            "name": "Team 1 supply",
+            "target": [
+              5.425,
+              26.400000000000002
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.65
+              ],
+              [
+                5.425,
+                9.65
+              ],
+              [
+                5.425,
+                26.400000000000002
+              ]
+            ],
+            "chain": [
+              "f0-r4-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f0-r5-zone-supply",
+            "room": "f0-r5",
+            "floor": "f0",
+            "name": "Team 2 supply",
+            "target": [
+              4.425,
+              20.6
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                20.6
+              ],
+              [
+                4.425,
+                20.6
+              ]
+            ],
+            "chain": [
+              "f0-r5-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f0-r6-zone-supply",
+            "room": "f0-r6",
+            "floor": "f0",
+            "name": "Team 3 supply",
+            "target": [
+              3.5999999999999996,
+              14.6
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                14.6
+              ],
+              [
+                3.5999999999999996,
+                14.6
+              ]
+            ],
+            "chain": [
+              "f0-r6-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f0-r7-zone-supply",
+            "room": "f0-r7",
+            "floor": "f0",
+            "name": "Shared washroom supply",
+            "target": [
+              14.825,
+              1.9
+            ],
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                14.825,
+                9.35
+              ],
+              [
+                14.825,
+                1.9
+              ]
+            ],
+            "chain": [
+              "f0-r7-zone-branch",
+              "f0-main",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          }
+        ],
+        "status": "Proposed",
+        "operation": {
+          "tenant": "Workplace",
+          "hours": null,
+          "preference": null,
+          "afterHoursControl": null
+        }
+      },
+      "supports": [
+        {
+          "id": "column-0-f0",
+          "column": "column-0",
+          "grid": "A1",
+          "floor": "f0",
+          "x": 0,
+          "z": 0,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-1-f0",
+          "column": "column-1",
+          "grid": "B1",
+          "floor": "f0",
+          "x": 44.62,
+          "z": 0,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-2-f0",
+          "column": "column-2",
+          "grid": "B2",
+          "floor": "f0",
+          "x": 44.62,
+          "z": 28.62,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-3-f0",
+          "column": "column-3",
+          "grid": "A2",
+          "floor": "f0",
+          "x": 0,
+          "z": 28.62,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G3-1-f0",
+          "column": "column-G3-1",
+          "grid": "G3-1",
+          "floor": "f0",
+          "x": 30,
+          "z": 10,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G4-1-f0",
+          "column": "column-G4-1",
+          "grid": "G4-1",
+          "floor": "f0",
+          "x": 40,
+          "z": 10,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G1-2-f0",
+          "column": "column-G1-2",
+          "grid": "G1-2",
+          "floor": "f0",
+          "x": 10,
+          "z": 20,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G2-2-f0",
+          "column": "column-G2-2",
+          "grid": "G2-2",
+          "floor": "f0",
+          "x": 20,
+          "z": 20,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G3-2-f0",
+          "column": "column-G3-2",
+          "grid": "G3-2",
+          "floor": "f0",
+          "x": 30,
+          "z": 20,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G4-2-f0",
+          "column": "column-G4-2",
+          "grid": "G4-2",
+          "floor": "f0",
+          "x": 40,
+          "z": 20,
+          "status": "Proposed"
+        }
+      ],
+      "circulation": [
+        {
+          "id": "f0-r2-access",
+          "room": "f0-r2",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              23.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              23.400000000000002,
+              1.8
+            ],
+            [
+              26.6,
+              1.8
+            ],
+            [
+              26.6,
+              5.000000000000001
+            ],
+            [
+              39.400000000000006,
+              5.000000000000001
+            ],
+            [
+              39.400000000000006,
+              3.4000000000000004
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f0-r0-access",
+          "room": "f0-r0",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              3.8000000000000003
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f0-r1-access",
+          "room": "f0-r1",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              23.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              23.400000000000002,
+              1.8
+            ],
+            [
+              26.6,
+              1.8
+            ],
+            [
+              26.6,
+              2.2
+            ],
+            [
+              27.400000000000002,
+              2.2
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f0-r3-access",
+          "room": "f0-r3",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              23.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              23.400000000000002,
+              1.8
+            ],
+            [
+              26.6,
+              1.8
+            ],
+            [
+              26.6,
+              5.000000000000001
+            ],
+            [
+              38.2,
+              5.000000000000001
+            ],
+            [
+              38.2,
+              27
+            ],
+            [
+              38.60000000000001,
+              27
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f0-r4-access",
+          "room": "f0-r4",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              9.4
+            ],
+            [
+              4.2,
+              9.4
+            ],
+            [
+              4.2,
+              21.8
+            ],
+            [
+              3.8000000000000003,
+              21.8
+            ],
+            [
+              3.8000000000000003,
+              22.6
+            ],
+            [
+              1.4000000000000001,
+              22.6
+            ],
+            [
+              1.4000000000000001,
+              26.6
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f0-r5-access",
+          "room": "f0-r5",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              9.4
+            ],
+            [
+              8.6,
+              9.4
+            ],
+            [
+              8.6,
+              20.6
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f0-r6-access",
+          "room": "f0-r6",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              9.4
+            ],
+            [
+              6.6000000000000005,
+              9.4
+            ],
+            [
+              6.6000000000000005,
+              14.6
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f0-r7-access",
+          "room": "f0-r7",
+          "points": [
+            [
+              22.6,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              0.6000000000000001
+            ],
+            [
+              21.400000000000002,
+              9.4
+            ],
+            [
+              15.4,
+              9.4
+            ],
+            [
+              15.4,
+              3.4000000000000004
+            ]
+          ],
+          "status": "Pedestrian route"
+        }
+      ],
+      "accessIssues": [],
+      "liftRoutes": [],
+      "corridors": [
+        {
+          "outer": [
+            [
+              22.1,
+              10.1
+            ],
+            [
+              9.3,
+              10.1
+            ],
+            [
+              9.3,
+              21.3
+            ],
+            [
+              8.85,
+              21.3
+            ],
+            [
+              8.85,
+              18
+            ],
+            [
+              7.9,
+              18
+            ],
+            [
+              7.9,
+              10.1
+            ],
+            [
+              7.3,
+              10.1
+            ],
+            [
+              7.3,
+              15.3
+            ],
+            [
+              7.2,
+              15.3
+            ],
+            [
+              7.2,
+              12
+            ],
+            [
+              5.9,
+              12
+            ],
+            [
+              5.9,
+              10.1
+            ],
+            [
+              4.9,
+              10.1
+            ],
+            [
+              4.9,
+              12
+            ],
+            [
+              3.5,
+              12
+            ],
+            [
+              3.5,
+              8.7
+            ],
+            [
+              14.7,
+              8.7
+            ],
+            [
+              14.7,
+              3.8
+            ],
+            [
+              16.1,
+              3.8
+            ],
+            [
+              16.1,
+              8.7
+            ],
+            [
+              17,
+              8.7
+            ],
+            [
+              17,
+              10
+            ],
+            [
+              21,
+              10
+            ],
+            [
+              21,
+              6
+            ],
+            [
+              22.1,
+              6
+            ]
+          ],
+          "holes": []
+        },
+        {
+          "outer": [
+            [
+              4.5,
+              23.3
+            ],
+            [
+              2.1,
+              23.3
+            ],
+            [
+              2.1,
+              23.8
+            ],
+            [
+              1,
+              23.8
+            ],
+            [
+              1,
+              27.3
+            ],
+            [
+              0.7,
+              27.3
+            ],
+            [
+              0.7,
+              23.2
+            ],
+            [
+              4.5,
+              23.2
+            ]
+          ],
+          "holes": []
+        },
+        {
+          "outer": [
+            [
+              4.9,
+              18
+            ],
+            [
+              3.5,
+              18
+            ],
+            [
+              3.5,
+              17.2
+            ],
+            [
+              4.9,
+              17.2
+            ]
+          ],
+          "holes": []
+        },
+        {
+          "outer": [
+            [
+              24,
+              1.2
+            ],
+            [
+              24.9,
+              1.2
+            ],
+            [
+              24.9,
+              1.1
+            ],
+            [
+              25,
+              1.1
+            ],
+            [
+              25,
+              1.2
+            ],
+            [
+              26.45,
+              1.2
+            ],
+            [
+              26.45,
+              1.1
+            ],
+            [
+              27,
+              1.1
+            ],
+            [
+              27,
+              4.4
+            ],
+            [
+              32,
+              4.4
+            ],
+            [
+              32,
+              4.3
+            ],
+            [
+              38.7,
+              4.3
+            ],
+            [
+              38.7,
+              2.7
+            ],
+            [
+              39,
+              2.7
+            ],
+            [
+              39,
+              5.7
+            ],
+            [
+              38.9,
+              5.7
+            ],
+            [
+              38.9,
+              25.2
+            ],
+            [
+              38,
+              25.2
+            ],
+            [
+              38,
+              27.7
+            ],
+            [
+              37.5,
+              27.7
+            ],
+            [
+              37.5,
+              5.7
+            ],
+            [
+              26,
+              5.7
+            ],
+            [
+              26,
+              2
+            ],
+            [
+              22.7,
+              2
+            ],
+            [
+              22.7,
+              1.3
+            ],
+            [
+              22.1,
+              1.3
+            ],
+            [
+              22.1,
+              2
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              21,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "publicRoute": {
+        "room": "f0-r2",
+        "name": "Project lounge",
+        "level": 0,
+        "legs": [
+          {
+            "floor": 0,
+            "kind": "street",
+            "points": [
+              [
+                22.5,
+                -3
+              ],
+              [
+                22.5,
+                0
+              ],
+              [
+                22.5,
+                0.7
+              ]
+            ]
+          },
+          {
+            "floor": 0,
+            "kind": "walk",
+            "points": [
+              [
+                22.5,
+                0.7
+              ],
+              [
+                22.65,
+                0.75
+              ],
+              [
+                23.549999999999997,
+                0.75
+              ],
+              [
+                23.549999999999997,
+                1.65
+              ],
+              [
+                26.549999999999997,
+                1.65
+              ],
+              [
+                26.549999999999997,
+                4.95
+              ],
+              [
+                39.449999999999996,
+                4.95
+              ],
+              [
+                39.449999999999996,
+                1.65
+              ],
+              [
+                39.5,
+                1.5
+              ]
+            ]
+          }
+        ]
+      },
+      "activityChecks": {
+        "flags": [],
+        "routes": [
+          {
+            "name": "Road entry → reception → project lounge",
+            "stops": [
+              [
+                22.6,
+                0.6000000000000001
+              ],
+              [
+                21.35,
+                3.3400000000000003
+              ],
+              [
+                41.375,
+                4.9
+              ]
+            ],
+            "points": [
+              [
+                22.6,
+                0.6000000000000001
+              ],
+              [
+                22.65,
+                0.75
+              ],
+              [
+                21.45,
+                0.75
+              ],
+              [
+                21.45,
+                3.4499999999999997
+              ],
+              [
+                21.35,
+                3.3400000000000003
+              ],
+              [
+                21.35,
+                3.3400000000000003
+              ],
+              [
+                21.45,
+                3.4499999999999997
+              ],
+              [
+                21.45,
+                4.05
+              ],
+              [
+                22.049999999999997,
+                4.05
+              ],
+              [
+                22.049999999999997,
+                4.95
+              ],
+              [
+                41.25,
+                4.95
+              ],
+              [
+                41.375,
+                4.9
+              ]
+            ]
+          }
+        ]
+      },
+      "slab": [
+        {
+          "outer": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              0
+            ],
+            [
+              45,
+              29
+            ],
+            [
+              0,
+              29
+            ]
+          ],
+          "holes": []
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "name": "Level 1",
+      "brief": "Café",
+      "items": [
+        {
+          "x": 8,
+          "z": 3,
+          "w": 8.35,
+          "d": 10.7,
+          "id": "f1-r0",
+          "type": "room",
+          "floor": "f1",
+          "number": "L1-01",
+          "name": "Public café",
+          "role": "cafe",
+          "tenant": "Café",
+          "zone": {
+            "id": "f1-r0-zone",
+            "floor": "f1",
+            "use": "cafe",
+            "hours": "Evening",
+            "tenant": "Café",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "counter",
+          "name": "Order and pickup",
+          "x": 9,
+          "z": 4.1,
+          "w": 2,
+          "d": 0.78,
+          "h": 1.05,
+          "rotation": 0,
+          "id": "f1-r0-piece0",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "table",
+          "name": "Shared café table",
+          "x": 9,
+          "z": 6.7,
+          "w": 3.35,
+          "d": 0.7,
+          "h": 0.73,
+          "rotation": 0,
+          "id": "f1-r0-piece1",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 9.2,
+          "z": 5.92,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "seats": 1,
+          "id": "f1-r0-piece2",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 9.2,
+          "z": 7.53,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "seats": 1,
+          "id": "f1-r0-piece3",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 11.45,
+          "z": 5.92,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "seats": 1,
+          "id": "f1-r0-piece4",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 11.45,
+          "z": 7.53,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "seats": 1,
+          "id": "f1-r0-piece5",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "table",
+          "name": "Café table 3",
+          "x": 13.5,
+          "z": 6.7,
+          "w": 1.1,
+          "d": 0.7,
+          "h": 0.73,
+          "rotation": 0,
+          "id": "f1-r0-piece6",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 13.7,
+          "z": 5.92,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "seats": 1,
+          "id": "f1-r0-piece7",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 13.7,
+          "z": 7.53,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "seats": 1,
+          "id": "f1-r0-piece8",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "table",
+          "name": "Café table 4",
+          "x": 9,
+          "z": 10.3,
+          "w": 1.1,
+          "d": 0.7,
+          "h": 0.73,
+          "rotation": 0,
+          "id": "f1-r0-piece9",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 9.2,
+          "z": 9.52,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "seats": 1,
+          "id": "f1-r0-piece10",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 9.2,
+          "z": 11.13,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "seats": 1,
+          "id": "f1-r0-piece11",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "table",
+          "name": "Café table 5",
+          "x": 11.25,
+          "z": 10.3,
+          "w": 1.1,
+          "d": 0.7,
+          "h": 0.73,
+          "rotation": 0,
+          "id": "f1-r0-piece12",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 11.45,
+          "z": 9.52,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "seats": 1,
+          "id": "f1-r0-piece13",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 11.45,
+          "z": 11.13,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "seats": 1,
+          "id": "f1-r0-piece14",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "table",
+          "name": "Café table 6",
+          "x": 13.5,
+          "z": 10.3,
+          "w": 1.1,
+          "d": 0.7,
+          "h": 0.73,
+          "rotation": 0,
+          "id": "f1-r0-piece15",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 13.7,
+          "z": 9.52,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 180,
+          "seats": 1,
+          "id": "f1-r0-piece16",
+          "room": "f1-r0"
+        },
+        {
+          "type": "furniture",
+          "kind": "chair",
+          "name": "Café seat",
+          "x": 13.7,
+          "z": 11.13,
+          "w": 0.64,
+          "d": 0.64,
+          "h": 0.49,
+          "rotation": 0,
+          "seats": 1,
+          "id": "f1-r0-piece17",
+          "room": "f1-r0"
+        },
+        {
+          "x": 3,
+          "z": 7,
+          "w": 5,
+          "d": 4,
+          "id": "f1-r1",
+          "type": "room",
+          "floor": "f1",
+          "number": "L1-02",
+          "name": "Café preparation",
+          "role": "prep",
+          "tenant": "Café",
+          "activities": [
+            "Café preparation"
+          ],
+          "zone": {
+            "id": "f1-r1-zone",
+            "floor": "f1",
+            "use": "prep",
+            "hours": "Evening",
+            "tenant": "Café",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "counter",
+          "name": "Preparation bench",
+          "x": 3.8,
+          "z": 7.7,
+          "w": 2,
+          "d": 0.78,
+          "h": 1.05,
+          "rotation": 0,
+          "id": "f1-r1-piece0",
+          "room": "f1-r1"
+        },
+        {
+          "type": "furniture",
+          "kind": "basin",
+          "name": "Wash station",
+          "x": 6.45,
+          "z": 7.8,
+          "w": 0.62,
+          "d": 0.48,
+          "h": 0.84,
+          "rotation": 0,
+          "id": "f1-r1-piece1",
+          "room": "f1-r1"
+        },
+        {
+          "x": 4,
+          "z": 3,
+          "w": 3.8,
+          "d": 3.6,
+          "id": "f1-r2",
+          "type": "room",
+          "floor": "f1",
+          "number": "L1-03",
+          "name": "Café stock",
+          "role": "storage",
+          "tenant": "Café",
+          "activities": [
+            "Café stock"
+          ],
+          "zone": {
+            "id": "f1-r2-zone",
+            "floor": "f1",
+            "use": "storage",
+            "hours": "Evening",
+            "tenant": "Café",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "shelf",
+          "name": "Supplies shelving",
+          "x": 4.8,
+          "z": 4,
+          "w": 1.5,
+          "d": 0.55,
+          "h": 1.55,
+          "rotation": 0,
+          "id": "f1-r2-piece0",
+          "room": "f1-r2"
+        },
+        {
+          "x": 21,
+          "z": 2,
+          "w": 3.65,
+          "d": 3.8,
+          "id": "f1-r3",
+          "type": "room",
+          "floor": "f1",
+          "number": "L1-04",
+          "name": "Shared washroom",
+          "role": "washroom",
+          "zone": {
+            "id": "f1-r3-zone",
+            "floor": "f1",
+            "use": "washroom",
+            "hours": "Evening",
+            "tenant": "Café",
+            "status": "Proposed"
+          }
+        },
+        {
+          "type": "furniture",
+          "kind": "wc",
+          "name": "WC 1",
+          "x": 21.75,
+          "z": 2.85,
+          "w": 0.52,
+          "d": 0.72,
+          "h": 0.46,
+          "rotation": 0,
+          "id": "f1-r3-piece0",
+          "room": "f1-r3"
+        },
+        {
+          "type": "furniture",
+          "kind": "basin",
+          "name": "Washbasin",
+          "x": 23.4,
+          "z": 2.7,
+          "w": 0.62,
+          "d": 0.48,
+          "h": 0.84,
+          "rotation": 0,
+          "id": "f1-r3-piece1",
+          "room": "f1-r3"
+        }
+      ],
+      "openings": [
+        {
+          "id": "f1-r0-door",
+          "wall": "f1-r0-East",
+          "leaf": true,
+          "type": "door",
+          "name": "Public café door",
+          "at": 9.649999999999999,
+          "size": 1.4,
+          "hinge": "Left"
+        },
+        {
+          "id": "f1-r1-door",
+          "wall": "f1-r1-South",
+          "leaf": true,
+          "type": "door",
+          "name": "Café preparation door",
+          "at": 3.95,
+          "size": 1.4,
+          "hinge": "Left"
+        },
+        {
+          "id": "f1-r2-door",
+          "wall": "f1-r2-West",
+          "leaf": true,
+          "type": "door",
+          "name": "Café stock door",
+          "at": 2.55,
+          "size": 1.4,
+          "hinge": "Left"
+        },
+        {
+          "id": "f1-r3-door",
+          "wall": "f1-r3-South",
+          "leaf": true,
+          "type": "door",
+          "name": "Shared washroom door",
+          "at": 1.05,
+          "size": 1.4,
+          "hinge": "Left"
+        },
+        {
+          "id": "f1-outer-0-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f1-outer-0",
+          "at": 2.0454545454545454,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win1",
+          "type": "window",
+          "name": "Exterior window 2",
+          "wall": "f1-outer-0",
+          "at": 6.136363636363637,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win2",
+          "type": "window",
+          "name": "Exterior window 3",
+          "wall": "f1-outer-0",
+          "at": 10.227272727272727,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win3",
+          "type": "window",
+          "name": "Exterior window 4",
+          "wall": "f1-outer-0",
+          "at": 14.318181818181818,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f1-outer-0",
+          "at": 18.40909090909091,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win5",
+          "type": "window",
+          "name": "Exterior window 6",
+          "wall": "f1-outer-0",
+          "at": 22.5,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win6",
+          "type": "window",
+          "name": "Exterior window 7",
+          "wall": "f1-outer-0",
+          "at": 26.59090909090909,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win7",
+          "type": "window",
+          "name": "Exterior window 8",
+          "wall": "f1-outer-0",
+          "at": 30.681818181818183,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win8",
+          "type": "window",
+          "name": "Exterior window 9",
+          "wall": "f1-outer-0",
+          "at": 34.77272727272727,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win9",
+          "type": "window",
+          "name": "Exterior window 10",
+          "wall": "f1-outer-0",
+          "at": 38.86363636363637,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-0-win10",
+          "type": "window",
+          "name": "Exterior window 11",
+          "wall": "f1-outer-0",
+          "at": 42.95454545454545,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-1-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f1-outer-1",
+          "at": 2.0714285714285716,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-1-win1",
+          "type": "window",
+          "name": "Exterior window 2",
+          "wall": "f1-outer-1",
+          "at": 6.214285714285714,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-1-win2",
+          "type": "window",
+          "name": "Exterior window 3",
+          "wall": "f1-outer-1",
+          "at": 10.357142857142858,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-1-win3",
+          "type": "window",
+          "name": "Exterior window 4",
+          "wall": "f1-outer-1",
+          "at": 14.5,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-1-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f1-outer-1",
+          "at": 18.642857142857142,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-1-win5",
+          "type": "window",
+          "name": "Exterior window 6",
+          "wall": "f1-outer-1",
+          "at": 22.785714285714285,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-1-win6",
+          "type": "window",
+          "name": "Exterior window 7",
+          "wall": "f1-outer-1",
+          "at": 26.928571428571427,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f1-outer-2",
+          "at": 2.0454545454545454,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win1",
+          "type": "window",
+          "name": "Exterior window 2",
+          "wall": "f1-outer-2",
+          "at": 6.136363636363637,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win2",
+          "type": "window",
+          "name": "Exterior window 3",
+          "wall": "f1-outer-2",
+          "at": 10.227272727272727,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win3",
+          "type": "window",
+          "name": "Exterior window 4",
+          "wall": "f1-outer-2",
+          "at": 14.318181818181818,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f1-outer-2",
+          "at": 18.40909090909091,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win5",
+          "type": "window",
+          "name": "Exterior window 6",
+          "wall": "f1-outer-2",
+          "at": 22.5,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win6",
+          "type": "window",
+          "name": "Exterior window 7",
+          "wall": "f1-outer-2",
+          "at": 26.59090909090909,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win7",
+          "type": "window",
+          "name": "Exterior window 8",
+          "wall": "f1-outer-2",
+          "at": 30.681818181818183,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win8",
+          "type": "window",
+          "name": "Exterior window 9",
+          "wall": "f1-outer-2",
+          "at": 34.77272727272727,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win9",
+          "type": "window",
+          "name": "Exterior window 10",
+          "wall": "f1-outer-2",
+          "at": 38.86363636363637,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-2-win10",
+          "type": "window",
+          "name": "Exterior window 11",
+          "wall": "f1-outer-2",
+          "at": 42.95454545454545,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-3-win0",
+          "type": "window",
+          "name": "Exterior window 1",
+          "wall": "f1-outer-3",
+          "at": 2.0714285714285716,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-3-win1",
+          "type": "window",
+          "name": "Exterior window 2",
+          "wall": "f1-outer-3",
+          "at": 6.214285714285714,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-3-win2",
+          "type": "window",
+          "name": "Exterior window 3",
+          "wall": "f1-outer-3",
+          "at": 10.357142857142858,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-3-win3",
+          "type": "window",
+          "name": "Exterior window 4",
+          "wall": "f1-outer-3",
+          "at": 14.5,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-3-win4",
+          "type": "window",
+          "name": "Exterior window 5",
+          "wall": "f1-outer-3",
+          "at": 18.642857142857142,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-3-win5",
+          "type": "window",
+          "name": "Exterior window 6",
+          "wall": "f1-outer-3",
+          "at": 22.785714285714285,
+          "size": 1.6
+        },
+        {
+          "id": "f1-outer-3-win6",
+          "type": "window",
+          "name": "Exterior window 7",
+          "wall": "f1-outer-3",
+          "at": 26.928571428571427,
+          "size": 1.6
+        }
+      ],
+      "outline": [
+        [
+          0,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          29
+        ],
+        [
+          0,
+          29
+        ]
+      ],
+      "programme": {
+        "journeys": [
+          {
+            "use": "Café",
+            "actors": [
+              "Café guests",
+              "Kitchen staff"
+            ],
+            "activities": [
+              "Order",
+              "Prepare food",
+              "Collect orders",
+              "Dine"
+            ],
+            "sequence": [
+              "Entrance",
+              "cafe",
+              "prep",
+              "storage"
+            ],
+            "near": {
+              "prep": "cafe",
+              "storage": "prep"
+            },
+            "reason": "Guests order and collect at the dining counter. Staff use the preparation room and stock store."
+          }
+        ],
+        "activities": [
+          {
+            "activity": "Public café",
+            "role": "cafe",
+            "form": "enclosed room",
+            "privacy": "public",
+            "hours": "Evening",
+            "basis": "inferred",
+            "near": "common approach"
+          },
+          {
+            "activity": "Café preparation",
+            "role": "prep",
+            "form": "enclosed room",
+            "privacy": "private",
+            "hours": "Evening",
+            "basis": "inferred",
+            "near": "cafe"
+          },
+          {
+            "activity": "Café stock",
+            "role": "storage",
+            "form": "enclosed room",
+            "privacy": "private",
+            "hours": "Evening",
+            "basis": "inferred",
+            "near": "prep"
+          },
+          {
+            "activity": "Shared washroom",
+            "role": "washroom",
+            "form": "enclosed room",
+            "privacy": "private",
+            "hours": "Evening",
+            "basis": "inferred",
+            "near": "common approach"
+          }
+        ],
+        "provider": "ai",
+        "interpreterProgramme": [
+          {
+            "actor": "Café guests / Kitchen staff",
+            "count": "0",
+            "hours": "Evening",
+            "activity": "Café preparation",
+            "privacy": "private",
+            "near": "cafe",
+            "separate": "Public approach outside private rooms",
+            "form": "enclosed room",
+            "furniture": "counter, basin",
+            "equipment": "",
+            "services": "Proposed room ventilation",
+            "route": "Entrance → cafe → prep → storage",
+            "basis": "inferred"
+          },
+          {
+            "actor": "Café guests / Kitchen staff",
+            "count": "0",
+            "hours": "Evening",
+            "activity": "Café stock",
+            "privacy": "private",
+            "near": "prep",
+            "separate": "Public approach outside private rooms",
+            "form": "enclosed room",
+            "furniture": "shelf",
+            "equipment": "",
+            "services": "Proposed room ventilation",
+            "route": "Entrance → cafe → prep → storage",
+            "basis": "inferred"
+          }
+        ],
+        "explicit": {
+          "uses": {
+            "value": "Café",
+            "source": "explicit"
+          },
+          "cafeSeats": {
+            "value": "12",
+            "source": "explicit"
+          },
+          "hours": {
+            "value": "Evening",
+            "source": "explicit"
+          },
+          "access": {
+            "value": "independent",
+            "source": "explicit"
+          }
+        },
+        "suggestions": [
+          {
+            "name": "Public café",
+            "role": "cafe",
+            "area": 89.34499999999998
+          },
+          {
+            "name": "Café preparation",
+            "role": "prep",
+            "area": 20
+          },
+          {
+            "name": "Café stock",
+            "role": "storage",
+            "area": 13.68
+          },
+          {
+            "name": "Shared washroom",
+            "role": "washroom",
+            "area": 13.87
+          }
+        ],
+        "assumptions": {},
+        "optional": [],
+        "actors": [
+          "Café guests",
+          "Kitchen staff"
+        ],
+        "visitorSequence": [
+          "Entrance",
+          "cafe",
+          "prep",
+          "storage"
+        ]
+      },
+      "placement": [
+        {
+          "activity": "Public café",
+          "candidates": 617,
+          "tested": 1,
+          "selected": {
+            "x": 8,
+            "z": 3,
+            "w": 8.35,
+            "d": 10.7
+          }
+        },
+        {
+          "activity": "Café preparation",
+          "candidates": 830,
+          "tested": 1,
+          "selected": {
+            "x": 3,
+            "z": 7,
+            "w": 5,
+            "d": 4
+          }
+        },
+        {
+          "activity": "Café stock",
+          "candidates": 902,
+          "tested": 3,
+          "selected": {
+            "x": 4,
+            "z": 3,
+            "w": 3.8,
+            "d": 3.6
+          }
+        },
+        {
+          "activity": "Shared washroom",
+          "candidates": 883,
+          "tested": 1,
+          "selected": {
+            "x": 21,
+            "z": 2,
+            "w": 3.65,
+            "d": 3.8
+          }
+        }
+      ],
+      "requirements": {
+        "uses": {
+          "value": "Café",
+          "source": "explicit"
+        },
+        "cafeSeats": {
+          "value": "12",
+          "source": "explicit"
+        },
+        "hours": {
+          "value": "Evening",
+          "source": "explicit"
+        },
+        "access": {
+          "value": "independent",
+          "source": "explicit"
+        }
+      },
+      "access": {
+        "preference": "independent",
+        "public": "independent",
+        "source": "explicit",
+        "staff": "Within tenant suite",
+        "services": "Shared riser",
+        "issue": null,
+        "sharedCore": "stair",
+        "staffOnly": [
+          "f1-r1",
+          "f1-r2"
+        ]
+      },
+      "decisions": [
+        "Guests order and collect at the dining counter. Staff use the preparation room and stock store.",
+        "The shared stair has a public approach outside the downstairs suite."
+      ],
+      "beams": [
+        {
+          "from": "column-0",
+          "to": "column-3",
+          "p": [
+            0.19,
+            0.19
+          ],
+          "q": [
+            0.19,
+            28.810000000000002
+          ],
+          "span": 28.62,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-1",
+          "to": "column-2",
+          "p": [
+            44.809999999999995,
+            0.19
+          ],
+          "q": [
+            44.809999999999995,
+            28.810000000000002
+          ],
+          "span": 28.62,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-3",
+          "to": "column-2",
+          "p": [
+            0.19,
+            28.810000000000002
+          ],
+          "q": [
+            44.809999999999995,
+            28.810000000000002
+          ],
+          "span": 44.62,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G3-1",
+          "to": "column-G4-1",
+          "p": [
+            30.19,
+            10.19
+          ],
+          "q": [
+            40.19,
+            10.19
+          ],
+          "span": 9.999999999999996,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G3-1",
+          "to": "column-G3-2",
+          "p": [
+            30.19,
+            10.19
+          ],
+          "q": [
+            30.19,
+            20.19
+          ],
+          "span": 10.000000000000002,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G4-1",
+          "to": "column-G4-2",
+          "p": [
+            40.19,
+            10.19
+          ],
+          "q": [
+            40.19,
+            20.19
+          ],
+          "span": 10.000000000000002,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G1-2",
+          "to": "column-G2-2",
+          "p": [
+            10.19,
+            20.19
+          ],
+          "q": [
+            20.19,
+            20.19
+          ],
+          "span": 10.000000000000002,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G2-2",
+          "to": "column-G3-2",
+          "p": [
+            20.19,
+            20.19
+          ],
+          "q": [
+            30.19,
+            20.19
+          ],
+          "span": 10,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        },
+        {
+          "from": "column-G3-2",
+          "to": "column-G4-2",
+          "p": [
+            30.19,
+            20.19
+          ],
+          "q": [
+            40.19,
+            20.19
+          ],
+          "span": 9.999999999999996,
+          "status": "Span and section to be engineered",
+          "conflict": null
+        }
+      ],
+      "rejectedSpans": [
+        {
+          "from": "column-0",
+          "to": "column-1",
+          "reason": "Stair core",
+          "action": "Engineer an alternative load path around this opening."
+        }
+      ],
+      "structuralBasis": {
+        "use": "Café",
+        "levels": 2,
+        "framing": "Proposed column and beam grid",
+        "maximumModelledSpanM": 44.62,
+        "openings": [
+          "stair",
+          "shaft"
+        ],
+        "knownEquipmentDeadLoadKN": 0,
+        "assumption": "Equipment mass in kg × entered count × 9.80665 m/s². Unknown masses excluded. Floor, occupant, lateral and foundation demands pending.",
+        "soil": "Unknown",
+        "sectionCapacity": "Unverified",
+        "approval": "Engineering review required"
+      },
+      "hvac": {
+        "returnAir": {
+          "nodes": [
+            {
+              "id": "plant",
+              "kind": "AHU return inlet",
+              "floor": 0,
+              "point": [
+                25.725,
+                0.6
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "return-riser-0",
+              "kind": "return riser",
+              "floor": 0,
+              "point": [
+                24.216,
+                0.3
+              ],
+              "elevation": 3.24
+            },
+            {
+              "id": "return-riser-1",
+              "kind": "return riser",
+              "floor": 1,
+              "point": [
+                24.216,
+                0.3
+              ],
+              "elevation": 7.04
+            }
+          ],
+          "links": [
+            {
+              "id": "return-riser-0-to-plant",
+              "from": "return-riser-0",
+              "to": "plant",
+              "points": [
+                [
+                  24.216,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.6
+                ],
+                [
+                  25.725,
+                  0.6
+                ]
+              ],
+              "clashes": [],
+              "length": 1.8090000000000004
+            },
+            {
+              "id": "return-riser-1-to-return-riser-0",
+              "from": "return-riser-1",
+              "to": "return-riser-0",
+              "points": [
+                [
+                  24.216,
+                  0.3
+                ],
+                [
+                  24.216,
+                  0.3
+                ]
+              ],
+              "clashes": []
+            }
+          ],
+          "routes": [],
+          "purpose": "Return air to AHU"
+        },
+        "extract": {
+          "nodes": [
+            {
+              "id": "EX-01",
+              "kind": "roof discharge",
+              "floor": 2,
+              "elevation": 8.2,
+              "point": [
+                24.702,
+                0.8999999999999999
+              ]
+            },
+            {
+              "id": "extract-riser-1",
+              "kind": "extract riser",
+              "floor": 1,
+              "elevation": 6.77,
+              "point": [
+                24.702,
+                0.8999999999999999
+              ]
+            },
+            {
+              "id": "f1-r3-extract",
+              "kind": "extract grille",
+              "floor": 1,
+              "elevation": 6.77,
+              "point": [
+                21.7,
+                5.1499999999999995
+              ]
+            }
+          ],
+          "links": [
+            {
+              "id": "extract-up-1",
+              "from": "extract-riser-1",
+              "to": "EX-01",
+              "points": [
+                [
+                  24.702,
+                  0.8999999999999999
+                ],
+                [
+                  24.702,
+                  0.8999999999999999
+                ]
+              ],
+              "clashes": []
+            },
+            {
+              "id": "f1-r3-extract-branch",
+              "from": "f1-r3-extract",
+              "to": "extract-riser-1",
+              "points": [
+                [
+                  21.7,
+                  5.1499999999999995
+                ],
+                [
+                  21.7,
+                  0.8999999999999999
+                ],
+                [
+                  24.702,
+                  0.8999999999999999
+                ]
+              ],
+              "clashes": [],
+              "length": 7.2520000000000024
+            }
+          ],
+          "routes": [
+            {
+              "id": "f1-r3-extract",
+              "room": "f1-r3",
+              "chain": [
+                "f1-r3-extract-branch",
+                "extract-up-1"
+              ],
+              "endpoint": "EX-01",
+              "points": [
+                [
+                  21.7,
+                  5.1499999999999995
+                ],
+                [
+                  21.7,
+                  0.8999999999999999
+                ],
+                [
+                  24.702,
+                  0.8999999999999999
+                ]
+              ],
+              "connected": true,
+              "issues": []
+            }
+          ]
+        },
+        "system": "Central mechanical supply",
+        "sizing": "Engineering review required",
+        "signature": "[4,2,[{\"x\":0,\"z\":0,\"w\":0.38,\"d\":0.38,\"id\":\"column-0\",\"type\":\"column\",\"name\":\"Column C1\",\"status\":\"Proposed\",\"grid\":\"A1\"},{\"x\":44.62,\"z\":0,\"w\":0.38,\"d\":0.38,\"id\":\"column-1\",\"type\":\"column\",\"name\":\"Column C2\",\"status\":\"Proposed\",\"grid\":\"B1\"},{\"x\":44.62,\"z\":28.62,\"w\":0.38,\"d\":0.38,\"id\":\"column-2\",\"type\":\"column\",\"name\":\"Column C3\",\"status\":\"Proposed\",\"grid\":\"B2\"},{\"x\":0,\"z\":28.62,\"w\":0.38,\"d\":0.38,\"id\":\"column-3\",\"type\":\"column\",\"name\":\"Column C4\",\"status\":\"Proposed\",\"grid\":\"A2\"},{\"x\":24,\"z\":0,\"w\":0.9,\"d\":1.2,\"id\":\"shaft\",\"type\":\"shaft\",\"name\":\"Service riser\",\"status\":\"Proposed\"},{\"x\":25,\"z\":0,\"w\":1.45,\"d\":1.2,\"maintenance\":0,\"id\":\"plant\",\"type\":\"equipment\",\"floor\":0,\"h\":1.65,\"name\":\"AHU-01 · supply plant\",\"status\":\"Proposed\"},{\"x\":30,\"z\":10,\"w\":0.38,\"d\":0.38,\"id\":\"column-G3-1\",\"grid\":\"G3-1\",\"name\":\"Column G3-1\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":40,\"z\":10,\"w\":0.38,\"d\":0.38,\"id\":\"column-G4-1\",\"grid\":\"G4-1\",\"name\":\"Column G4-1\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":10,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G1-2\",\"grid\":\"G1-2\",\"name\":\"Column G1-2\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":20,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G2-2\",\"grid\":\"G2-2\",\"name\":\"Column G2-2\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":30,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G3-2\",\"grid\":\"G3-2\",\"name\":\"Column G3-2\",\"type\":\"column\",\"status\":\"Proposed\"},{\"x\":40,\"z\":20,\"w\":0.38,\"d\":0.38,\"id\":\"column-G4-2\",\"grid\":\"G4-2\",\"name\":\"Column G4-2\",\"type\":\"column\",\"status\":\"Proposed\"}],{\"id\":\"stair\",\"type\":\"stair\",\"name\":\"Stair core\",\"x\":17,\"z\":0,\"w\":4,\"d\":10},[[0,0],[45,0],[45,29],[0,29]],[[\"f1-r0\",\"Public café\",8,3,8.35,10.7],[\"f1-r1\",\"Café preparation\",3,7,5,4],[\"f1-r2\",\"Café stock\",4,3,3.8,3.6],[\"f1-r3\",\"Shared washroom\",21,2,3.65,3.8]]]",
+        "nodes": [
+          {
+            "id": "plant",
+            "kind": "equipment",
+            "point": [
+              25.725,
+              0.6
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "shaft-0",
+            "kind": "riser",
+            "point": [
+              24.45,
+              0.6
+            ],
+            "floor": 0,
+            "elevation": 2.97,
+            "status": "Proposed"
+          },
+          {
+            "id": "shaft-1",
+            "kind": "riser",
+            "point": [
+              24.45,
+              0.6
+            ],
+            "floor": 1,
+            "elevation": 6.77,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-header",
+            "kind": "distribution header",
+            "point": [
+              24.45,
+              2.2
+            ],
+            "floor": 1,
+            "elevation": 6.77,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r0-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              12.175,
+              8.35
+            ],
+            "floor": 1,
+            "elevation": 6.77,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r1-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              5.5,
+              9
+            ],
+            "floor": 1,
+            "elevation": 6.77,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r2-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              5.9,
+              4.8
+            ],
+            "floor": 1,
+            "elevation": 6.77,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r3-zone-supply",
+            "kind": "supply terminal",
+            "point": [
+              22.825,
+              3.9
+            ],
+            "floor": 1,
+            "elevation": 6.77,
+            "status": "Proposed"
+          }
+        ],
+        "links": [
+          {
+            "id": "plant-feed",
+            "from": "plant",
+            "to": "shaft-0",
+            "kind": "feed",
+            "points": [
+              [
+                25.725,
+                0.6
+              ],
+              [
+                25.725,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ]
+            ],
+            "clashes": [],
+            "length": 1.2750000000000021,
+            "status": "Proposed"
+          },
+          {
+            "id": "vertical-1",
+            "from": "shaft-0",
+            "to": "shaft-1",
+            "kind": "riser",
+            "points": [
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                0.6
+              ]
+            ],
+            "clashes": [],
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-main",
+            "from": "shaft-1",
+            "to": "f1-header",
+            "kind": "main duct",
+            "points": [
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ]
+            ],
+            "clashes": [],
+            "length": 1.6,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r0-zone-branch",
+            "from": "f1-header",
+            "to": "f1-r0-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                12.175,
+                9.35
+              ],
+              [
+                12.175,
+                8.35
+              ]
+            ],
+            "clashes": [],
+            "length": 20.424999999999997,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r1-zone-branch",
+            "from": "f1-header",
+            "to": "f1-r1-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                5.5,
+                9.35
+              ],
+              [
+                5.5,
+                9
+              ]
+            ],
+            "clashes": [],
+            "length": 26.449999999999996,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r2-zone-branch",
+            "from": "f1-header",
+            "to": "f1-r2-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                5.9,
+                9.35
+              ],
+              [
+                5.9,
+                4.8
+              ]
+            ],
+            "clashes": [],
+            "length": 30.249999999999996,
+            "status": "Proposed"
+          },
+          {
+            "id": "f1-r3-zone-branch",
+            "from": "f1-header",
+            "to": "f1-r3-zone-supply",
+            "kind": "branch",
+            "points": [
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                3.9
+              ],
+              [
+                22.825,
+                3.9
+              ]
+            ],
+            "clashes": [],
+            "length": 3.3249999999999997,
+            "status": "Proposed"
+          }
+        ],
+        "routes": [
+          {
+            "id": "f1-r0-zone-supply",
+            "room": "f1-r0",
+            "floor": "f1",
+            "name": "Public café supply",
+            "target": [
+              12.175,
+              8.35
+            ],
+            "points": [
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                12.175,
+                9.35
+              ],
+              [
+                12.175,
+                8.35
+              ]
+            ],
+            "chain": [
+              "f1-r0-zone-branch",
+              "f1-main",
+              "vertical-1",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f1-r1-zone-supply",
+            "room": "f1-r1",
+            "floor": "f1",
+            "name": "Café preparation supply",
+            "target": [
+              5.5,
+              9
+            ],
+            "points": [
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                5.5,
+                9.35
+              ],
+              [
+                5.5,
+                9
+              ]
+            ],
+            "chain": [
+              "f1-r1-zone-branch",
+              "f1-main",
+              "vertical-1",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f1-r2-zone-supply",
+            "room": "f1-r2",
+            "floor": "f1",
+            "name": "Café stock supply",
+            "target": [
+              5.9,
+              4.8
+            ],
+            "points": [
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                9.35
+              ],
+              [
+                5.9,
+                9.35
+              ],
+              [
+                5.9,
+                4.8
+              ]
+            ],
+            "chain": [
+              "f1-r2-zone-branch",
+              "f1-main",
+              "vertical-1",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          },
+          {
+            "id": "f1-r3-zone-supply",
+            "room": "f1-r3",
+            "floor": "f1",
+            "name": "Shared washroom supply",
+            "target": [
+              22.825,
+              3.9
+            ],
+            "points": [
+              [
+                24.45,
+                0.6
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                2.2
+              ],
+              [
+                24.45,
+                3.9
+              ],
+              [
+                22.825,
+                3.9
+              ]
+            ],
+            "chain": [
+              "f1-r3-zone-branch",
+              "f1-main",
+              "vertical-1",
+              "plant-feed"
+            ],
+            "source": "plant",
+            "issues": [],
+            "status": "Proposed",
+            "connected": true,
+            "clearance": "Checked against modelled obstacles"
+          }
+        ],
+        "status": "Proposed",
+        "operation": {
+          "tenant": "Café",
+          "hours": "Evening",
+          "preference": null,
+          "afterHoursControl": "Separate tenant time control proposed"
+        }
+      },
+      "supports": [
+        {
+          "id": "column-0-f1",
+          "column": "column-0",
+          "grid": "A1",
+          "floor": "f1",
+          "x": 0,
+          "z": 0,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-1-f1",
+          "column": "column-1",
+          "grid": "B1",
+          "floor": "f1",
+          "x": 44.62,
+          "z": 0,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-2-f1",
+          "column": "column-2",
+          "grid": "B2",
+          "floor": "f1",
+          "x": 44.62,
+          "z": 28.62,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-3-f1",
+          "column": "column-3",
+          "grid": "A2",
+          "floor": "f1",
+          "x": 0,
+          "z": 28.62,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G3-1-f1",
+          "column": "column-G3-1",
+          "grid": "G3-1",
+          "floor": "f1",
+          "x": 30,
+          "z": 10,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G4-1-f1",
+          "column": "column-G4-1",
+          "grid": "G4-1",
+          "floor": "f1",
+          "x": 40,
+          "z": 10,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G1-2-f1",
+          "column": "column-G1-2",
+          "grid": "G1-2",
+          "floor": "f1",
+          "x": 10,
+          "z": 20,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G2-2-f1",
+          "column": "column-G2-2",
+          "grid": "G2-2",
+          "floor": "f1",
+          "x": 20,
+          "z": 20,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G3-2-f1",
+          "column": "column-G3-2",
+          "grid": "G3-2",
+          "floor": "f1",
+          "x": 30,
+          "z": 20,
+          "status": "Proposed"
+        },
+        {
+          "id": "column-G4-2-f1",
+          "column": "column-G4-2",
+          "grid": "G4-2",
+          "floor": "f1",
+          "x": 40,
+          "z": 20,
+          "status": "Proposed"
+        }
+      ],
+      "circulation": [
+        {
+          "id": "f1-r0-access",
+          "room": "f1-r0",
+          "points": [
+            [
+              18.2,
+              9.4
+            ],
+            [
+              17,
+              9.4
+            ],
+            [
+              17,
+              12.2
+            ],
+            [
+              16.6,
+              12.2
+            ],
+            [
+              16.6,
+              12.6
+            ],
+            [
+              15.8,
+              12.6
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f1-r1-access",
+          "room": "f1-r1",
+          "points": [
+            [
+              18.2,
+              9.4
+            ],
+            [
+              17,
+              9.4
+            ],
+            [
+              17,
+              14.2
+            ],
+            [
+              7.000000000000001,
+              14.2
+            ],
+            [
+              7.000000000000001,
+              10.6
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f1-r2-access",
+          "room": "f1-r2",
+          "points": [
+            [
+              18.2,
+              9.4
+            ],
+            [
+              17,
+              9.4
+            ],
+            [
+              17,
+              14.2
+            ],
+            [
+              2.6000000000000005,
+              14.2
+            ],
+            [
+              2.6000000000000005,
+              6.6000000000000005
+            ],
+            [
+              3.4000000000000004,
+              6.6000000000000005
+            ],
+            [
+              3.4000000000000004,
+              5.800000000000001
+            ],
+            [
+              4.6000000000000005,
+              5.800000000000001
+            ],
+            [
+              4.6000000000000005,
+              5.4
+            ]
+          ],
+          "status": "Pedestrian route"
+        },
+        {
+          "id": "f1-r3-access",
+          "room": "f1-r3",
+          "points": [
+            [
+              18.2,
+              9.4
+            ],
+            [
+              22.2,
+              9.4
+            ],
+            [
+              22.2,
+              5.4
+            ]
+          ],
+          "status": "Pedestrian route"
+        }
+      ],
+      "accessIssues": [],
+      "liftRoutes": [],
+      "corridors": [
+        {
+          "outer": [
+            [
+              4,
+              6.6
+            ],
+            [
+              4.1,
+              6.6
+            ],
+            [
+              4.1,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              3.3,
+              11
+            ],
+            [
+              3.3,
+              13.5
+            ],
+            [
+              6.3,
+              13.5
+            ],
+            [
+              6.3,
+              11
+            ],
+            [
+              7.7,
+              11
+            ],
+            [
+              7.7,
+              13.5
+            ],
+            [
+              8,
+              13.5
+            ],
+            [
+              8,
+              13.7
+            ],
+            [
+              16.35,
+              13.7
+            ],
+            [
+              16.35,
+              8.7
+            ],
+            [
+              17,
+              8.7
+            ],
+            [
+              17,
+              10
+            ],
+            [
+              21,
+              10
+            ],
+            [
+              21,
+              8.7
+            ],
+            [
+              21.5,
+              8.7
+            ],
+            [
+              21.5,
+              5.8
+            ],
+            [
+              22.9,
+              5.8
+            ],
+            [
+              22.9,
+              10.1
+            ],
+            [
+              17.7,
+              10.1
+            ],
+            [
+              17.7,
+              14.9
+            ],
+            [
+              1.9,
+              14.9
+            ],
+            [
+              1.9,
+              5.9
+            ],
+            [
+              2.7,
+              5.9
+            ],
+            [
+              2.7,
+              5.1
+            ],
+            [
+              3.9,
+              5.1
+            ],
+            [
+              3.9,
+              4.7
+            ],
+            [
+              4,
+              4.7
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "publicRoute": {
+        "room": "f1-r0",
+        "name": "Public café",
+        "level": 1,
+        "legs": [
+          {
+            "floor": 0,
+            "kind": "street",
+            "points": [
+              [
+                22.5,
+                -3
+              ],
+              [
+                22.5,
+                0
+              ],
+              [
+                22.5,
+                0.7
+              ]
+            ]
+          },
+          {
+            "floor": 0,
+            "kind": "walk",
+            "points": [
+              [
+                22.5,
+                0.7
+              ],
+              [
+                22.65,
+                0.75
+              ],
+              [
+                18.15,
+                0.75
+              ],
+              [
+                18.15,
+                0.44999999999999996
+              ],
+              [
+                18,
+                0.44999999999999996
+              ]
+            ]
+          },
+          {
+            "floor": 0,
+            "kind": "stair",
+            "points": [
+              [
+                18,
+                0.44999999999999996
+              ],
+              [
+                18,
+                9.55
+              ]
+            ]
+          },
+          {
+            "floor": 1,
+            "kind": "walk",
+            "points": [
+              [
+                18,
+                9.55
+              ],
+              [
+                18.15,
+                9.45
+              ],
+              [
+                16.95,
+                9.45
+              ],
+              [
+                16.95,
+                12.15
+              ],
+              [
+                16.65,
+                12.15
+              ],
+              [
+                16.65,
+                12.45
+              ],
+              [
+                15.75,
+                12.45
+              ],
+              [
+                15.75,
+                12.75
+              ],
+              [
+                15.8,
+                12.649999999999999
+              ]
+            ]
+          }
+        ]
+      },
+      "activityChecks": {
+        "flags": [],
+        "routes": [
+          {
+            "name": "Entry → order → pickup → seat",
+            "stops": [
+              [
+                18.2,
+                9.4
+              ],
+              [
+                9.35,
+                5.4799999999999995
+              ],
+              [
+                10.65,
+                5.4799999999999995
+              ],
+              [
+                10.34,
+                6.24
+              ]
+            ],
+            "points": [
+              [
+                18.2,
+                9.4
+              ],
+              [
+                18.15,
+                9.45
+              ],
+              [
+                16.95,
+                9.45
+              ],
+              [
+                16.95,
+                12.15
+              ],
+              [
+                16.65,
+                12.15
+              ],
+              [
+                16.65,
+                12.45
+              ],
+              [
+                12.75,
+                12.45
+              ],
+              [
+                12.75,
+                6.15
+              ],
+              [
+                12.45,
+                6.15
+              ],
+              [
+                12.45,
+                5.55
+              ],
+              [
+                9.45,
+                5.55
+              ],
+              [
+                9.35,
+                5.4799999999999995
+              ],
+              [
+                9.35,
+                5.4799999999999995
+              ],
+              [
+                9.45,
+                5.55
+              ],
+              [
+                10.65,
+                5.55
+              ],
+              [
+                10.65,
+                5.4799999999999995
+              ],
+              [
+                10.65,
+                5.4799999999999995
+              ],
+              [
+                10.65,
+                5.55
+              ],
+              [
+                10.35,
+                5.55
+              ],
+              [
+                10.35,
+                6.15
+              ],
+              [
+                10.34,
+                6.24
+              ]
+            ]
+          },
+          {
+            "name": "Stock → prep → counter",
+            "stops": [
+              [
+                5.55,
+                5.05
+              ],
+              [
+                4.8,
+                8.98
+              ],
+              [
+                10,
+                3.5999999999999996
+              ]
+            ],
+            "points": [
+              [
+                5.55,
+                5.05
+              ],
+              [
+                5.55,
+                5.25
+              ],
+              [
+                2.55,
+                5.25
+              ],
+              [
+                2.55,
+                11.55
+              ],
+              [
+                6.75,
+                11.55
+              ],
+              [
+                6.75,
+                9.15
+              ],
+              [
+                4.65,
+                9.15
+              ],
+              [
+                4.65,
+                8.85
+              ],
+              [
+                4.8,
+                8.98
+              ],
+              [
+                4.8,
+                8.98
+              ],
+              [
+                4.65,
+                8.85
+              ],
+              [
+                7.05,
+                8.85
+              ],
+              [
+                7.05,
+                11.25
+              ],
+              [
+                7.35,
+                11.25
+              ],
+              [
+                7.35,
+                11.55
+              ],
+              [
+                7.65,
+                11.55
+              ],
+              [
+                7.65,
+                14.25
+              ],
+              [
+                16.95,
+                14.25
+              ],
+              [
+                16.95,
+                13.05
+              ],
+              [
+                16.65,
+                13.05
+              ],
+              [
+                16.65,
+                12.75
+              ],
+              [
+                12.75,
+                12.75
+              ],
+              [
+                12.75,
+                6.15
+              ],
+              [
+                12.45,
+                6.15
+              ],
+              [
+                12.45,
+                5.55
+              ],
+              [
+                11.55,
+                5.55
+              ],
+              [
+                11.55,
+                3.7499999999999996
+              ],
+              [
+                10.05,
+                3.7499999999999996
+              ],
+              [
+                10,
+                3.5999999999999996
+              ]
+            ]
+          }
+        ]
+      },
+      "slab": [
+        {
+          "outer": [
+            [
+              45,
+              29
+            ],
+            [
+              0,
+              29
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              0
+            ]
+          ],
+          "holes": [
+            [
+              [
+                17,
+                1
+              ],
+              [
+                17,
+                9
+              ],
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                1
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "Draft",
+  "sheets": [],
+  "buildable": [
+    [
+      0,
+      0
+    ],
+    [
+      45,
+      0
+    ],
+    [
+      45,
+      29
+    ],
+    [
+      0,
+      29
+    ]
+  ],
+  "concept": "arrival",
+  "structureReview": [
+    {
+      "grid": "G1-1",
+      "x": 10,
+      "z": 10,
+      "status": "Unresolved",
+      "message": "G1-1 needs an alternative support position near Public café."
+    },
+    {
+      "grid": "G2-1",
+      "x": 20,
+      "z": 10,
+      "status": "Unresolved",
+      "message": "G2-1 needs an alternative support position near Stair core."
+    }
+  ],
+  "concepts": [
+    {
+      "key": "arrival",
+      "measures": [
+        {
+          "desks": 24,
+          "seats": 32,
+          "enclosedRooms": 2,
+          "routes": [
+            "Road entry → reception → project lounge"
+          ]
+        },
+        {
+          "desks": 0,
+          "seats": 12,
+          "enclosedRooms": 4,
+          "routes": [
+            "Entry → order → pickup → seat",
+            "Stock → prep → counter"
+          ]
+        }
+      ],
+      "name": "Visitor-facing workplace",
+      "feasible": true,
+      "flags": [],
+      "score": 338.85266430190626,
+      "travel": 273.6,
+      "adjacency": 104.87829720762494,
+      "daylight": 3,
+      "privacy": 0,
+      "floors": [
+        {
+          "plot": 1305,
+          "buildable": 1305,
+          "enclosed": 1305,
+          "slab": 1305,
+          "void": 0,
+          "rooms": 33.59750000000008,
+          "openZones": 200.6887499999999,
+          "circulation": 108.55999999999995,
+          "walls": 13.530750000000126,
+          "core": 44.263999999999896,
+          "unassigned": 904.359,
+          "courtyard": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        {
+          "plot": 1305,
+          "buildable": 1305,
+          "enclosed": 1305,
+          "slab": 1273,
+          "void": 32,
+          "rooms": 130.97000000000003,
+          "openZones": 0,
+          "circulation": 46.523750000000064,
+          "walls": 21.548250000000053,
+          "core": 42.52399999999989,
+          "unassigned": 1063.434,
+          "courtyard": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        }
+      ]
+    },
+    {
+      "key": "neighbourhood",
+      "measures": [
+        {
+          "desks": 24,
+          "seats": 32,
+          "enclosedRooms": 2,
+          "routes": [
+            "Road entry → reception → project lounge"
+          ]
+        },
+        {
+          "desks": 0,
+          "seats": 12,
+          "enclosedRooms": 4,
+          "routes": [
+            "Entry → order → pickup → seat",
+            "Stock → prep → counter"
+          ]
+        }
+      ],
+      "name": "Team neighbourhoods",
+      "feasible": true,
+      "flags": [],
+      "score": 342.2725443783579,
+      "travel": 206.8,
+      "adjacency": 46.16856551343157,
+      "daylight": 38.8,
+      "privacy": 0,
+      "floors": [
+        {
+          "plot": 1305,
+          "buildable": 1305,
+          "enclosed": 1305,
+          "slab": 1305,
+          "void": 0,
+          "rooms": 33.597499999999854,
+          "openZones": 202.71000000000015,
+          "circulation": 57.444999999999936,
+          "walls": 13.991999999999962,
+          "core": 43.975200000000086,
+          "unassigned": 953.2803,
+          "courtyard": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        {
+          "plot": 1305,
+          "buildable": 1305,
+          "enclosed": 1305,
+          "slab": 1273,
+          "void": 32,
+          "rooms": 130.97000000000003,
+          "openZones": 0,
+          "circulation": 46.523750000000064,
+          "walls": 21.548249999999825,
+          "core": 42.23520000000008,
+          "unassigned": 1063.7228,
+          "courtyard": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        }
+      ]
+    }
+  ]
+}

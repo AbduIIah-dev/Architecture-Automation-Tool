@@ -1,0 +1,41 @@
+{
+  "brief": "Diagnostics with 2 CT scanners @ 1200 kg each and an ultrasound machine.",
+  "proposed": [
+    {
+      "name": "ct scanners",
+      "mass": 1200,
+      "quantityConfirmed": true,
+      "dimensions": "Indicative planning envelope · confirm manufacturer dimensions"
+    },
+    {
+      "name": "ct scanners",
+      "mass": 1200,
+      "quantityConfirmed": true,
+      "dimensions": "Indicative planning envelope · confirm manufacturer dimensions"
+    },
+    {
+      "name": "ultrasound machine",
+      "mass": null,
+      "quantityConfirmed": false,
+      "dimensions": "Indicative planning envelope · confirm manufacturer dimensions"
+    }
+  ],
+  "engineering": {
+    "unknownEquipment": [
+      "ultrasound machine"
+    ],
+    "use": "Diagnostics",
+    "levels": 1,
+    "framing": "Proposed column and beam grid",
+    "maximumModelledSpanM": 44.62,
+    "openings": [
+      "shaft"
+    ],
+    "knownEquipmentDeadLoadKN": 23.53596,
+    "assumption": "Equipment mass in kg × entered count × 9.80665 m/s². Unknown masses excluded. Floor, occupant, lateral and foundation demands pending.",
+    "soil": "Unknown",
+    "sectionCapacity": "Unverified",
+    "approval": "Engineering review required"
+  },
+  "errors": []
+}

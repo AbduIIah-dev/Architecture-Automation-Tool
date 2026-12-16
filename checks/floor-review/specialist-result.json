@@ -1,0 +1,35 @@
+{
+  "brief": "Ceramic conservation laboratory. Staff inspect ceramics and pack them for storage.",
+  "use": "Ceramic conservation laboratory",
+  "references": [
+    {
+      "status": "Source retrieved",
+      "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/ceramics-glass-preventive-conservation.html",
+      "section": "Handling ceramics and glass",
+      "evidence": "ceramic or glass objects, place them in padded boxes to prevent them from touching each other or rolling. © Government of Canada, Canadian Conser",
+      "action": "padded-handling",
+      "impact": "Place a padded handling bench and transport-box storage together inside the laboratory.",
+      "designAssumptions": {
+        "journey": "Receive object → inspect on padded bench → pack",
+        "equipment": "Padded bench and transport boxes",
+        "adjacency": "Box storage beside the handling surface",
+        "privacy": "Restrict handling to staff"
+      },
+      "discovery": "https://www.canada.ca/en/conservation-institute/services/care-objects/ceramics-glass.html",
+      "region": "unspecified",
+      "authority": "Imported design reference. Local rules require review.",
+      "retrieved": 1797011338,
+      "use": "Ceramic conservation laboratory",
+      "activityTerms": [
+        "storage",
+        "inspection",
+        "conservation"
+      ]
+    }
+  ],
+  "fixtures": [
+    "Padded handling bench",
+    "Padded transport box storage"
+  ],
+  "errors": []
+}

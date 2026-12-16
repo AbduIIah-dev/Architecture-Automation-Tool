@@ -1,0 +1,28 @@
+import fs from 'node:fs'
+import {floorAreas,floorOutline,slabPaths} from '../src/geometry.js'
+import {programme} from '../src/programme.js'
+const dir='checks/opd-review/',ids=['before','clinicalArrival','clinicalSpine']
+const read=n=>JSON.parse(fs.readFileSync(dir+n+'.json')),e=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const names=['Saved OPD','Reception aur consultation groups','Central clinical route']
+const trace=ids.map(k=>{
+ const m=read(k)
+ return {case:k,site:m.plot.points,confirmed:m.brief.target,raw:m.brief.descriptions.map(({text,corrections,fields,method})=>({text,corrections,fields,method})),concept:m.concept,candidates:m.concepts.map(c=>({key:c.key,score:c.score,flags:c.flags,travel:c.travel,privacy:c.privacy,daylight:c.daylight,adjacency:c.adjacency,proportions:c.proportions,residualPockets:c.residualPockets})),floors:m.floors.map((f,i)=>({use:f.brief,areas:floorAreas(m,i),outline:floorOutline(m,i),slab:slabPaths(floorOutline(m,i),m.core,i,m.stacks.find(o=>o.type==='lift')),placement:f.placement,requested:k==='before'?f.placement?.map(o=>o.activity):programme(m.brief,i).map(o=>o.name),issues:m.issues.filter(o=>o.floor===i),routes:f.activityChecks,accessible:f.circulation.length,waitingSeats:f.items.filter(o=>f.items.some(r=>r.id===o.room&&r.role==='waiting')).reduce((n,o)=>n+(o.seats||0),0)}))}
+})
+fs.writeFileSync(dir+'trace.json',JSON.stringify(trace,null,2))
+const rows=trace.flatMap((r,n)=>r.floors.map((f,i)=>{const a=f.areas;return [names[n],i?'Level 1':'Ground',a.enclosed,a.rooms,a.openZones,a.circulation,a.walls,a.core,a.enclosed-a.unassigned,a.unassigned,a.largestUnassigned,f.waitingSeats,f.accessible]}))
+const heads=['Design','Floor','Confirmed','Band kamre','Furnished open zones','Raaste','Deewarein','Core / services','Allocated','Unassigned','Sab se bara khaali hissa','Waiting seats','Reachable rooms / zones']
+const shots=ids.map((k,i)=>'<h2>'+names[i]+'</h2><section>'+[0,1].map(n=>'<figure><a href="'+k+'-'+n+'.png"><img src="'+k+'-'+n+'.png" alt="'+names[i]+' floor '+n+'"></a><figcaption>'+(!n?'Ground':'Level 1')+' · Fit Floor</figcaption></figure>').join('')+'</section><a href="'+k+'.json">Editor mein import karne ke liye project copy</a>').join('')
+const html='<!DOCTYPE html><html lang="ur-Latn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OPD floor review · Cedar Studio</title><style>body{max-width:1180px;margin:2rem auto;padding:0 1rem;font:16px/1.5 system-ui;color:#203e36;background:#fafaf5}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:1rem}figure{margin:0}img,video{max-width:100%}.scroll{overflow:auto}table{border-collapse:collapse}td,th{border-bottom:1px solid #bacac3;padding:.4rem}a{color:#006251}</style><main><a href="/">Planner</a> · <a href="/demo.html">Templates</a><h1>Do floors ki OPD</h1><p>Asal saved project ki copy. Road 55 m, opposite side 55.5 m, aur plot 1,105 m². Saved manual values mein Ground peak 150 aur visitors 25 the. Waiting demand ki apni value khaali thi; local programme ne peak ka aadha, 75 seats, rakha. Pehle solver ek waiting room banata tha aur rooms ke liye pehla reachable candidate select karta tha. Distance score upper landing ke paas rooms jama karta tha. Upper brief mein doctors aur seats ki tadaad unspecified thi, is liye do consultation rooms aur teen waiting seats local defaults the.</p><p>Dono naye designs mein wohi boundary aur capacity hai. Ground par waiting ko chhote call groups mein baanta gaya hai. Upper par brief chhota hone ki wajah se expansion ke liye jagah hai. Raqbay m² mein hain. Sab se bara khaali hissa unassigned area mein shamil hai.</p><div class="scroll"><table><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map((x,i)=>'<td>'+e(i>=2&&i<=10?x.toFixed(2):x)+'</td>').join('')+'</tr>').join('')+'</table></div>'+shots+'<h2>Walkthrough</h2><p>Street, reception, waiting, consultation aur upper floor ki consultation tak tested route.</p><video controls src="visitor-walk.webm"></video><p><a href="trace.json">Original brief, parsed fields, scores, placement aur rendered geometry</a> · <a href="example.json">Roman Urdu example aur edited 16 seats</a> · <a href="example.pdf">Printable floor sheets</a> · <a href="/floor-review/">Pehle ke template aur coordination tests</a></p></main></html>'
+let proof=''
+if(fs.existsSync(dir+'live-programme.json')){
+  const live=read('live-programme'),redacted={selected:live.concept,floors:live.brief.descriptions.map((d,i)=>({
+    level:i,provider:d.intent?.provider||'Local rules',model:d.intent?.model||null,preferred:d.intent?.preferred||null,
+    proposed:d.intent?.relationships||{},acceptedSuggestion:d.corrections?.consultations||null,
+    consultRooms:live.floors[i].items.filter(o=>o.role==='consult').length,
+    waitingSeats:live.floors[i].items.filter(o=>live.floors[i].items.some(r=>r.id===o.room&&r.role==='waiting')).reduce((sum,o)=>sum+(o.seats||0),0)
+  }))}
+  fs.writeFileSync(dir+'provider-trace.json',JSON.stringify(redacted,null,2))
+  proof+='<h2>Live provider aur engineering checks</h2><p>'+redacted.floors.map(f=>e((f.level?'Level '+f.level:'Ground')+' · '+f.provider+' · '+f.consultRooms+' consultation rooms · '+f.waitingSeats+' waiting seats')).join('<br>')+'</p><p><a href="provider-trace.json">Redacted provider decisions aur model geometry</a> · <a href="load-review.json">1,500 kg equipment move, disconnected duct aur support offset</a></p>'
+}
+if(fs.existsSync(dir+'verification.json'))proof+='<p><a href="verification.json">Test results aur verification modes</a></p>'
+fs.writeFileSync(dir+'index.html',html.replace('</main>',proof+'</main>'))

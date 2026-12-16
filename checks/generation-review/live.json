@@ -1,0 +1,332 @@
+{
+  "scope": "Synthetic two-floor office · metres",
+  "attempts": [
+    {
+      "id": "380451843cf9",
+      "operation": "fields",
+      "adapter": "Gemini",
+      "model": "gemini-3.1-flash-lite",
+      "http": 200,
+      "schema": 1,
+      "finish": "STOP",
+      "candidates": 1,
+      "bytes": 1229,
+      "root": "object",
+      "stage": "accepted",
+      "field": null,
+      "durationMs": 2386
+    },
+    {
+      "id": "434474f4101e",
+      "operation": "design",
+      "adapter": "Gemini",
+      "model": "gemini-3.1-flash-lite",
+      "http": 200,
+      "schema": 2,
+      "finish": "STOP",
+      "candidates": 1,
+      "bytes": 4809,
+      "root": "object",
+      "stage": "accepted",
+      "field": null,
+      "durationMs": 4221
+    }
+  ],
+  "patch": [
+    "Total people · 25 → 25",
+    "Manager positions · 2 → 2",
+    "Desks · 20 → 20",
+    "Meeting rooms · 1 → 1"
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "selected": "arrival",
+  "positions": [
+    {
+      "id": "0-0",
+      "intent": [
+        16,
+        2
+      ],
+      "actual": [
+        16,
+        2
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-1",
+      "intent": [
+        21,
+        2
+      ],
+      "actual": [
+        21,
+        2
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-2",
+      "intent": [
+        28,
+        14
+      ],
+      "actual": [
+        28,
+        14
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-3",
+      "intent": [
+        28,
+        4
+      ],
+      "actual": [
+        28,
+        4
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-4",
+      "intent": [
+        3,
+        0
+      ],
+      "actual": [
+        3,
+        0
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-5",
+      "intent": [
+        18,
+        15
+      ],
+      "actual": [
+        18,
+        15
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-6",
+      "intent": [
+        32.95,
+        8
+      ],
+      "actual": [
+        32.95,
+        8
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-7",
+      "intent": [
+        23,
+        11
+      ],
+      "actual": [
+        23,
+        11
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-8",
+      "intent": [
+        20,
+        7
+      ],
+      "actual": [
+        20,
+        7
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-9",
+      "intent": [
+        4,
+        10
+      ],
+      "actual": [
+        4,
+        10
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "0-10",
+      "intent": [
+        8,
+        17
+      ],
+      "actual": [
+        8,
+        17
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-0",
+      "intent": [
+        7,
+        7
+      ],
+      "actual": [
+        7,
+        7
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-1",
+      "intent": [
+        10,
+        11
+      ],
+      "actual": [
+        10,
+        11
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-2",
+      "intent": [
+        28,
+        14
+      ],
+      "actual": [
+        28,
+        14
+      ],
+      "repair": "Position retained",
+      "arrangement": "mirror-x"
+    },
+    {
+      "id": "1-3",
+      "intent": [
+        29,
+        4
+      ],
+      "actual": [
+        29,
+        4
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-4",
+      "intent": [
+        16,
+        2
+      ],
+      "actual": [
+        16,
+        2
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-5",
+      "intent": [
+        24,
+        16.8
+      ],
+      "actual": [
+        24,
+        16.8
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-6",
+      "intent": [
+        23,
+        12
+      ],
+      "actual": [
+        23,
+        12
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-7",
+      "intent": [
+        20,
+        8
+      ],
+      "actual": [
+        20,
+        8
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-8",
+      "intent": [
+        2,
+        12
+      ],
+      "actual": [
+        2,
+        12
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    },
+    {
+      "id": "1-9",
+      "intent": [
+        8,
+        17
+      ],
+      "actual": [
+        8,
+        17
+      ],
+      "repair": "Position retained",
+      "arrangement": "original"
+    }
+  ],
+  "floors": [
+    {
+      "id": "f0",
+      "doors": 0,
+      "access": 0,
+      "desks": 20
+    },
+    {
+      "id": "f1",
+      "doors": 0,
+      "access": 0,
+      "desks": 10
+    }
+  ]
+}

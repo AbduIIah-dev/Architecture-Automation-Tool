@@ -1,9 +1,13 @@
 import './style.css'
 import {newProject,splitRooms,W,D,H,walls,editDoor,furnishing,flight} from './model.js'
 const $=id=>document.getElementById(id)
-let type='software'
-try{if(localStorage.getItem('cedar-project')==='training')type='training'}catch{}
-$('template').value=type
+const requested=new URLSearchParams(location.search).get('template')
+let type=requested==='training'?'training':'software'
+try{
+ if(requested==='software'||requested==='training')localStorage.setItem('cedar-project',type)
+ else if(localStorage.getItem('cedar-project')==='training')type='training'
+}catch{}
+document.querySelector('[data-template="'+type+'"]').setAttribute('aria-current','page')
 let model=newProject(type),level=0,selected=0,mode='plan',world
 try{
  const stored=JSON.parse(localStorage.getItem('cedar-v1-'+type)??(type==='software'?localStorage.getItem('cedar-v1'):null))
@@ -48,7 +52,7 @@ function render(){
  $('help').textContent=mode==='walk'?'W/S to walk, A/D to sidestep, arrows to steer. Drag to look around.':mode==='orbit'?'Drag to orbit. Scroll or pinch to zoom.':'Adjust a room or its door. The adjoining room shares the moving wall.'
  document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode))
  $('plan').hidden=mode!=='plan';$('world').hidden=mode==='plan';$('controls').hidden=mode!=='walk'
- $('whole').hidden=mode!=='orbit';$('minimap').hidden=mode!=='walk'
+ $('whole').hidden=mode!=='orbit';$('minimap').toggleAttribute('hidden',mode!=='walk')
  if(mode==='plan')plan()
 }
 const whole=button('Show all floors',false,()=>{const all=world.whole();whole.textContent=all?'Isolate floor':'Show all floors'});whole.id='whole';whole.style.cssText='position:absolute;bottom:12px;right:12px';$('stage').append(whole)
@@ -57,11 +61,17 @@ document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=async()=>{
  if(mode!=='plan'&&!world){try{const {createWorld}=await import('./world.js');world??=createWorld($('world'),model,i=>{level=i;selected=0;render()})}catch{mode='plan';render();$('status').textContent='3D requires WebGL2. Enable hardware acceleration or try a compatible browser.';return}}
  world?.setView(mode,level)
 })
-$('slider').oninput=e=>{editDoor(r(),Number(e.target.value));world?.build();render()}
-$('width').oninput=e=>{r().width=Number(e.target.value);editDoor(r(),r().door);world?.build();render()}
-$('roomwidth').oninput=e=>{splitRooms(f(),selected,Number(e.target.value));world?.build();render()}
-$('template').onchange=e=>{try{save();localStorage.setItem('cedar-project',e.target.value);location.reload()}catch{e.target.value=type;$('status').textContent='Browser storage unavailable.'}}
-function save(){localStorage.setItem('cedar-v1-'+type,JSON.stringify(model.floors.map(f=>f.rooms.map(r=>({door:r.door,width:r.width,roomWidth:r.w})))))}
+$('slider').oninput=e=>{dirty=true;editDoor(r(),Number(e.target.value));world?.build();render()}
+$('width').oninput=e=>{dirty=true;r().width=Number(e.target.value);editDoor(r(),r().door);world?.build();render()}
+$('roomwidth').oninput=e=>{dirty=true;splitRooms(f(),selected,Number(e.target.value));world?.build();render()}
+$('template').addEventListener('click',e=>{
+ const link=e.target.closest('[data-template]')
+ if(!link)return
+ if(link.dataset.template===type&&!e.ctrlKey&&!e.metaKey){e.preventDefault();return}
+ try{save()}catch{if(dirty){e.preventDefault();$('status').textContent='Your edits could not be saved on this device.'}}
+})
+let dirty=false
+function save(){localStorage.setItem('cedar-v1-'+type,JSON.stringify(model.floors.map(f=>f.rooms.map(r=>({door:r.door,width:r.width,roomWidth:r.w})))));dirty=false}
 $('save').onclick=()=>{try{save();$('status').textContent='Model edits saved on this device.'}catch{$('status').textContent='Browser storage unavailable.'}}
 $('camera').onclick=e=>{e.target.textContent=world.camera()?'Third-person view':'Eye-level view'}
 $('reset').onclick=()=>{level=0;world.setView('walk',0);render()}

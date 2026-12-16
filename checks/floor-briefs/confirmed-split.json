@@ -1,0 +1,10 @@
+{
+  "ground": "Ground floor par 40 students ka IT training centre chahiye, do classes ek saath chalengi.",
+  "upper": "First floor par 30-seat public café hai jo shaam ko alag khula rahega. North par main road hai aur East par open ground.",
+  "cafeSeats": 30,
+  "confirmed": [
+    18,
+    22
+  ],
+  "afterReload": true
+}

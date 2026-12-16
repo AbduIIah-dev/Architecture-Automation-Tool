@@ -1,0 +1,16 @@
+@media screen{
+.jurisdiction h2{font-size:17px;margin:0 0 12px}
+.mini-row{display:flex;justify-content:space-between;gap:8px}
+.jurisdiction small{color:var(--muted)}
+.brief-rules{border-top:1px solid var(--line);margin:14px 0 0;padding:13px 0 0;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+#building-context{font-size:12px;white-space:pre-wrap;max-height:13rem;overflow:auto}
+.site-mini{background:radial-gradient(#c4dcd6 .7px,transparent 1px) 0 0/12px 12px,#f4f9f7;position:relative;border-radius:9px;padding:8px 8px 25px;margin:10px 0}
+.site-mini svg{display:block;width:100%;height:123px}
+.site-mini svg *{vector-effect:non-scaling-stroke}
+.site-mini span{font-size:12px;position:absolute;bottom:6px;left:0;right:0;text-align:center}
+.mini-row{margin-top:9px;font-size:13px}
+.road-key:before{display:inline-block;content:'';width:12px;height:3px;background:#b86223;margin:0 6px 3px 0}
+.place-fields,.custom-line{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));align-items:center}
+.custom-line{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}
+.jurisdiction details{margin:4px 0 8px}
+}

@@ -1,0 +1,34 @@
+{
+  "briefs": [
+    "Office for 12 people including 2 managers. Pair programming.",
+    "Bungalow for a family of 4, 2 bedrooms, overnight guests and family privacy."
+  ],
+  "workPattern": {
+    "value": "pair programming",
+    "policy": "specified",
+    "state": "specified",
+    "units": "text",
+    "scope": "floor",
+    "origin": "explicit",
+    "reason": "",
+    "source": "explicit"
+  },
+  "managers": {
+    "value": "2",
+    "policy": "specified",
+    "state": "specified",
+    "units": "count",
+    "scope": "floor",
+    "origin": "explicit",
+    "reason": "",
+    "source": "explicit"
+  },
+  "guestRoom": "Guest bedroom",
+  "privateBedrooms": 2,
+  "diningSeats": 4,
+  "routes": [
+    "Cooking → family dining",
+    "Guest arrival → living room"
+  ],
+  "errors": []
+}

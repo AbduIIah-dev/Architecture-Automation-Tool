@@ -1,0 +1,89 @@
+{
+  "modelTests": {
+    "tests": 43,
+    "pass": 43,
+    "fail": 0
+  },
+  "hostedAPIContractTests": {
+    "mode": "OpenAI-compatible response fixtures",
+    "passed": 4
+  },
+  "hostedLive": "Pending private OpenAI credential",
+  "localLive": {
+    "provider": "Ollama",
+    "connection": "Live request succeeded",
+    "extraction": "Live request succeeded",
+    "singleFieldSuggestion": {
+      "value": "2",
+      "source": "confirmed",
+      "reason": "The context specifies that there are 16 waiting seats.",
+      "provider": "Ollama"
+    },
+    "floorInterpreters": [
+      "ai",
+      "ai"
+    ]
+  },
+  "cases": {
+    "manualFormAndDraft": true,
+    "outOfOrderFixture": true,
+    "singleMixedFloor": true,
+    "clinicalEquipmentMove": true,
+    "disconnectedDuctAndSupport": true,
+    "multiFloorMixedUse": true
+  },
+  "clinicalConcepts": [
+    {
+      "name": "before",
+      "findings": [
+        [],
+        []
+      ]
+    },
+    {
+      "name": "clinicalArrival",
+      "findings": [
+        [],
+        []
+      ]
+    },
+    {
+      "name": "clinicalSpine",
+      "findings": [
+        [],
+        []
+      ]
+    }
+  ],
+  "browserMode": "Local Chrome desktop and emulated mobile. Offline provider status for manual-flow suite. Separate real Ollama form and programme tests.",
+  "browserChecks": [
+    "drawn L plot, units, two road edges, three distinct furnished floors, matching clinic counts and model routes",
+    "direct door/window drag, sofa rotate, undo/redo, floor switching and browser reload",
+    "WebGL walkthrough through moved door; previous opening blocked; actual 3D sofa angle and window position",
+    "explicit finalize, three sheets printed to PDF, old edition preserved after edit",
+    "infeasible brief retained; house and software house generated; regeneration undo restored original floors",
+    "original v2 project opened in same editor, source archive retained",
+    "mobile viewport touch plot, corner drag, floor selection, target size and page width"
+  ],
+  "walk": [
+    {
+      "name": "Reception",
+      "status": "arrived"
+    },
+    {
+      "name": "Public waiting",
+      "status": "arrived"
+    },
+    {
+      "name": "Consultation 1",
+      "status": "arrived"
+    },
+    {
+      "name": "Upper consultation",
+      "status": "arrived"
+    }
+  ],
+  "movingVideoSeconds": 35.08,
+  "build": "Production Vite build passed",
+  "engineering": "Groundwater, site investigation, verified load combinations, member and foundation capacities, design approval and HVAC sizing require project-specific review."
+}

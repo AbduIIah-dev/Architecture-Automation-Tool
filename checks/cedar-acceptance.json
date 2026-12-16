@@ -1,0 +1,270 @@
+{
+  "format": "Cedar Studio acceptance scenarios v1",
+  "usage": "Synthetic QA data. Map to the current app schema in tests only. No engineering coefficients, legal determinations, credentials or approved designs.",
+  "home": {
+    "type": "House",
+    "site": {
+      "lengthUnit": "ft",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          60,
+          0
+        ],
+        [
+          60,
+          42
+        ],
+        [
+          0,
+          42
+        ]
+      ],
+      "areaFt2": 2520,
+      "northRoad": {
+        "edge": [
+          0,
+          1
+        ],
+        "widthFt": 24,
+        "lengthFt": 95,
+        "sFt": [
+          -17.5,
+          77.5
+        ],
+        "legacyCentreOffsetFt": 0
+      },
+      "eastEdge": {
+        "edge": [
+          1,
+          2
+        ],
+        "use": "park"
+      }
+    },
+    "floors": [
+      {
+        "level": 0,
+        "message": "Neeche 6 log rehte hain. 2 bedrooms, 2 bathrooms aur open kitchen chahiye.",
+        "household": 6,
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "kitchen": "open"
+      },
+      {
+        "level": 1,
+        "message": "Upar 4 logon ki alag family kiraye pe rahegi. Unka entrance alag ho.",
+        "household": 4,
+        "tenure": "rental",
+        "access": "independent"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "roof-tank",
+        "level": "roof",
+        "count": 1,
+        "type": "water tank",
+        "fullMassKg": null,
+        "supportData": null,
+        "positionFt": [
+          16,
+          14
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "edit": "Ground.bedrooms",
+        "manualValue": 3
+      },
+      {
+        "appendToGround": "Pantry bhi chahiye.",
+        "expect": {
+          "Ground.bedrooms": 3,
+          "Ground.pantry": true
+        }
+      },
+      {
+        "move": "roof-tank",
+        "positionFt": [
+          40,
+          25
+        ],
+        "expect": "affected analysis outdated, missing evidence remains visible"
+      },
+      {
+        "futureFloors": 1,
+        "expect": "recheck structure including foundation and services"
+      }
+    ],
+    "invariants": [
+      "No double counting common movable contents",
+      "No reduction in code minimum for a smaller family",
+      "Tenant can reach dwelling without crossing private ground rooms",
+      "No safety or engineer-reviewed status from incomplete inputs"
+    ]
+  },
+  "road": {
+    "unit": "ft",
+    "lengthOfEdge": 60,
+    "width": 24,
+    "start": [
+      0,
+      60
+    ],
+    "pin": "start",
+    "edits": [
+      {
+        "typeLength": 35,
+        "expected": [
+          0,
+          35
+        ]
+      },
+      {
+        "dragStartTo": 5,
+        "expected": [
+          5,
+          35
+        ]
+      },
+      {
+        "pin": "end",
+        "typeLength": 20,
+        "expected": [
+          15,
+          35
+        ]
+      },
+      {
+        "reverseEdge": true,
+        "expected": [
+          25,
+          45
+        ],
+        "pinAfter": "start"
+      },
+      {
+        "translateBy": -5,
+        "expected": [
+          20,
+          40
+        ]
+      },
+      {
+        "undo": true,
+        "expected": [
+          25,
+          45
+        ]
+      },
+      {
+        "redo": true,
+        "expected": [
+          20,
+          40
+        ]
+      }
+    ],
+    "assert": "Width stays 24 ft. Save, reopen, print and compare world endpoints across views and independent zoom settings."
+  },
+  "mixed": {
+    "type": "Other",
+    "floors": [
+      {
+        "level": 0,
+        "use": "Software House",
+        "message": "25 staff including 2 managers, 20 desks, 1 meeting room.",
+        "staffTotal": 25,
+        "managersWithinStaff": 2,
+        "desks": 20,
+        "meetingRooms": 1
+      },
+      {
+        "level": 1,
+        "use": "Café",
+        "seats": 40,
+        "access": "independent"
+      }
+    ],
+    "assert": "Use selection before message. Do not count 27 staff. Keep café customers out of private office rooms."
+  },
+  "changeWhileAwaitingModel": {
+    "from": "Hospital",
+    "atLevel": 0,
+    "departments": [
+      "OPD",
+      "Pharmacy",
+      "Diagnostics"
+    ],
+    "to": "Bungalow",
+    "then": "Deliver old Hospital result",
+    "expect": "Ignore stale result in all active forms, requests, plans, summaries and exports. Preserve undo."
+  },
+  "opd": {
+    "type": "Hospital",
+    "areaPerLevelM2": 1105,
+    "syntheticRectangleM": [
+      55.25,
+      20
+    ],
+    "note": "Synthetic geometry for the area regression only. Use a permitted copy of the original polygon for exact reproduction when available.",
+    "floors": [
+      {
+        "level": 0,
+        "waitingSeats": 75,
+        "consultations": 3
+      },
+      {
+        "level": 1,
+        "waitingSeats": 3,
+        "consultations": 2
+      }
+    ],
+    "assert": [
+      "Keep confirmed boundaries",
+      "Conserve area without overlaps",
+      "Show unused regions and alternatives",
+      "Retain specified counts"
+    ]
+  },
+  "negativeTests": {
+    "structural": [
+      "duplicate column ID in same case and storey",
+      "outside point",
+      "unmatched load case",
+      "missing soil evidence",
+      "demand above reported capacity",
+      "unsupported upper column",
+      "member wider than wall",
+      "stale review after geometry edit"
+    ],
+    "HVAC": [
+      "disconnected duct",
+      "blocked grille",
+      "clash with beam",
+      "unserved room",
+      "plant moved without load update",
+      "split unit treated as outside air"
+    ],
+    "models": [
+      "missing credential",
+      "unknown model",
+      "invalid JSON",
+      "network loss",
+      "cancel",
+      "response after project change",
+      "provider swap mid-request",
+      "fabricated rule ID",
+      "credential in saved project"
+    ]
+  }
+}

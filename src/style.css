@@ -2,3 +2,5 @@
 #minimap{position:absolute;right:14px;top:14px;width:105px;background:#ffffffd9;border-radius:8px;padding:5px;box-shadow:0 2px 10px #12281b24}#plan svg text{pointer-events:none}#plan rect[data-room]{cursor:pointer}#slider{margin-bottom:8px}
 
 aside select{display:block;width:100%;margin:4px 0 10px;padding:7px;color:#244a3b;border:1px solid #d3dfd5;border-radius:6px;background:white} #roomwidth{margin-bottom:8px}
+#template a{display:block;padding:8px 10px;color:#244a3b;border:1px solid #d3dfd5;border-radius:7px;text-decoration:none;white-space:nowrap}
+#template a[aria-current=page]{background:#275d48;color:white}

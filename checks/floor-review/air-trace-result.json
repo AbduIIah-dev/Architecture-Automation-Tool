@@ -1,0 +1,16 @@
+{
+  "room": "Public café",
+  "chain": [
+    "f1-r0-zone-branch",
+    "f1-main",
+    "vertical-1",
+    "plant-feed"
+  ],
+  "highlighted": [
+    "supply/plant-feed",
+    "supply/vertical-1",
+    "supply/f1-main",
+    "supply/f1-r0-zone-branch"
+  ],
+  "errors": []
+}

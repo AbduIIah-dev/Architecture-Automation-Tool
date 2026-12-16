@@ -1,0 +1,122 @@
+{
+  "Software House": [
+    {
+      "planningVersion": 2,
+      "enclosed": 570,
+      "rooms": 33.571050000000014,
+      "openZones": 178.69080000000002,
+      "unassigned": 290.449375,
+      "largestUnassigned": 170.07995,
+      "residualPercent": 50.95603070175438,
+      "blankInterior": 45.4475,
+      "unreachableM2": 0,
+      "circulation": 52.77682500000003,
+      "count": 8,
+      "paths": 8,
+      "issues": [],
+      "alternatives": [
+        0,
+        0
+      ]
+    },
+    {
+      "planningVersion": 3,
+      "enclosed": 570,
+      "rooms": 33.55782499999998,
+      "openZones": 234.17079999999999,
+      "unassigned": 231.130875,
+      "largestUnassigned": 109.4988,
+      "residualPercent": 40.54927631578948,
+      "blankInterior": 59.73575,
+      "unreachableM2": 0,
+      "circulation": 57.38307500000002,
+      "count": 11,
+      "paths": 11,
+      "issues": [],
+      "alternatives": [
+        0,
+        0
+      ]
+    }
+  ],
+  "House": [
+    {
+      "planningVersion": 2,
+      "enclosed": 285,
+      "rooms": 44.315000000000026,
+      "openZones": 45.504249999999985,
+      "unassigned": 118.561625,
+      "largestUnassigned": 68.26185,
+      "residualPercent": 41.6005701754386,
+      "blankInterior": 12.454025,
+      "unreachableM2": 0,
+      "circulation": 62.50512500000001,
+      "count": 8,
+      "paths": 8,
+      "issues": [],
+      "alternatives": [
+        0,
+        0
+      ]
+    },
+    {
+      "planningVersion": 3,
+      "enclosed": 285,
+      "rooms": 44.28854999999999,
+      "openZones": 69.86474999999999,
+      "unassigned": 88.85905,
+      "largestUnassigned": 30.29845,
+      "residualPercent": 31.178614035087715,
+      "blankInterior": 18.5552,
+      "unreachableM2": 0,
+      "circulation": 65.99450000000002,
+      "count": 10,
+      "paths": 10,
+      "issues": [],
+      "alternatives": [
+        0,
+        0
+      ]
+    }
+  ],
+  "Training Centre": [
+    {
+      "planningVersion": 2,
+      "enclosed": 493,
+      "rooms": 252.95992499999997,
+      "openZones": 0,
+      "unassigned": 130.8716,
+      "largestUnassigned": 54.491025,
+      "residualPercent": 26.545963488843814,
+      "blankInterior": 101.312875,
+      "unreachableM2": 0,
+      "circulation": 78.95320000000001,
+      "count": 7,
+      "paths": 7,
+      "issues": [],
+      "alternatives": [
+        0,
+        2
+      ]
+    },
+    {
+      "planningVersion": 3,
+      "enclosed": 493,
+      "rooms": 252.98637500000004,
+      "openZones": 21.599999999999994,
+      "unassigned": 101.097875,
+      "largestUnassigned": 39.32145,
+      "residualPercent": 20.506668356997974,
+      "blankInterior": 101.507125,
+      "unreachableM2": 0,
+      "circulation": 86.05387499999999,
+      "count": 8,
+      "paths": 8,
+      "issues": [],
+      "alternatives": [
+        0,
+        2
+      ]
+    }
+  ]
+}

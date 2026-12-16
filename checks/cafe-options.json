@@ -1,0 +1,334 @@
+{
+  "version": 2,
+  "revision": 1,
+  "units": "m",
+  "options": [
+    {
+      "optionId": "arrival",
+      "reason": "Replayed synthetic caf\u00e9 layout",
+      "zones": [
+        {
+          "id": "0-0",
+          "x": 5,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "North",
+            "Left",
+            "In"
+          ],
+          "window": "South",
+          "near": [
+            "0-1",
+            "0-2"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-1",
+          "x": 15.75,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "West",
+            "Left",
+            "In"
+          ],
+          "window": "North",
+          "near": [
+            "0-0",
+            "0-4"
+          ],
+          "wet": true
+        },
+        {
+          "id": "0-2",
+          "x": 21.75,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "West",
+            "Right",
+            "In"
+          ],
+          "window": "North",
+          "near": [
+            "0-1",
+            "0-3"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-3",
+          "x": 26.25,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "West",
+            "Left",
+            "In"
+          ],
+          "window": "North",
+          "near": [
+            "0-2"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-4",
+          "x": 15.75,
+          "z": 7.3,
+          "arrangement": "original",
+          "door": [
+            "North",
+            "Left",
+            "In"
+          ],
+          "window": "None",
+          "near": [
+            "0-1",
+            "0-5"
+          ],
+          "wet": true
+        },
+        {
+          "id": "0-5",
+          "x": 20,
+          "z": 7.3,
+          "arrangement": "original",
+          "door": [
+            "North",
+            "Right",
+            "In"
+          ],
+          "window": "None",
+          "near": [
+            "0-4",
+            "0-6"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-6",
+          "x": 24.25,
+          "z": 7.3,
+          "arrangement": "original",
+          "door": [
+            "North",
+            "Left",
+            "In"
+          ],
+          "window": "East",
+          "near": [
+            "0-5"
+          ],
+          "wet": true
+        }
+      ],
+      "routes": [
+        {
+          "level": 0,
+          "walk": [
+            [
+              13.25,
+              2
+            ],
+            [
+              13.25,
+              8
+            ],
+            [
+              15.75,
+              8
+            ],
+            [
+              24.25,
+              8
+            ]
+          ],
+          "services": [
+            [
+              18,
+              5
+            ],
+            [
+              17,
+              8
+            ],
+            [
+              26,
+              8
+            ]
+          ],
+          "stairs": [],
+          "lifts": [],
+          "supports": [],
+          "area": 237.02
+        }
+      ]
+    },
+    {
+      "optionId": "neighbourhood",
+      "reason": "Replayed synthetic caf\u00e9 layout",
+      "zones": [
+        {
+          "id": "0-0",
+          "x": 12,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "North",
+            "Left",
+            "In"
+          ],
+          "window": "South",
+          "near": [
+            "0-1",
+            "0-2"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-1",
+          "x": 5,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "East",
+            "Right",
+            "In"
+          ],
+          "window": "North",
+          "near": [
+            "0-0",
+            "0-4"
+          ],
+          "wet": true
+        },
+        {
+          "id": "0-2",
+          "x": 22.75,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "West",
+            "Left",
+            "In"
+          ],
+          "window": "North",
+          "near": [
+            "0-0",
+            "0-3"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-3",
+          "x": 27.25,
+          "z": 2.5,
+          "arrangement": "original",
+          "door": [
+            "West",
+            "Right",
+            "In"
+          ],
+          "window": "North",
+          "near": [
+            "0-2"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-4",
+          "x": 5,
+          "z": 7.3,
+          "arrangement": "original",
+          "door": [
+            "East",
+            "Left",
+            "In"
+          ],
+          "window": "West",
+          "near": [
+            "0-1",
+            "0-5"
+          ],
+          "wet": true
+        },
+        {
+          "id": "0-5",
+          "x": 5,
+          "z": 11.1,
+          "arrangement": "original",
+          "door": [
+            "East",
+            "Right",
+            "In"
+          ],
+          "window": "West",
+          "near": [
+            "0-4"
+          ],
+          "wet": false
+        },
+        {
+          "id": "0-6",
+          "x": 22.75,
+          "z": 6.5,
+          "arrangement": "original",
+          "door": [
+            "West",
+            "Left",
+            "In"
+          ],
+          "window": "East",
+          "near": [
+            "0-2"
+          ],
+          "wet": true
+        }
+      ],
+      "routes": [
+        {
+          "level": 0,
+          "walk": [
+            [
+              13.25,
+              2
+            ],
+            [
+              13.25,
+              8
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              25,
+              8
+            ]
+          ],
+          "services": [
+            [
+              8,
+              5
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              24,
+              7
+            ]
+          ],
+          "stairs": [],
+          "lifts": [],
+          "supports": [],
+          "area": 237.02
+        }
+      ]
+    }
+  ]
+}

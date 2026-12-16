@@ -1,0 +1,32 @@
+{
+  "before": {
+    "type": "furniture",
+    "kind": "table",
+    "name": "Meeting table",
+    "x": 28.5,
+    "z": 1.55,
+    "w": 1.9,
+    "d": 1,
+    "h": 0.75,
+    "rotation": 0,
+    "designDecision": "Cedar · face-to-face",
+    "id": "f0-r1-piece0",
+    "room": "f0-r1"
+  },
+  "after": {
+    "type": "furniture",
+    "kind": "table",
+    "name": "Meeting table",
+    "x": 28.825,
+    "z": 1.4249999999999998,
+    "w": 1.25,
+    "d": 1.25,
+    "h": 0.75,
+    "rotation": 0,
+    "designDecision": "Cedar · delegated revision 1 · round",
+    "id": "f0-r1-piece0",
+    "room": "f0-r1",
+    "shape": "round"
+  },
+  "revision": 1
+}

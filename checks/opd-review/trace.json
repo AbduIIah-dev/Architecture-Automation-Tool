@@ -1,0 +1,2641 @@
+[
+  {
+    "case": "before",
+    "site": [
+      [
+        -10,
+        0
+      ],
+      [
+        45,
+        0
+      ],
+      [
+        45,
+        20
+      ],
+      [
+        -10.5,
+        20
+      ]
+    ],
+    "confirmed": {
+      "mode": "full",
+      "floors": [
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ]
+      ],
+      "buildable": [
+        [
+          -10,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          20
+        ],
+        [
+          -10.5,
+          20
+        ]
+      ],
+      "allowed": [
+        [
+          -10,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          20
+        ],
+        [
+          -10.5,
+          20
+        ]
+      ]
+    },
+    "raw": [
+      {
+        "text": "maina hospital ka round floor ma proper erception banna ha and is ma proper 250 loog refualr ai ga and is ma diagnosis treatemtn hoa gi and 3 doctor ka room hoa ga and proper waiting room hoa ga and proepr jo jospital am hao i cheze wo si ma hoa gi and washrooms bhi hoa ga ",
+        "corrections": {
+          "people": {
+            "value": "150",
+            "source": "specified"
+          },
+          "visitors": {
+            "value": "25",
+            "source": "specified"
+          }
+        },
+        "fields": {
+          "uses": {
+            "value": "OPD",
+            "source": "explicit"
+          },
+          "clinicians": {
+            "value": "3",
+            "source": "explicit"
+          }
+        },
+        "method": "local"
+      },
+      {
+        "text": "yah bhi hospital ha or is ma proper wo hoa gi sare departemtn ",
+        "corrections": {},
+        "fields": {
+          "uses": {
+            "value": "OPD",
+            "source": "explicit"
+          }
+        },
+        "method": "local"
+      }
+    ],
+    "concept": "compact",
+    "candidates": [
+      {
+        "key": "compact",
+        "score": 275.67212718476503,
+        "flags": [
+          "Patient check-in → waiting → consultation is missing a reachable activity stop.",
+          "Clinician handwash → examination is missing a reachable activity stop."
+        ],
+        "travel": 301.6,
+        "privacy": 2.0338646816664383,
+        "daylight": 0,
+        "adjacency": 72.67126025239448
+      }
+    ],
+    "floors": [
+      {
+        "use": "OPD",
+        "areas": {
+          "plot": 1105,
+          "buildable": 1105,
+          "enclosed": 1105,
+          "slab": 1105,
+          "void": 0,
+          "rooms": 293.9024999999999,
+          "openZones": 0,
+          "circulation": 94.15372500000001,
+          "walls": 28.877189000000044,
+          "core": 52.14580000000001,
+          "unassigned": 635.920786,
+          "largestUnassigned": 373.217486,
+          "courtyard": 0,
+          "terrace": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        "outline": [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        "slab": [
+          {
+            "outer": [
+              [
+                -10,
+                0
+              ],
+              [
+                45,
+                0
+              ],
+              [
+                45,
+                20
+              ],
+              [
+                -10.5,
+                20
+              ]
+            ],
+            "holes": []
+          }
+        ],
+        "placement": [
+          {
+            "activity": "Reception",
+            "candidates": 371,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 2,
+              "w": 5,
+              "d": 4
+            }
+          },
+          {
+            "activity": "Public waiting",
+            "candidates": 58,
+            "tested": 1,
+            "selected": {
+              "x": 24,
+              "z": 0,
+              "w": 9,
+              "d": 16
+            }
+          },
+          {
+            "activity": "Consultation 1",
+            "candidates": 230,
+            "tested": 3,
+            "selected": {
+              "x": 16,
+              "z": 14.1,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 2",
+            "candidates": 204,
+            "tested": 4,
+            "selected": {
+              "x": 16,
+              "z": 6,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 3",
+            "candidates": 198,
+            "tested": 3,
+            "selected": {
+              "x": 10,
+              "z": 13,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Shared washroom",
+            "candidates": 128,
+            "tested": 5,
+            "selected": {
+              "x": 26,
+              "z": 16.2,
+              "w": 10.25,
+              "d": 3.8
+            }
+          }
+        ],
+        "requested": [
+          "Reception",
+          "Public waiting",
+          "Consultation 1",
+          "Consultation 2",
+          "Consultation 3",
+          "Shared washroom"
+        ],
+        "issues": [],
+        "routes": {
+          "flags": [
+            "Patient check-in → waiting → consultation is missing a reachable activity stop.",
+            "Clinician handwash → examination is missing a reachable activity stop."
+          ],
+          "routes": []
+        },
+        "accessible": 6,
+        "waitingSeats": 75
+      },
+      {
+        "use": "OPD",
+        "areas": {
+          "plot": 1105,
+          "buildable": 1105,
+          "enclosed": 1105,
+          "slab": 1066.28,
+          "void": 38.72000000000003,
+          "rooms": 114.104375,
+          "openZones": 0,
+          "circulation": 55.36900000000003,
+          "walls": 21.479323000000022,
+          "core": 48.81079999999997,
+          "unassigned": 865.236502,
+          "largestUnassigned": 811.235807,
+          "courtyard": 0,
+          "terrace": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        "outline": [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        "slab": [
+          {
+            "outer": [
+              [
+                45,
+                20
+              ],
+              [
+                -10.5,
+                20
+              ],
+              [
+                -10,
+                0
+              ],
+              [
+                45,
+                0
+              ]
+            ],
+            "holes": [
+              [
+                [
+                  12,
+                  1
+                ],
+                [
+                  12,
+                  9
+                ],
+                [
+                  16,
+                  9
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  8,
+                  3
+                ],
+                [
+                  8,
+                  5.8
+                ],
+                [
+                  10.4,
+                  5.8
+                ],
+                [
+                  10.4,
+                  3
+                ]
+              ]
+            ]
+          }
+        ],
+        "placement": [
+          {
+            "activity": "Reception",
+            "candidates": 373,
+            "tested": 1,
+            "selected": {
+              "x": 2,
+              "z": 0,
+              "w": 5,
+              "d": 4
+            }
+          },
+          {
+            "activity": "Public waiting",
+            "candidates": 378,
+            "tested": 1,
+            "selected": {
+              "x": -4,
+              "z": 0,
+              "w": 4.6,
+              "d": 4
+            }
+          },
+          {
+            "activity": "Consultation 1",
+            "candidates": 321,
+            "tested": 2,
+            "selected": {
+              "x": -10,
+              "z": 1,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 2",
+            "candidates": 309,
+            "tested": 4,
+            "selected": {
+              "x": -10,
+              "z": 7,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Shared washroom",
+            "candidates": 370,
+            "tested": 2,
+            "selected": {
+              "x": 2,
+              "z": 4,
+              "w": 3.65,
+              "d": 3.8
+            }
+          }
+        ],
+        "requested": [
+          "Reception",
+          "Public waiting",
+          "Consultation 1",
+          "Consultation 2",
+          "Shared washroom"
+        ],
+        "issues": [],
+        "routes": {
+          "flags": [],
+          "routes": [
+            {
+              "name": "Patient check-in → waiting → consultation",
+              "stops": [
+                [
+                  12.900000000000002,
+                  9.4
+                ],
+                [
+                  5.35,
+                  1.3399999999999999
+                ],
+                [
+                  -2.375,
+                  2.15
+                ],
+                [
+                  -8.94,
+                  4.25
+                ]
+              ],
+              "points": [
+                [
+                  12.900000000000002,
+                  9.4
+                ],
+                [
+                  13.049999999999999,
+                  9.45
+                ],
+                [
+                  6.15,
+                  9.45
+                ],
+                [
+                  6.15,
+                  3.7499999999999996
+                ],
+                [
+                  5.85,
+                  3.7499999999999996
+                ],
+                [
+                  5.85,
+                  2.25
+                ],
+                [
+                  5.25,
+                  2.25
+                ],
+                [
+                  5.25,
+                  1.3499999999999999
+                ],
+                [
+                  5.35,
+                  1.3399999999999999
+                ],
+                [
+                  5.35,
+                  1.3399999999999999
+                ],
+                [
+                  5.25,
+                  1.3499999999999999
+                ],
+                [
+                  6.15,
+                  1.3499999999999999
+                ],
+                [
+                  6.15,
+                  8.25
+                ],
+                [
+                  1.0500000000000007,
+                  8.25
+                ],
+                [
+                  1.0500000000000007,
+                  3.15
+                ],
+                [
+                  -2.25,
+                  3.15
+                ],
+                [
+                  -2.25,
+                  2.25
+                ],
+                [
+                  -2.375,
+                  2.15
+                ],
+                [
+                  -2.375,
+                  2.15
+                ],
+                [
+                  -2.25,
+                  2.25
+                ],
+                [
+                  -1.3499999999999996,
+                  2.25
+                ],
+                [
+                  -1.3499999999999996,
+                  2.55
+                ],
+                [
+                  -1.0500000000000007,
+                  2.55
+                ],
+                [
+                  -1.0500000000000007,
+                  2.8499999999999996
+                ],
+                [
+                  1.0500000000000007,
+                  2.8499999999999996
+                ],
+                [
+                  1.0500000000000007,
+                  4.3500000000000005
+                ],
+                [
+                  -3.75,
+                  4.3500000000000005
+                ],
+                [
+                  -3.75,
+                  5.55
+                ],
+                [
+                  -6.449999999999999,
+                  5.55
+                ],
+                [
+                  -6.449999999999999,
+                  4.65
+                ],
+                [
+                  -8.25,
+                  4.65
+                ],
+                [
+                  -8.25,
+                  4.3500000000000005
+                ],
+                [
+                  -8.85,
+                  4.3500000000000005
+                ],
+                [
+                  -8.94,
+                  4.25
+                ]
+              ]
+            },
+            {
+              "name": "Clinician handwash → examination",
+              "stops": [
+                [
+                  -9.04,
+                  5.779999999999999
+                ],
+                [
+                  -8.94,
+                  4.25
+                ]
+              ],
+              "points": [
+                [
+                  -9.04,
+                  5.779999999999999
+                ],
+                [
+                  -9.15,
+                  5.8500000000000005
+                ],
+                [
+                  -8.25,
+                  5.8500000000000005
+                ],
+                [
+                  -8.25,
+                  4.3500000000000005
+                ],
+                [
+                  -8.85,
+                  4.3500000000000005
+                ],
+                [
+                  -8.94,
+                  4.25
+                ]
+              ]
+            }
+          ]
+        },
+        "accessible": 5,
+        "waitingSeats": 3
+      }
+    ]
+  },
+  {
+    "case": "clinicalArrival",
+    "site": [
+      [
+        -10,
+        0
+      ],
+      [
+        45,
+        0
+      ],
+      [
+        45,
+        20
+      ],
+      [
+        -10.5,
+        20
+      ]
+    ],
+    "confirmed": {
+      "mode": "full",
+      "floors": [
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ]
+      ],
+      "buildable": [
+        [
+          -10,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          20
+        ],
+        [
+          -10.5,
+          20
+        ]
+      ],
+      "allowed": [
+        [
+          -10,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          20
+        ],
+        [
+          -10.5,
+          20
+        ]
+      ]
+    },
+    "raw": [
+      {
+        "text": "maina hospital ka round floor ma proper erception banna ha and is ma proper 250 loog refualr ai ga and is ma diagnosis treatemtn hoa gi and 3 doctor ka room hoa ga and proper waiting room hoa ga and proepr jo jospital am hao i cheze wo si ma hoa gi and washrooms bhi hoa ga ",
+        "corrections": {
+          "people": {
+            "value": "150",
+            "source": "specified"
+          },
+          "visitors": {
+            "value": "25",
+            "source": "specified"
+          }
+        },
+        "fields": {
+          "uses": {
+            "value": "OPD",
+            "source": "explicit"
+          },
+          "clinicians": {
+            "value": "3",
+            "source": "explicit"
+          }
+        },
+        "method": "local"
+      },
+      {
+        "text": "yah bhi hospital ha or is ma proper wo hoa gi sare departemtn ",
+        "corrections": {},
+        "fields": {
+          "uses": {
+            "value": "OPD",
+            "source": "explicit"
+          }
+        },
+        "method": "local"
+      }
+    ],
+    "concept": "clinicalArrival",
+    "candidates": [
+      {
+        "key": "clinicalArrival",
+        "score": 396.6451233953695,
+        "flags": [],
+        "travel": 526.8,
+        "privacy": 0.8793382710690514,
+        "daylight": 64.19995314696122,
+        "adjacency": 266.8756428614999,
+        "proportions": 0.19736842105263186,
+        "residualPockets": 61.506087000000036
+      },
+      {
+        "key": "clinicalSpine",
+        "score": 408.7059950620064,
+        "flags": [],
+        "travel": 553.6,
+        "privacy": 0.045684792878597946,
+        "daylight": 57.67494533812143,
+        "adjacency": 273.4464453055608,
+        "proportions": 0.19736842105263186,
+        "residualPockets": 671.8679669999999
+      }
+    ],
+    "floors": [
+      {
+        "use": "OPD",
+        "areas": {
+          "plot": 1105,
+          "buildable": 1105,
+          "enclosed": 1105,
+          "slab": 1105,
+          "void": 0,
+          "rooms": 153.5250000000001,
+          "openZones": 267.3375,
+          "circulation": 110.26165000000003,
+          "walls": 24.907813999999917,
+          "core": 52.14580000000001,
+          "unassigned": 496.822236,
+          "largestUnassigned": 435.401149,
+          "courtyard": 0,
+          "terrace": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        "outline": [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        "slab": [
+          {
+            "outer": [
+              [
+                -10,
+                0
+              ],
+              [
+                45,
+                0
+              ],
+              [
+                45,
+                20
+              ],
+              [
+                -10.5,
+                20
+              ]
+            ],
+            "holes": []
+          }
+        ],
+        "placement": [
+          {
+            "activity": "Reception",
+            "candidates": 351,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 2,
+              "w": 5,
+              "d": 4
+            }
+          },
+          {
+            "activity": "Public waiting",
+            "candidates": 319,
+            "tested": 1,
+            "selected": {
+              "x": -10,
+              "z": 6,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 2",
+            "candidates": 297,
+            "tested": 2,
+            "selected": {
+              "x": -2,
+              "z": 5,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 3",
+            "candidates": 268,
+            "tested": 1,
+            "selected": {
+              "x": 2,
+              "z": 10,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 4",
+            "candidates": 246,
+            "tested": 1,
+            "selected": {
+              "x": 10,
+              "z": 10,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 5",
+            "candidates": 227,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 6,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 6",
+            "candidates": 212,
+            "tested": 2,
+            "selected": {
+              "x": 22,
+              "z": 4,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 7",
+            "candidates": 188,
+            "tested": 1,
+            "selected": {
+              "x": 22,
+              "z": 9,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 8",
+            "candidates": 167,
+            "tested": 1,
+            "selected": {
+              "x": 28,
+              "z": 6,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 9",
+            "candidates": 140,
+            "tested": 1,
+            "selected": {
+              "x": 34,
+              "z": 5,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 10",
+            "candidates": 118,
+            "tested": 1,
+            "selected": {
+              "x": 38,
+              "z": 11,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Consultation 1",
+            "candidates": 50,
+            "tested": 1,
+            "selected": {
+              "x": -4,
+              "z": 11,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 2",
+            "candidates": 35,
+            "tested": 3,
+            "selected": {
+              "x": 16,
+              "z": 13,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 3",
+            "candidates": 26,
+            "tested": 1,
+            "selected": {
+              "x": 32,
+              "z": 11,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Shared washroom",
+            "candidates": 24,
+            "tested": 1,
+            "selected": {
+              "x": -4,
+              "z": 0,
+              "w": 10.25,
+              "d": 3.8
+            }
+          }
+        ],
+        "requested": [
+          "Reception",
+          "Public waiting",
+          "Waiting bay 2",
+          "Waiting bay 3",
+          "Waiting bay 4",
+          "Waiting bay 5",
+          "Waiting bay 6",
+          "Waiting bay 7",
+          "Waiting bay 8",
+          "Waiting bay 9",
+          "Waiting bay 10",
+          "Consultation 1",
+          "Consultation 2",
+          "Consultation 3",
+          "Shared washroom"
+        ],
+        "issues": [],
+        "routes": {
+          "flags": [],
+          "routes": [
+            {
+              "name": "Patient check-in → waiting → consultation",
+              "stops": [
+                [
+                  17.7,
+                  0.6000000000000001
+                ],
+                [
+                  19.35,
+                  3.3400000000000003
+                ],
+                [
+                  -8.424999999999999,
+                  8.05
+                ],
+                [
+                  -2.94,
+                  14.25
+                ]
+              ],
+              "points": [
+                [
+                  17.7,
+                  0.6000000000000001
+                ],
+                [
+                  17.85,
+                  0.75
+                ],
+                [
+                  19.65,
+                  0.75
+                ],
+                [
+                  19.65,
+                  1.65
+                ],
+                [
+                  21.449999999999996,
+                  1.65
+                ],
+                [
+                  21.449999999999996,
+                  2.8499999999999996
+                ],
+                [
+                  19.35,
+                  2.8499999999999996
+                ],
+                [
+                  19.35,
+                  3.4499999999999997
+                ],
+                [
+                  19.35,
+                  3.3400000000000003
+                ],
+                [
+                  19.35,
+                  3.3400000000000003
+                ],
+                [
+                  19.35,
+                  3.4499999999999997
+                ],
+                [
+                  22.049999999999997,
+                  3.4499999999999997
+                ],
+                [
+                  22.049999999999997,
+                  7.95
+                ],
+                [
+                  16.049999999999997,
+                  7.95
+                ],
+                [
+                  16.049999999999997,
+                  9.15
+                ],
+                [
+                  -7.35,
+                  9.15
+                ],
+                [
+                  -7.35,
+                  8.25
+                ],
+                [
+                  -8.55,
+                  8.25
+                ],
+                [
+                  -8.55,
+                  7.95
+                ],
+                [
+                  -8.424999999999999,
+                  8.05
+                ],
+                [
+                  -8.424999999999999,
+                  8.05
+                ],
+                [
+                  -8.55,
+                  7.95
+                ],
+                [
+                  -1.9499999999999993,
+                  7.95
+                ],
+                [
+                  -1.9499999999999993,
+                  8.55
+                ],
+                [
+                  2.25,
+                  8.55
+                ],
+                [
+                  2.25,
+                  15.45
+                ],
+                [
+                  1.9499999999999993,
+                  15.45
+                ],
+                [
+                  1.9499999999999993,
+                  15.75
+                ],
+                [
+                  -0.4499999999999993,
+                  15.75
+                ],
+                [
+                  -0.4499999999999993,
+                  14.549999999999999
+                ],
+                [
+                  -2.25,
+                  14.549999999999999
+                ],
+                [
+                  -2.25,
+                  14.25
+                ],
+                [
+                  -2.8499999999999996,
+                  14.25
+                ],
+                [
+                  -2.94,
+                  14.25
+                ]
+              ]
+            },
+            {
+              "name": "Clinician handwash → examination",
+              "stops": [
+                [
+                  -3.04,
+                  15.780000000000001
+                ],
+                [
+                  -2.94,
+                  14.25
+                ]
+              ],
+              "points": [
+                [
+                  -3.04,
+                  15.780000000000001
+                ],
+                [
+                  -3.1500000000000004,
+                  15.75
+                ],
+                [
+                  -2.25,
+                  15.75
+                ],
+                [
+                  -2.25,
+                  14.25
+                ],
+                [
+                  -2.8499999999999996,
+                  14.25
+                ],
+                [
+                  -2.94,
+                  14.25
+                ]
+              ]
+            }
+          ]
+        },
+        "accessible": 15,
+        "waitingSeats": 75
+      },
+      {
+        "use": "OPD",
+        "areas": {
+          "plot": 1105,
+          "buildable": 1105,
+          "enclosed": 1105,
+          "slab": 1066.28,
+          "void": 38.72000000000003,
+          "rooms": 96.84249999999997,
+          "openZones": 21.41999999999996,
+          "circulation": 51.942474999999945,
+          "walls": 21.1765640000001,
+          "core": 48.81079999999997,
+          "unassigned": 864.807661,
+          "largestUnassigned": 864.722661,
+          "courtyard": 0,
+          "terrace": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        "outline": [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        "slab": [
+          {
+            "outer": [
+              [
+                45,
+                20
+              ],
+              [
+                -10.5,
+                20
+              ],
+              [
+                -10,
+                0
+              ],
+              [
+                45,
+                0
+              ]
+            ],
+            "holes": [
+              [
+                [
+                  12,
+                  1
+                ],
+                [
+                  12,
+                  9
+                ],
+                [
+                  16,
+                  9
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  8,
+                  3
+                ],
+                [
+                  8,
+                  5.8
+                ],
+                [
+                  10.4,
+                  5.8
+                ],
+                [
+                  10.4,
+                  3
+                ]
+              ]
+            ]
+          }
+        ],
+        "placement": [
+          {
+            "activity": "Reception",
+            "candidates": 356,
+            "tested": 1,
+            "selected": {
+              "x": 4,
+              "z": 8,
+              "w": 5,
+              "d": 4
+            }
+          },
+          {
+            "activity": "Public waiting",
+            "candidates": 350,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 7,
+              "w": 5.95,
+              "d": 3.6
+            }
+          },
+          {
+            "activity": "Consultation 1",
+            "candidates": 249,
+            "tested": 1,
+            "selected": {
+              "x": 0,
+              "z": 12,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 2",
+            "candidates": 227,
+            "tested": 1,
+            "selected": {
+              "x": 28,
+              "z": 11,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Shared washroom",
+            "candidates": 302,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 3,
+              "w": 3.65,
+              "d": 3.8
+            }
+          }
+        ],
+        "requested": [
+          "Reception",
+          "Public waiting",
+          "Consultation 1",
+          "Consultation 2",
+          "Shared washroom"
+        ],
+        "issues": [],
+        "routes": {
+          "flags": [],
+          "routes": [
+            {
+              "name": "Patient check-in → waiting → consultation",
+              "stops": [
+                [
+                  12.900000000000002,
+                  9.4
+                ],
+                [
+                  4.35,
+                  9.34
+                ],
+                [
+                  17.575,
+                  9.05
+                ],
+                [
+                  1.06,
+                  15.25
+                ]
+              ],
+              "points": [
+                [
+                  12.900000000000002,
+                  9.4
+                ],
+                [
+                  13.049999999999999,
+                  9.45
+                ],
+                [
+                  9.450000000000001,
+                  9.45
+                ],
+                [
+                  9.450000000000001,
+                  7.65
+                ],
+                [
+                  7.65,
+                  7.65
+                ],
+                [
+                  7.65,
+                  9.75
+                ],
+                [
+                  7.35,
+                  9.75
+                ],
+                [
+                  7.35,
+                  10.05
+                ],
+                [
+                  6.450000000000001,
+                  10.05
+                ],
+                [
+                  6.450000000000001,
+                  10.95
+                ],
+                [
+                  4.35,
+                  10.95
+                ],
+                [
+                  4.35,
+                  9.45
+                ],
+                [
+                  4.35,
+                  9.34
+                ],
+                [
+                  4.35,
+                  9.34
+                ],
+                [
+                  4.35,
+                  9.45
+                ],
+                [
+                  4.35,
+                  10.05
+                ],
+                [
+                  4.949999999999999,
+                  10.05
+                ],
+                [
+                  4.949999999999999,
+                  10.95
+                ],
+                [
+                  8.249999999999998,
+                  10.95
+                ],
+                [
+                  8.249999999999998,
+                  7.65
+                ],
+                [
+                  11.85,
+                  7.65
+                ],
+                [
+                  11.85,
+                  9.15
+                ],
+                [
+                  17.549999999999997,
+                  9.15
+                ],
+                [
+                  17.575,
+                  9.05
+                ],
+                [
+                  17.575,
+                  9.05
+                ],
+                [
+                  17.549999999999997,
+                  9.15
+                ],
+                [
+                  10.35,
+                  9.15
+                ],
+                [
+                  10.35,
+                  10.95
+                ],
+                [
+                  9.450000000000001,
+                  10.95
+                ],
+                [
+                  9.450000000000001,
+                  12.45
+                ],
+                [
+                  6.15,
+                  12.45
+                ],
+                [
+                  6.15,
+                  16.65
+                ],
+                [
+                  3.4499999999999993,
+                  16.65
+                ],
+                [
+                  3.4499999999999993,
+                  15.45
+                ],
+                [
+                  1.0500000000000007,
+                  15.45
+                ],
+                [
+                  1.0500000000000007,
+                  15.15
+                ],
+                [
+                  1.06,
+                  15.25
+                ]
+              ]
+            },
+            {
+              "name": "Clinician handwash → examination",
+              "stops": [
+                [
+                  0.96,
+                  16.78
+                ],
+                [
+                  1.06,
+                  15.25
+                ]
+              ],
+              "points": [
+                [
+                  0.96,
+                  16.78
+                ],
+                [
+                  1.0500000000000007,
+                  16.65
+                ],
+                [
+                  1.6500000000000004,
+                  16.65
+                ],
+                [
+                  1.6500000000000004,
+                  15.45
+                ],
+                [
+                  1.0500000000000007,
+                  15.45
+                ],
+                [
+                  1.0500000000000007,
+                  15.15
+                ],
+                [
+                  1.06,
+                  15.25
+                ]
+              ]
+            }
+          ]
+        },
+        "accessible": 5,
+        "waitingSeats": 3
+      }
+    ]
+  },
+  {
+    "case": "clinicalSpine",
+    "site": [
+      [
+        -10,
+        0
+      ],
+      [
+        45,
+        0
+      ],
+      [
+        45,
+        20
+      ],
+      [
+        -10.5,
+        20
+      ]
+    ],
+    "confirmed": {
+      "mode": "full",
+      "floors": [
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ]
+      ],
+      "buildable": [
+        [
+          -10,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          20
+        ],
+        [
+          -10.5,
+          20
+        ]
+      ],
+      "allowed": [
+        [
+          -10,
+          0
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          45,
+          20
+        ],
+        [
+          -10.5,
+          20
+        ]
+      ]
+    },
+    "raw": [
+      {
+        "text": "maina hospital ka round floor ma proper erception banna ha and is ma proper 250 loog refualr ai ga and is ma diagnosis treatemtn hoa gi and 3 doctor ka room hoa ga and proper waiting room hoa ga and proepr jo jospital am hao i cheze wo si ma hoa gi and washrooms bhi hoa ga ",
+        "corrections": {
+          "people": {
+            "value": "150",
+            "source": "specified"
+          },
+          "visitors": {
+            "value": "25",
+            "source": "specified"
+          }
+        },
+        "fields": {
+          "uses": {
+            "value": "OPD",
+            "source": "explicit"
+          },
+          "clinicians": {
+            "value": "3",
+            "source": "explicit"
+          }
+        },
+        "method": "local"
+      },
+      {
+        "text": "yah bhi hospital ha or is ma proper wo hoa gi sare departemtn ",
+        "corrections": {},
+        "fields": {
+          "uses": {
+            "value": "OPD",
+            "source": "explicit"
+          }
+        },
+        "method": "local"
+      }
+    ],
+    "concept": "clinicalSpine",
+    "candidates": [
+      {
+        "key": "clinicalSpine",
+        "score": 408.7059950620064,
+        "flags": [],
+        "travel": 553.6,
+        "privacy": 0.045684792878597946,
+        "daylight": 57.67494533812143,
+        "adjacency": 273.4464453055608,
+        "proportions": 0.19736842105263186,
+        "residualPockets": 671.8679669999999
+      },
+      {
+        "key": "clinicalArrival",
+        "score": 396.6451233953695,
+        "flags": [],
+        "travel": 526.8,
+        "privacy": 0.8793382710690514,
+        "daylight": 64.19995314696122,
+        "adjacency": 266.8756428614999,
+        "proportions": 0.19736842105263186,
+        "residualPockets": 61.506087000000036
+      }
+    ],
+    "floors": [
+      {
+        "use": "OPD",
+        "areas": {
+          "plot": 1105,
+          "buildable": 1105,
+          "enclosed": 1105,
+          "slab": 1105,
+          "void": 0,
+          "rooms": 153.5250000000001,
+          "openZones": 266.975,
+          "circulation": 137.856925,
+          "walls": 24.907813999999917,
+          "core": 52.14580000000001,
+          "unassigned": 469.589461,
+          "largestUnassigned": 208.026669,
+          "courtyard": 0,
+          "terrace": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        "outline": [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        "slab": [
+          {
+            "outer": [
+              [
+                -10,
+                0
+              ],
+              [
+                45,
+                0
+              ],
+              [
+                45,
+                20
+              ],
+              [
+                -10.5,
+                20
+              ]
+            ],
+            "holes": []
+          }
+        ],
+        "placement": [
+          {
+            "activity": "Reception",
+            "candidates": 351,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 2,
+              "w": 5,
+              "d": 4
+            }
+          },
+          {
+            "activity": "Shared washroom",
+            "candidates": 278,
+            "tested": 1,
+            "selected": {
+              "x": 24,
+              "z": 0,
+              "w": 10.25,
+              "d": 3.8
+            }
+          },
+          {
+            "activity": "Consultation 1",
+            "candidates": 259,
+            "tested": 1,
+            "selected": {
+              "x": -4,
+              "z": 13,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 2",
+            "candidates": 228,
+            "tested": 1,
+            "selected": {
+              "x": 14,
+              "z": 13,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 3",
+            "candidates": 194,
+            "tested": 1,
+            "selected": {
+              "x": 32,
+              "z": 13,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Public waiting",
+            "candidates": 187,
+            "tested": 1,
+            "selected": {
+              "x": -10,
+              "z": 7,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 2",
+            "candidates": 169,
+            "tested": 1,
+            "selected": {
+              "x": -4,
+              "z": 5,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 3",
+            "candidates": 147,
+            "tested": 1,
+            "selected": {
+              "x": 2,
+              "z": 7,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 4",
+            "candidates": 136,
+            "tested": 1,
+            "selected": {
+              "x": 8,
+              "z": 11,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 5",
+            "candidates": 123,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 6,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 6",
+            "candidates": 112,
+            "tested": 1,
+            "selected": {
+              "x": 22,
+              "z": 6,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 7",
+            "candidates": 91,
+            "tested": 1,
+            "selected": {
+              "x": 22,
+              "z": 11,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 8",
+            "candidates": 71,
+            "tested": 1,
+            "selected": {
+              "x": 28,
+              "z": 7,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 9",
+            "candidates": 56,
+            "tested": 1,
+            "selected": {
+              "x": 34,
+              "z": 5,
+              "w": 5.95,
+              "d": 4.5
+            }
+          },
+          {
+            "activity": "Waiting bay 10",
+            "candidates": 39,
+            "tested": 1,
+            "selected": {
+              "x": 39.05,
+              "z": 11,
+              "w": 5.95,
+              "d": 4.5
+            }
+          }
+        ],
+        "requested": [
+          "Reception",
+          "Public waiting",
+          "Waiting bay 2",
+          "Waiting bay 3",
+          "Waiting bay 4",
+          "Waiting bay 5",
+          "Waiting bay 6",
+          "Waiting bay 7",
+          "Waiting bay 8",
+          "Waiting bay 9",
+          "Waiting bay 10",
+          "Consultation 1",
+          "Consultation 2",
+          "Consultation 3",
+          "Shared washroom"
+        ],
+        "issues": [],
+        "routes": {
+          "flags": [],
+          "routes": [
+            {
+              "name": "Patient check-in → waiting → consultation",
+              "stops": [
+                [
+                  17.7,
+                  0.6000000000000001
+                ],
+                [
+                  19.35,
+                  3.3400000000000003
+                ],
+                [
+                  -8.424999999999999,
+                  9.05
+                ],
+                [
+                  -2.94,
+                  16.25
+                ]
+              ],
+              "points": [
+                [
+                  17.7,
+                  0.6000000000000001
+                ],
+                [
+                  17.85,
+                  0.75
+                ],
+                [
+                  19.65,
+                  0.75
+                ],
+                [
+                  19.65,
+                  1.65
+                ],
+                [
+                  21.449999999999996,
+                  1.65
+                ],
+                [
+                  21.449999999999996,
+                  2.8499999999999996
+                ],
+                [
+                  19.35,
+                  2.8499999999999996
+                ],
+                [
+                  19.35,
+                  3.4499999999999997
+                ],
+                [
+                  19.35,
+                  3.3400000000000003
+                ],
+                [
+                  19.35,
+                  3.3400000000000003
+                ],
+                [
+                  19.35,
+                  3.4499999999999997
+                ],
+                [
+                  22.049999999999997,
+                  3.4499999999999997
+                ],
+                [
+                  22.049999999999997,
+                  7.95
+                ],
+                [
+                  16.049999999999997,
+                  7.95
+                ],
+                [
+                  16.049999999999997,
+                  9.15
+                ],
+                [
+                  -8.55,
+                  9.15
+                ],
+                [
+                  -8.424999999999999,
+                  9.05
+                ],
+                [
+                  -8.424999999999999,
+                  9.05
+                ],
+                [
+                  -8.55,
+                  9.15
+                ],
+                [
+                  2.25,
+                  9.15
+                ],
+                [
+                  2.25,
+                  17.549999999999997
+                ],
+                [
+                  -0.4499999999999993,
+                  17.549999999999997
+                ],
+                [
+                  -0.4499999999999993,
+                  16.65
+                ],
+                [
+                  -2.25,
+                  16.65
+                ],
+                [
+                  -2.25,
+                  16.349999999999998
+                ],
+                [
+                  -2.8499999999999996,
+                  16.349999999999998
+                ],
+                [
+                  -2.94,
+                  16.25
+                ]
+              ]
+            },
+            {
+              "name": "Clinician handwash → examination",
+              "stops": [
+                [
+                  -3.04,
+                  17.78
+                ],
+                [
+                  -2.94,
+                  16.25
+                ]
+              ],
+              "points": [
+                [
+                  -3.04,
+                  17.78
+                ],
+                [
+                  -3.1500000000000004,
+                  17.849999999999998
+                ],
+                [
+                  -2.25,
+                  17.849999999999998
+                ],
+                [
+                  -2.25,
+                  16.349999999999998
+                ],
+                [
+                  -2.8499999999999996,
+                  16.349999999999998
+                ],
+                [
+                  -2.94,
+                  16.25
+                ]
+              ]
+            }
+          ]
+        },
+        "accessible": 15,
+        "waitingSeats": 75
+      },
+      {
+        "use": "OPD",
+        "areas": {
+          "plot": 1105,
+          "buildable": 1105,
+          "enclosed": 1105,
+          "slab": 1066.28,
+          "void": 38.72000000000003,
+          "rooms": 96.84249999999997,
+          "openZones": 21.420000000000073,
+          "circulation": 61.62309999999991,
+          "walls": 21.184064000000035,
+          "core": 48.81079999999997,
+          "unassigned": 855.119536,
+          "largestUnassigned": 444.814361,
+          "courtyard": 0,
+          "terrace": 0,
+          "roofBelow": 0,
+          "openLand": 0
+        },
+        "outline": [
+          [
+            -10,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            20
+          ],
+          [
+            -10.5,
+            20
+          ]
+        ],
+        "slab": [
+          {
+            "outer": [
+              [
+                45,
+                20
+              ],
+              [
+                -10.5,
+                20
+              ],
+              [
+                -10,
+                0
+              ],
+              [
+                45,
+                0
+              ]
+            ],
+            "holes": [
+              [
+                [
+                  12,
+                  1
+                ],
+                [
+                  12,
+                  9
+                ],
+                [
+                  16,
+                  9
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              [
+                [
+                  8,
+                  3
+                ],
+                [
+                  8,
+                  5.8
+                ],
+                [
+                  10.4,
+                  5.8
+                ],
+                [
+                  10.4,
+                  3
+                ]
+              ]
+            ]
+          }
+        ],
+        "placement": [
+          {
+            "activity": "Reception",
+            "candidates": 356,
+            "tested": 1,
+            "selected": {
+              "x": 4,
+              "z": 8,
+              "w": 5,
+              "d": 4
+            }
+          },
+          {
+            "activity": "Shared washroom",
+            "candidates": 392,
+            "tested": 1,
+            "selected": {
+              "x": 4,
+              "z": 0,
+              "w": 3.65,
+              "d": 3.8
+            }
+          },
+          {
+            "activity": "Consultation 1",
+            "candidates": 272,
+            "tested": 1,
+            "selected": {
+              "x": 0,
+              "z": 13,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Consultation 2",
+            "candidates": 250,
+            "tested": 1,
+            "selected": {
+              "x": 28,
+              "z": 13,
+              "w": 5.8,
+              "d": 5.9
+            }
+          },
+          {
+            "activity": "Public waiting",
+            "candidates": 270,
+            "tested": 1,
+            "selected": {
+              "x": 16,
+              "z": 7,
+              "w": 5.95,
+              "d": 3.6
+            }
+          }
+        ],
+        "requested": [
+          "Reception",
+          "Public waiting",
+          "Consultation 1",
+          "Consultation 2",
+          "Shared washroom"
+        ],
+        "issues": [],
+        "routes": {
+          "flags": [],
+          "routes": [
+            {
+              "name": "Patient check-in → waiting → consultation",
+              "stops": [
+                [
+                  12.900000000000002,
+                  9.4
+                ],
+                [
+                  4.35,
+                  9.34
+                ],
+                [
+                  17.575,
+                  9.05
+                ],
+                [
+                  1.06,
+                  16.25
+                ]
+              ],
+              "points": [
+                [
+                  12.900000000000002,
+                  9.4
+                ],
+                [
+                  13.049999999999999,
+                  9.45
+                ],
+                [
+                  9.450000000000001,
+                  9.45
+                ],
+                [
+                  9.450000000000001,
+                  7.65
+                ],
+                [
+                  7.65,
+                  7.65
+                ],
+                [
+                  7.65,
+                  9.75
+                ],
+                [
+                  7.35,
+                  9.75
+                ],
+                [
+                  7.35,
+                  10.05
+                ],
+                [
+                  6.450000000000001,
+                  10.05
+                ],
+                [
+                  6.450000000000001,
+                  10.95
+                ],
+                [
+                  4.35,
+                  10.95
+                ],
+                [
+                  4.35,
+                  9.45
+                ],
+                [
+                  4.35,
+                  9.34
+                ],
+                [
+                  4.35,
+                  9.34
+                ],
+                [
+                  4.35,
+                  9.45
+                ],
+                [
+                  4.35,
+                  10.05
+                ],
+                [
+                  4.949999999999999,
+                  10.05
+                ],
+                [
+                  4.949999999999999,
+                  10.95
+                ],
+                [
+                  8.249999999999998,
+                  10.95
+                ],
+                [
+                  8.249999999999998,
+                  7.65
+                ],
+                [
+                  11.85,
+                  7.65
+                ],
+                [
+                  11.85,
+                  9.15
+                ],
+                [
+                  17.549999999999997,
+                  9.15
+                ],
+                [
+                  17.575,
+                  9.05
+                ],
+                [
+                  17.575,
+                  9.05
+                ],
+                [
+                  17.549999999999997,
+                  9.15
+                ],
+                [
+                  10.35,
+                  9.15
+                ],
+                [
+                  10.35,
+                  10.95
+                ],
+                [
+                  9.450000000000001,
+                  10.95
+                ],
+                [
+                  9.450000000000001,
+                  12.45
+                ],
+                [
+                  6.15,
+                  12.45
+                ],
+                [
+                  6.15,
+                  17.549999999999997
+                ],
+                [
+                  3.4499999999999993,
+                  17.549999999999997
+                ],
+                [
+                  3.4499999999999993,
+                  16.65
+                ],
+                [
+                  1.6500000000000004,
+                  16.65
+                ],
+                [
+                  1.6500000000000004,
+                  16.349999999999998
+                ],
+                [
+                  1.0500000000000007,
+                  16.349999999999998
+                ],
+                [
+                  1.06,
+                  16.25
+                ]
+              ]
+            },
+            {
+              "name": "Clinician handwash → examination",
+              "stops": [
+                [
+                  0.96,
+                  17.78
+                ],
+                [
+                  1.06,
+                  16.25
+                ]
+              ],
+              "points": [
+                [
+                  0.96,
+                  17.78
+                ],
+                [
+                  1.0500000000000007,
+                  17.849999999999998
+                ],
+                [
+                  1.6500000000000004,
+                  17.849999999999998
+                ],
+                [
+                  1.6500000000000004,
+                  16.349999999999998
+                ],
+                [
+                  1.0500000000000007,
+                  16.349999999999998
+                ],
+                [
+                  1.06,
+                  16.25
+                ]
+              ]
+            }
+          ]
+        },
+        "accessible": 5,
+        "waitingSeats": 3
+      }
+    ]
+  }
+]

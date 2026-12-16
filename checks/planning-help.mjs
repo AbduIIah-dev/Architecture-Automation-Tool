@@ -1,0 +1,82 @@
+import {chromium} from 'playwright'
+import assert from 'node:assert/strict'
+
+const browser=await chromium.launch({channel:'chrome'})
+const url=process.env.CEDAR_URL||'http://127.0.0.1:8001/'
+const status={tested:true,model:'fixture',provider:'Gemini',ref:'synthetic'}
+try{
+  for(const mobile of [false,true]){
+    const p=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1366,height:690},isMobile:mobile,hasTouch:mobile})
+    p.setDefaultTimeout(90000)
+    const errors=[],calls=[]
+    p.on('pageerror',e=>errors.push(e.message))
+    const click=s=>mobile?p.tap(s):p.click(s),next=()=>click('#wizard-next')
+    const draft=()=>p.evaluate(()=>JSON.parse(sessionStorage.getItem('cedar-setup-'+sessionStorage.getItem('cedar-editing'))))
+    await p.route('**/api/models',async r=>{
+      const {task,context:c}=r.request().postDataJSON()
+      if(task==='status')return r.fulfill({json:status})
+      if(task==='complete')return r.fulfill({json:{value:{suffix:'',reason:''}}})
+      if(task==='explain')return r.fulfill({json:{value:{explanation:'Tadaad ki tasdeeq karein.'}}})
+      calls.push(c)
+      if(calls.length===1)return r.fulfill({status:422,json:{error:'Missing geometry for 0-0',code:'SCHEMA'}})
+      const options=c.fitSeeds.map((s,k)=>({optionId:s.optionId,reason:'Fixture',zones:s.zones.map(({id,x,z})=>({id,x,z,arrangement:k?'mirror-x':'original'}))}))
+      return r.fulfill({json:{...status,value:{version:2,revision:c.revision,units:'m',options}}})
+    })
+    await p.goto(url)
+    if(!mobile)await p.evaluate(q=>{sessionStorage.setItem('cedar-active',q.ref);sessionStorage.setItem('cedar-profiles-v1',JSON.stringify([q]))},status)
+    await click('#exact');await p.fill('#rect-w',mobile?'35':'27');await p.fill('#rect-d',mobile?'17':'16');await click('#rectangle')
+    await next();await p.selectOption('#edge-list','1');await p.selectOption('#edge-context','Road');await next()
+    await click('[data-kind="Training Centre"]');await next();await click('[data-goto="0"]')
+    await p.fill('[data-input=students]','2');await p.fill('[data-input=classes]','4')
+    assert.match(await p.innerText('#fit-note'),/Classes ki tadaad/)
+    assert.equal(await p.inputValue('[data-input="classes"]'),'4')
+    if(mobile){
+      await p.fill('[data-input=classes]','');await p.fill('[data-input=students]','40')
+      await p.waitForSelector('[data-undo-split]')
+      assert.equal(await p.inputValue('[data-input="classes"]'),'2')
+      assert.equal(await p.inputValue('[data-input="students"]'),'40')
+      assert.ok(await p.evaluate(()=>document.querySelector('#brief-form').scrollWidth<=innerWidth))
+      await click('[data-undo-split]')
+      assert.equal(await p.inputValue('[data-input="classes"]'),'')
+      await p.fill('[data-input="classes"]','1')
+      await p.waitForFunction(()=>document.querySelector('#fit-note').textContent.includes('fit nahi'))
+      assert.equal((await draft()).brief.levels[0].areas[0].corrections.classes.value,'1')
+      await next()
+      await p.check('#confirm-boundary');await next()
+      await p.waitForSelector('[data-retry]')
+      assert.match(await p.innerText('#generation-note'),/Classroom 1/)
+      assert.equal(calls.length,0)
+      console.log('PASS touch · live capacity, verified classroom split, undo, manual lock, impossible boundary')
+    }else{
+      await p.fill('[data-input=students]','30');await p.fill('[data-input=classes]','2')
+      await p.waitForFunction(()=>document.querySelector('#fit-note').textContent.includes('tarteeb badal'))
+      await next()
+      await click('.add-items summary');await click('[data-add-load="Battery bank"]')
+      await p.fill('[data-load=mass]','0')
+      assert.match(await p.innerText('[data-load-warning]'),/above zero/)
+      await p.fill('[data-load=mass]','12')
+      assert.equal(await p.innerText('[data-load-warning]'),'')
+      await p.check('#confirm-boundary');await next()
+      await p.waitForSelector('#design-choices,[data-retry]')
+      assert.equal(calls.length,2)
+      const repair=calls[1].repair.problems[0]
+      assert.equal(repair.role,'reception')
+      assert.deepEqual(repair.size,[6.6,4.8])
+      assert.equal(repair.candidates.length,2)
+      assert.deepEqual(calls[1].floorBoundaries,calls[0].floorBoundaries)
+      assert.match(await p.innerText('#design-choices'),/AI ne maslay/)
+      assert.ok(await p.isVisible('#design-choices svg'))
+      await next();await p.waitForSelector('#wizard',{state:'hidden'})
+      const m=await p.evaluate(()=>{const s=JSON.parse(localStorage.getItem('cedar-sites-v3'));return s.list[s.active]})
+      const f=m.floors[0],reception=f.items.find(o=>o.role==='reception')
+      assert.deepEqual([reception.w,reception.d],[6.6,4.8])
+      assert.equal(f.items.filter(o=>o.name==='Training chair').length,30)
+      assert.deepEqual([...f.accessIssues,...f.doorIssues,...f.activityChecks.flags],[])
+      assert.equal(m.brief.loads[0].mass,12)
+      assert.equal(m.brief.designTrace.ledger[0].validated.length,6)
+      console.log('PASS desktop · early warning, 12 kg load, scoped model retry, six rooms, 30 students, access and doors')
+    }
+    assert.deepEqual(errors,[])
+    await p.close()
+  }
+}finally{await browser.close()}

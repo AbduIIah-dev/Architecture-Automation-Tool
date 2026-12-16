@@ -1,0 +1,67 @@
+{
+  "manager": {
+    "value": "2",
+    "source": "locked"
+  },
+  "manual": {
+    "type": "furniture",
+    "kind": "counter",
+    "name": "Front counter edited by user",
+    "x": 21.85,
+    "z": 2.95,
+    "w": 2,
+    "d": 0.78,
+    "h": 1.05,
+    "rotation": 0,
+    "id": "f0-r0-piece0",
+    "room": "f0-r0"
+  },
+  "otherFloorObjects": 27,
+  "oldMeeting": {
+    "type": "furniture",
+    "kind": "table",
+    "name": "Meeting table",
+    "x": 28.5,
+    "z": 1.55,
+    "w": 1.9,
+    "d": 1,
+    "h": 0.75,
+    "rotation": 0,
+    "designDecision": "Cedar · face-to-face",
+    "id": "f0-r1-piece0",
+    "room": "f0-r1"
+  },
+  "newMeeting": {
+    "type": "furniture",
+    "kind": "table",
+    "name": "Meeting table",
+    "x": 28.825,
+    "z": 1.4249999999999998,
+    "w": 1.25,
+    "d": 1.25,
+    "h": 0.75,
+    "rotation": 0,
+    "designDecision": "Cedar · delegated revision 1 · round",
+    "id": "f0-r1-piece0",
+    "room": "f0-r1",
+    "shape": "round"
+  },
+  "areas": {
+    "plot": 1305,
+    "buildable": 1305,
+    "enclosed": 1305,
+    "slab": 1305,
+    "void": 0,
+    "rooms": 33.59750000000008,
+    "openZones": 200.6887499999999,
+    "circulation": 108.55999999999995,
+    "walls": 13.530750000000126,
+    "core": 44.263999999999896,
+    "unassigned": 904.359,
+    "courtyard": 0,
+    "terrace": 0,
+    "roofBelow": 0,
+    "openLand": 0
+  },
+  "errors": []
+}

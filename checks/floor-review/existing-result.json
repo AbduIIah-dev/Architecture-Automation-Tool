@@ -1,0 +1,133 @@
+{
+  "desks": [
+    6,
+    4
+  ],
+  "stair": {
+    "id": "stair",
+    "type": "stair",
+    "name": "Stair core",
+    "x": 10,
+    "z": 3,
+    "w": 4,
+    "d": 10
+  },
+  "upperRoute": [
+    "street",
+    "walk",
+    "stair",
+    "walk"
+  ],
+  "areas": [
+    {
+      "plot": 704,
+      "buildable": 704,
+      "enclosed": 400,
+      "slab": 400,
+      "void": 0,
+      "rooms": 33.597500000000025,
+      "openZones": 85.69999999999996,
+      "circulation": 22.20750000000001,
+      "walls": 10.072499999999991,
+      "core": 43.39760000000001,
+      "unassigned": 205.0249,
+      "courtyard": 0,
+      "terrace": 0,
+      "roofBelow": 0,
+      "openLand": 304
+    },
+    {
+      "plot": 704,
+      "buildable": 704,
+      "enclosed": 266,
+      "slab": 234,
+      "void": 32,
+      "rooms": 33.5975,
+      "openZones": 72.6625,
+      "circulation": 7.980000000000004,
+      "walls": 7.300125000000008,
+      "core": 41.6576,
+      "unassigned": 102.802275,
+      "courtyard": 0,
+      "terrace": 134,
+      "roofBelow": 0,
+      "openLand": 304
+    }
+  ],
+  "confirmed": {
+    "mode": "existing",
+    "floors": [
+      [
+        [
+          3,
+          2
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          3,
+          18
+        ]
+      ],
+      [
+        [
+          4,
+          3
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          4,
+          17
+        ]
+      ]
+    ],
+    "allowed": [
+      [
+        0,
+        0
+      ],
+      [
+        32,
+        0
+      ],
+      [
+        32,
+        22
+      ],
+      [
+        0,
+        22
+      ]
+    ]
+  },
+  "engineering": [
+    {
+      "clearHeightM": 2.88,
+      "soffitM": 3.62,
+      "issues": [],
+      "status": "Within modelled ceiling zone",
+      "scope": "Preliminary duct depths, modelled beams and local elevations only. Fittings and unmodelled services require coordination."
+    },
+    {
+      "clearHeightM": 2.88,
+      "soffitM": 3.62,
+      "issues": [],
+      "status": "Within modelled ceiling zone",
+      "scope": "Preliminary duct depths, modelled beams and local elevations only. Fittings and unmodelled services require coordination."
+    }
+  ],
+  "errors": []
+}

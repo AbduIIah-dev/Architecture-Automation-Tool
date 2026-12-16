@@ -1,0 +1,33 @@
+#studies{order:3;flex:0 0 clamp(310px,28vw,410px);min-height:0;overflow:auto;background:#fff;padding:16px;border-left:1px solid var(--line);font-size:13px}
+#studies .study-heading{display:flex;align-items:center;justify-content:space-between;font-size:16px;margin-bottom:16px}
+#studies :is(input,select,textarea){display:block;width:100%;min-width:0;margin:4px 0 10px;font:inherit}
+#studies label{display:block;min-width:0;font-size:12px;font-weight:600}
+#studies .study-tag{color:#57716f;margin:6px 0 16px}
+#studies details{padding:8px 0;border-top:1px solid #dee9e6}
+#studies button{font-size:12px;margin:3px 0}
+#studies button:is([data-study=preview],[data-study=day],[data-study=apply],[data-study=expand],[data-study=print],[data-study=review],[data-study=sun]){background:#096c62;color:white}
+#studies [role=status]:not(:empty){background:#e6f5f1;padding:10px;border-radius:6px}
+#studies .study-output section{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere;line-height:1.5}
+#studies .study-output p{margin:8px 0}
+.study-grid,.folio-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#studies svg,.folio svg,.folio img{width:100%;height:auto;max-height:100%;display:block}
+.scope-map svg{cursor:crosshair;touch-action:none;background:#f4f8f6}
+#studies .comparison svg{margin:8px 0 16px;background:#f7faf9}
+#viewer.immersive :is(#studies,#open-studies){display:none!important}
+.folio header,.folio footer{display:flex;justify-content:space-between;color:#08635d;border-bottom:1px solid #b0ccc4;padding-block:12px}
+.folio footer{margin-top:auto;border-top:1px solid #b0ccc4;border-bottom:0}
+.folio-preview{font-size:9px}
+@media screen and (max-width:850px){
+ #studies{position:absolute;right:0;bottom:0;width:100%;max-height:54%;z-index:4;border-top:1px solid var(--line)}
+ .history{flex-wrap:wrap}
+ #viewer .history button{padding-inline:6px}
+}
+@media print{
+ #print-root .folio{height:270mm;display:flex;flex-direction:column;gap:5mm;break-after:page;break-inside:avoid;color:#172b2b;padding:8mm;font-size:14pt}
+ #print-root .folio:last-child{break-after:auto}
+ #print-root .folio h2{font-size:30pt;margin:0}
+ #print-root .folio :is(p,h3){margin:0}
+ #print-root .folio :is(img,svg){height:133mm;object-fit:contain}
+}
+
+.folio header{background:#1a413c;color:#fff;align-items:center;padding:12px 20px;print-color-adjust:exact}

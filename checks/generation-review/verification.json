@@ -1,0 +1,52 @@
+{
+  "build": "Vite production build passed. Existing WebGL chunk over 500 kB.",
+  "node": 74,
+  "python": 23,
+  "packageReferenceOnly": 35,
+  "chrome": {
+    "browser": [
+      "PASS drawn L plot, units, two road edges, three distinct furnished floors, matching clinic counts and model routes",
+      "PASS direct door/window drag, sofa rotate, undo/redo, floor switching and browser reload",
+      "PASS WebGL walkthrough through moved door; previous opening blocked; actual 3D sofa angle and window position",
+      "PASS explicit finalize, three sheets printed to PDF, old edition preserved after edit",
+      "PASS infeasible brief retained; house and software house generated; regeneration undo restored original floors",
+      "PASS original v2 project opened in same editor, source archive retained",
+      "PASS mobile viewport touch plot, corner drag, floor selection, target size and page width"
+    ],
+    "generation-browser": [
+      "PASS blank, Ground, scoped patch, locked 22, bad access, stale response and retry",
+      "PASS mobile draft persistence, zero, unit conversion, cancellation, denied, bounded retry and explicit local generation",
+      "PASS simple and expert, actual span, ground to roof, obsolete result, deletion, undo, reload and export"
+    ],
+    "guided-browser": [
+      "PASS endpoint drags, zoom, pin, history, keyboard, reload, scoped house and rental",
+      "PASS two-storey frame on generated column row, equilibrium and drift outputs",
+      "PASS structure, HVAC restore, review, export and preliminary sheets",
+      "PASS use gating, departments, delayed provider cancellation, no clinical data in bungalow or print"
+    ],
+    "model-browser": [
+      "PASS keyboard flow, explicit suggestions, simulated design, credential absent from model context, browser storage and export"
+    ],
+    "engineering-browser": [
+      "PASS project menu, inspector Escape, zoom, eight floors, roof, whole, revision stability, keyboard marker, span comparison, apply, add pillar, undo, HVAC, print, opt-in boundary and touch tabs."
+    ],
+    "generation-shots": [
+      "PASS saved revision regenerated in browser, exact geometry matches measured copy",
+      "PASS 2D, orbit, walk, Structure, 320 and 390 Site"
+    ],
+    "generation-live --live --lite": [
+      "PASS live brief, plan, explicit commit and SVG geometry"
+    ],
+    "generation-live --live": [
+      "PASS live brief, plan, explicit commit and SVG geometry"
+    ]
+  },
+  "server": {
+    "planner": 200,
+    "templates": 200,
+    "backend": 200,
+    "duplicate": "port already in use",
+    "ctrlC": "No listener on loopback 8001, curl exit 7",
+    "userService": "disabled and inactive"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "before": {
+    "areas": {
+      "buildable": 1024.7865635,
+      "core": 48.810800000000086,
+      "rooms": 122.60000000000002,
+      "circulation": 79.83719999999994,
+      "unassigned": 773.5385635
+    },
+    "routes": [
+      {
+        "name": "Treatment 1",
+        "length": 20.000000000000007,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            14.6241
+          ],
+          [
+            1.8572999999999986,
+            14.6241
+          ],
+          [
+            1.8572999999999986,
+            19.424100000000003
+          ]
+        ]
+      },
+      {
+        "name": "Treatment 2",
+        "length": 26.000000000000007,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            14.6241
+          ],
+          [
+            -4.142700000000001,
+            14.6241
+          ],
+          [
+            -4.142700000000001,
+            19.424100000000003
+          ]
+        ]
+      },
+      {
+        "name": "Treatment 3",
+        "length": 26.4,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            14.6241
+          ],
+          [
+            -4.142700000000001,
+            14.6241
+          ],
+          [
+            -4.142700000000001,
+            17.4241
+          ],
+          [
+            -5.742700000000001,
+            17.4241
+          ],
+          [
+            -5.742700000000001,
+            16.624100000000002
+          ]
+        ]
+      },
+      {
+        "name": "Treatment 4",
+        "length": 6.799999999999997,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            14.6573,
+            20.624100000000002
+          ],
+          [
+            14.6573,
+            22.624100000000002
+          ],
+          [
+            15.4573,
+            22.624100000000002
+          ],
+          [
+            15.4573,
+            23.0241
+          ]
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "floor": 0,
+        "message": "Public waiting (216.0 m²) could not fit with a clear approach. Reduce the quantity or setback, change the floor use, or enlarge the plot."
+      },
+      {
+        "floor": 2,
+        "message": "Ward 10 (56.0 m²) could not fit with a clear approach. Reduce the quantity or setback, change the floor use, or enlarge the plot."
+      }
+    ]
+  },
+  "after": {
+    "areas": {
+      "buildable": 1024.7865635,
+      "core": 48.37760000000003,
+      "rooms": 227.92000000000007,
+      "circulation": 129.22015149999993,
+      "unassigned": 619.268812
+    },
+    "routes": [
+      {
+        "name": "Treatment 1",
+        "length": 2.8000000000000007,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            12.6573,
+            20.624100000000002
+          ],
+          [
+            12.6573,
+            20.2241
+          ],
+          [
+            13.4573,
+            20.2241
+          ]
+        ]
+      },
+      {
+        "name": "Treatment 2",
+        "length": 42.000000000000014,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.4573,
+            20.624100000000002
+          ],
+          [
+            9.4573,
+            16.624100000000002
+          ],
+          [
+            12.6573,
+            16.624100000000002
+          ],
+          [
+            12.6573,
+            13.424100000000001
+          ],
+          [
+            25.0573,
+            13.424100000000001
+          ],
+          [
+            25.0573,
+            24.624100000000002
+          ],
+          [
+            19.8573,
+            24.624100000000002
+          ],
+          [
+            19.8573,
+            23.424100000000003
+          ]
+        ]
+      },
+      {
+        "name": "Treatment 3",
+        "length": 20.000000000000007,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.057300000000001,
+            14.6241
+          ],
+          [
+            1.8572999999999986,
+            14.6241
+          ],
+          [
+            1.8572999999999986,
+            19.424100000000003
+          ]
+        ]
+      },
+      {
+        "name": "Treatment 4",
+        "length": 9.600000000000001,
+        "points": [
+          [
+            11.057300000000001,
+            20.624100000000002
+          ],
+          [
+            9.4573,
+            20.624100000000002
+          ],
+          [
+            9.4573,
+            16.624100000000002
+          ],
+          [
+            13.4573,
+            16.624100000000002
+          ]
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "floor": 2,
+        "message": "Ward 10 (58.1 m²) could not fit with a clear approach. Reduce the quantity or setback, change the floor use, or enlarge the plot."
+      }
+    ]
+  },
+  "warning": {
+    "testedBeds": 48,
+    "text": "Estimated 1037.0 / 1024.8 m² buildable · rooms 727.4 m² + 35% circulation allowance + 55 m² core/services. Shortfall 12.2 m². Reduce capacity or distribute it across floors.",
+    "feasibleBeds": 36
+  },
+  "broken": [
+    "Ward 2 supply"
+  ],
+  "conflict": "Shared partition with Treatment 4. Resize the shared wall instead.",
+  "width": {
+    "old": 5.5,
+    "width": 5.9
+  },
+  "detail": "Treatment 1\n\n5.75 × 4.85 m clear · 29.5 m² gross\n\nLift landing → Treatment 1 · 2.8 m pedestrian route\n\nCentral supply · AHU-01, ground floor. Connectivity: connected. Clearance: Checked against modelled obstacles. Sizing: engineering review required.\n\nTrace airflow\n\nSupply path · f1-r3-zone-supply → f1-r3-zone-branch → f1-main → vertical-1 → plant-feed → plant\n\nConnected · proposed\n\nExact properties\nArchitect openings\nRemove object"
+}

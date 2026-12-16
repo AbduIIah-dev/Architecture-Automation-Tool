@@ -1,0 +1,99 @@
+{
+  "reopenedWalk": {
+    "room": "f0-r1",
+    "position": [
+      27.55,
+      2.2
+    ]
+  },
+  "supply": {
+    "id": "f0-r1-zone-supply",
+    "room": "f0-r1",
+    "floor": "f0",
+    "name": "Meeting room 1 supply",
+    "target": [
+      29.5,
+      2.2
+    ],
+    "points": [
+      [
+        25.725,
+        0.6
+      ],
+      [
+        25.725,
+        0.6
+      ],
+      [
+        24.45,
+        0.6
+      ],
+      [
+        24.45,
+        0.6
+      ],
+      [
+        24.45,
+        2.2
+      ],
+      [
+        24.45,
+        2.2
+      ],
+      [
+        24.45,
+        2.2
+      ],
+      [
+        24.45,
+        2.2
+      ],
+      [
+        29.5,
+        2.2
+      ]
+    ],
+    "chain": [
+      "f0-r1-zone-branch",
+      "f0-main",
+      "plant-feed"
+    ],
+    "source": "plant",
+    "issues": [],
+    "status": "Proposed",
+    "connected": true,
+    "clearance": "Checked against modelled obstacles"
+  },
+  "returnAir": {
+    "id": "f0-r1-return",
+    "room": "f0-r1",
+    "endpoint": "plant",
+    "chain": [
+      "f0-r1-return-to-return-riser-0",
+      "return-riser-0-to-plant"
+    ],
+    "points": [
+      [
+        30.6,
+        3.168
+      ],
+      [
+        30.6,
+        0.3
+      ],
+      [
+        24.216,
+        0.3
+      ]
+    ],
+    "connected": true,
+    "issues": []
+  },
+  "aligned": "Column C1\n\nProposed\n\nGrid A1 · Ground floor · 0, 0 m\n\nMoving this object changes all 2 floors.\n\nRelated floors\nGround floor Aligned at this position\nLevel 1 Aligned at this position\nExact properties\nRemove object",
+  "cut": "f0-r1-zone-branch",
+  "disconnected": "Meeting room 1\n\n4.85 × 4.25 m clear · 22 m² gross\n\nCentral supply · AHU-01, ground floor. Connectivity: disconnected. Clearance: Checked against modelled obstacles. Sizing: engineering review required.\n\nReturn grille → AHU inlet · f0-r1-return-to-return-riser-0 → return-riser-0-to-plant · Connected, proposed at 3.24 m above floor\n\nTrace airflow\n\nSupply path · f0-r1-zone-supply → f0-r1-zone-branch → f0-main → plant-feed → plant\n\nMeeting room 1 supply is disconnected from its source.\n\nExact properties\nArchitect openings\nRemove object",
+  "offset": "Column A1 is not vertically aligned on Level 1.Show object",
+  "legacy": "Hospital 1 · planning review",
+  "legacySheets": 3,
+  "errors": []
+}

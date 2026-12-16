@@ -1,0 +1,78 @@
+{
+  "floor": 1,
+  "count": 2,
+  "unitMassKg": 750,
+  "movedX": [
+    30,
+    30.1
+  ],
+  "basis": {
+    "unknownEquipment": [],
+    "use": "OPD + Diagnostics",
+    "levels": 2,
+    "framing": "Proposed column and beam grid",
+    "maximumModelledSpanM": 0,
+    "openings": [
+      "stair",
+      "lift",
+      "shaft"
+    ],
+    "knownEquipmentDeadLoadKN": 14.709974999999998,
+    "assumption": "Equipment mass in kg × entered count × 9.80665 m/s². Unknown masses excluded. Floor, occupant, lateral and foundation demands pending.",
+    "soil": "Unknown",
+    "sectionCapacity": "Unverified",
+    "approval": "Engineering review required",
+    "wallSupports": [],
+    "equipmentPositions": [
+      {
+        "id": "f1-r4-piece0",
+        "x": 30.1,
+        "z": 1,
+        "massKg": 750,
+        "footprintM": [
+          1.4,
+          1.2
+        ],
+        "nearestColumn": "column-G3-1"
+      },
+      {
+        "id": "f1-r4-piece1",
+        "x": 32.5,
+        "z": 1,
+        "massKg": 750,
+        "footprintM": [
+          1.4,
+          1.2
+        ],
+        "nearestColumn": "column-G3-1"
+      }
+    ],
+    "groundwaterM": null,
+    "futureFloors": null,
+    "overheadTankLitres": null,
+    "inputEquipment": [
+      {
+        "name": "Imaging machine",
+        "location": null,
+        "count": 2,
+        "massKg": 750
+      }
+    ],
+    "floorLoadSource": null,
+    "structuralSystem": "Proposed frame",
+    "roofLoading": null,
+    "checkStatus": "Equipment position or mass changed · load distribution requires review",
+    "missingChecks": [
+      "Framing stiffness and transfer analysis",
+      "Slab punching and local equipment bearing",
+      "Roof, tank and future-floor load combinations",
+      "Foundation bearing, settlement and lateral analysis"
+    ]
+  },
+  "cut": "f0-r1-zone-branch",
+  "offsetM": 0.8,
+  "findings": [
+    "Room terminal disconnected from its source",
+    "Upper support not vertically aligned"
+  ]
+}
